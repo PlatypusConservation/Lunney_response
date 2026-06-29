@@ -1,6 +1,6 @@
 # Data and code archive for the Reply to Lunney et al. (2026)
 
-This Dryad package accompanies the manuscript *"Effort, coverage and the limits of detection: why two questionnaire snapshots cannot establish stability in the distribution of the platypus (Ornithorhynchus anatinus) in New South Wales — A Reply to Lunney et al. (2026)"* (Bino and Hawke), submitted to *Australian Zoologist*. It contains the data and code to reproduce every quantitative result and Figures 1–2 of the Reply and its Supplementary Material. The analyses are effort- and coverage-diagnostics; no decline or stability is asserted from these data.
+This package accompanies the manuscript *"Effort, coverage and the limits of detection: why two questionnaire snapshots cannot establish stability in the distribution of the platypus (Ornithorhynchus anatinus) in New South Wales — A Reply to Lunney et al. (2026)"* (Bino and Hawke), submitted to *Australian Zoologist*. It contains the data and code to reproduce every quantitative result and Figures 1–2 of the Reply and its Supplementary Material. The analyses are effort- and coverage-diagnostics; no decline or stability is asserted from these data.
 
 ## Software
 
