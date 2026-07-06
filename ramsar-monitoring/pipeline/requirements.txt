@@ -1,0 +1,3 @@
+# Core pipeline (dataset build in demo mode) uses only the Python standard library.
+# Install the extras below only to run against live remote-sensing data:
+earthengine-api>=0.1.400   # Google Earth Engine: JRC GSW, MODIS, CHIRPS retrieval
