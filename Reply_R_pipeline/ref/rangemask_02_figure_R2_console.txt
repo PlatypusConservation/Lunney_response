@@ -1,0 +1,8 @@
+saved /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/Dryad_package_Reply_R2/figures/nsw_catchment_effort_coverage_R2.png
+saved /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/Dryad_package_Reply_R2/figures/nsw_catchment_effort_coverage_R2.pdf
+saved /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/Dryad_package_Reply_R2/figures/nsw_catchment_effort_coverage_R2_grey.png
+in-range catchments: 35 (core 31, marginal 4); excluded 1
+in-range catchments with 0 2006 survey records: ['CONDAMINE/CULGOA(NOT_NOTIFIED)', 'DARLING(NOT_NOTIFIED)', 'MOONIE(NOT_NOTIFIED)', 'PEACOCK.CREEK(NOT_NOTIFIED)']
+in-range CORE catchments with 0 2006 survey records: []
+effort colour range: 209 to 63679
+survey-record colour range: 1 to 361

@@ -1,0 +1,9 @@
+=== COMPARISON_A ===
+  quantities compared : 134
+  PASS                : 134
+  DIFFERS             : 0
+  UNMATCHED           : 0
+
+  Wrote outputs/COMPARISON_A.csv
+
+R06 complete in 0.2 s

@@ -1,0 +1,3019 @@
+cell_id,lon,lat,division,state,catchment
+1,151.8896,-32.0674,South East Coast (NSW),NSW,MANNING
+2,150.6613,-34.3621,South East Coast (NSW),NSW,HAWKESBURY
+3,149.3288,-35.2962,Murray-Darling Basin,NSW,A.C.T.
+4,147.1442,-42.978,Tasmania,TAS,
+5,147.9069,-30.8053,Murray-Darling Basin,NSW,CASTLEREAGH
+6,148.5771,-22.9006,North East Coast,QLD,
+7,149.6748,-28.5259,Murray-Darling Basin,QLD,
+8,140.0786,-37.3693,South East Coast (Victoria),SA,
+9,145.3633,-40.7147,Unassigned,,
+10,150.5551,-23.9963,North East Coast,QLD,
+11,148.0861,-22.4531,North East Coast,QLD,
+12,150.304,-23.7763,North East Coast,QLD,
+13,152.4207,-27.3184,North East Coast,QLD,
+14,142.3551,-37.0307,Murray-Darling Basin,VIC,
+15,152.0167,-23.7301,Unassigned,,
+16,147.9492,-34.8641,Murray-Darling Basin,NSW,MURRUMBIDGEE
+17,147.8418,-22.2287,North East Coast,QLD,
+18,149.3486,-25.1478,North East Coast,QLD,
+19,153.5063,-28.6212,South East Coast (NSW),NSW,BRUNSWICK
+20,144.8625,-37.7784,South East Coast (Victoria),VIC,
+21,144.2991,-16.5651,Carpentaria Coast,QLD,
+22,148.8259,-37.333,South East Coast (Victoria),VIC,
+23,144.0297,-37.3098,Murray-Darling Basin,VIC,
+24,146.8472,-38.9242,Unassigned,,
+25,141.3977,-38.5647,Unassigned,,
+26,147.446,-42.3018,Tasmania,TAS,
+27,147.7492,-42.3002,Tasmania,TAS,
+28,144.7251,-42.0549,Unassigned,,
+29,146.8551,-34.8677,Murray-Darling Basin,NSW,MURRUMBIDGEE
+30,138.4867,-33.8956,South Australian Gulf,SA,
+31,144.979,-18.6055,North East Coast,QLD,
+32,148.0696,-20.1947,North East Coast,QLD,
+33,144.9736,-19.0571,North East Coast,QLD,
+34,147.4033,-35.0925,Murray-Darling Basin,NSW,MURRUMBIDGEE
+35,140.2555,-35.3552,Murray-Darling Basin,SA,
+36,142.5415,-38.614,Unassigned,,
+37,141.4116,-34.5142,Murray-Darling Basin,VIC,
+38,147.3816,-30.1312,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+39,146.2773,-38.2462,South East Coast (Victoria),VIC,
+40,151.1815,-33.8949,South East Coast (NSW),NSW,PORT.JACKSON/GEORGES.RIVER
+41,146.3989,-19.0673,North East Coast,QLD,
+42,146.6365,-19.0679,Unassigned,,
+43,146.8741,-19.0682,Unassigned,,
+44,145.6914,-18.3859,North East Coast,QLD,
+45,144.2758,-18.1452,Carpentaria Coast,QLD,
+46,142.596,-37.7154,South East Coast (Victoria),VIC,
+47,145.6454,-41.394,Tasmania,TAS,
+48,147.4413,-41.6263,Tasmania,TAS,
+49,147.6151,-25.6167,Murray-Darling Basin,QLD,
+50,148.1424,-28.5475,Murray-Darling Basin,QLD,
+51,144.7361,-19.0544,North East Coast,QLD,
+52,145.2357,-16.5751,Carpentaria Coast,QLD,
+53,138.5733,-35.6983,Unassigned,,
+54,146.5781,-35.5433,Murray-Darling Basin,NSW,MURRAY
+55,143.9458,-39.3348,Unassigned,,
+56,139.8454,-33.7578,Murray-Darling Basin,SA,
+57,149.2794,-33.494,Murray-Darling Basin,NSW,LACHLAN
+58,145.074,-40.4851,Unassigned,,
+59,150.0246,-31.6749,Murray-Darling Basin,NSW,NAMOI
+60,150.0862,-24.9087,North East Coast,QLD,
+61,145.4507,-18.8359,North East Coast,QLD,
+62,145.6879,-18.8377,North East Coast,QLD,
+63,145.9251,-18.8392,North East Coast,QLD,
+64,152.5006,-28.891,South East Coast (NSW),NSW,CLARENCE
+65,146.1624,-18.8405,North East Coast,QLD,
+66,145.0675,-40.7102,Unassigned,,
+67,142.5826,-37.9401,South East Coast (Victoria),VIC,
+68,142.8664,-37.9504,South East Coast (Victoria),VIC,
+69,143.6235,-40.0014,Unassigned,,
+70,143.926,-39.7847,Tasmania,,
+71,144.8494,-38.2287,Unassigned,,
+72,139.1425,-35.5124,Murray-Darling Basin,SA,
+73,145.1959,-20.4145,North East Coast,QLD,
+74,145.4999,-34.1823,Murray-Darling Basin,NSW,MURRUMBIDGEE
+75,139.5407,-37.1115,Unassigned,,
+76,148.9851,-32.3718,Murray-Darling Basin,NSW,MACQUARIE
+77,145.9321,-17.7096,North East Coast,QLD,
+78,149.4741,-30.7849,Murray-Darling Basin,NSW,NAMOI
+79,151.755,-29.3699,Murray-Darling Basin,NSW,MACINTYRE
+80,140.4366,-36.49,South East Coast (Victoria),SA,
+81,149.054,-35.3012,Murray-Darling Basin,NSW,A.C.T.
+82,145.9266,-18.6133,North East Coast,QLD,
+83,144.2176,-39.792,Unassigned,,
+84,149.3574,-25.599,North East Coast,QLD,
+85,147.3979,-33.9653,Murray-Darling Basin,NSW,LACHLAN
+86,139.7095,-35.3234,Murray-Darling Basin,SA,
+87,142.7222,-35.4682,Murray-Darling Basin,VIC,
+88,142.997,-35.4776,Murray-Darling Basin,VIC,
+89,144.2827,-17.6938,Carpentaria Coast,QLD,
+90,143.547,-35.4946,Murray-Darling Basin,VIC,
+91,147.9134,-31.482,Murray-Darling Basin,NSW,MACQUARIE
+92,148.1794,-31.7053,Murray-Darling Basin,NSW,MACQUARIE
+93,145.9192,-19.7428,North East Coast,QLD,
+94,150.3458,-33.2445,South East Coast (NSW),NSW,HAWKESBURY
+95,150.7273,-29.4027,Murray-Darling Basin,NSW,MACINTYRE
+96,144.9297,-35.3009,Murray-Darling Basin,NSW,MURRAY
+97,146.8721,-21.5532,North East Coast,QLD,
+98,152.5871,-30.463,South East Coast (NSW),NSW,BELLINGER
+99,149.7904,-22.6583,North East Coast,QLD,
+100,149.2507,-32.3673,Murray-Darling Basin,NSW,MACQUARIE
+101,147.3682,-26.2948,Murray-Darling Basin,QLD,
+102,153.2656,-28.8575,South East Coast (NSW),NSW,RICHMOND
+103,150.0622,-32.801,Murray-Darling Basin,NSW,MACQUARIE
+104,138.643,-35.0293,South Australian Gulf,SA,
+105,137.0209,-34.9058,South Australian Gulf,SA,
+106,147.1312,-36.4456,Murray-Darling Basin,VIC,
+107,145.9222,-19.291,North East Coast,QLD,
+108,150.22,-29.6414,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+109,147.9224,-32.3841,Murray-Darling Basin,NSW,MACQUARIE
+110,147.8269,-19.5183,Unassigned,,
+111,147.3529,-20.6494,North East Coast,QLD,
+112,145.4465,-19.2876,North East Coast,QLD,
+113,148.5906,-24.0293,North East Coast,QLD,
+114,153.0796,-25.4915,North East Coast,,
+115,153.3269,-25.4811,Unassigned,,
+116,146.6198,-25.3918,Murray-Darling Basin,QLD,
+117,148.2398,-35.9885,Murray-Darling Basin,NSW,MURRAY
+118,144.7422,-18.6028,North East Coast,QLD,
+119,148.0525,-42.2978,Unassigned,,
+120,140.4555,-36.266,South East Coast (Victoria),SA,
+121,148.5043,-35.3093,Murray-Darling Basin,NSW,MURRUMBIDGEE
+122,145.4645,-17.2547,North East Coast,QLD,
+123,145.4769,-15.6733,Unassigned,,
+124,145.7101,-15.6748,Unassigned,,
+125,146.8477,-38.6989,Unassigned,,
+126,149.7816,-32.3567,South East Coast (NSW),NSW,HUNTER
+127,145.1933,-20.6403,North East Coast,QLD,
+128,148.0793,-21.5498,North East Coast,QLD,
+129,145.9099,-43.4231,Unassigned,,
+130,147.6412,-30.1302,Murray-Darling Basin,NSW,CASTLEREAGH
+131,143.0299,-34.8029,Murray-Darling Basin,VIC,
+132,147.1232,-31.034,Murray-Darling Basin,NSW,MACQUARIE
+133,146.2216,-43.2005,Tasmania,TAS,
+134,145.2287,-34.1786,Murray-Darling Basin,NSW,MURRUMBIDGEE
+135,152.9296,-31.7979,Unassigned,,
+136,152.5492,-29.7893,South East Coast (NSW),NSW,CLARENCE
+137,147.4138,-37.121,Murray-Darling Basin,VIC,
+138,152.378,-31.3722,South East Coast (NSW),NSW,HASTINGS
+139,150.2872,-23.1,North East Coast,QLD,
+140,147.4444,-42.0766,Tasmania,TAS,
+141,146.5793,-35.3179,Murray-Darling Basin,NSW,MURRAY
+142,144.5151,-17.9226,Carpentaria Coast,QLD,
+143,144.856,-38.0036,Unassigned,,
+144,146.5258,-43.6524,Unassigned,,
+145,153.091,-25.716,Unassigned,,
+146,147.5878,-19.2933,Unassigned,,
+147,149.0372,-34.6253,Murray-Darling Basin,NSW,LACHLAN
+148,153.2,-27.7358,North East Coast,QLD,
+149,146.2727,-38.6968,South East Coast (Victoria),,
+150,148.395,-28.3195,Murray-Darling Basin,QLD,
+151,147.1273,-33.9659,Murray-Darling Basin,NSW,LACHLAN
+152,145.225,-17.7045,North East Coast,QLD,
+153,144.0975,-35.5091,Murray-Darling Basin,NSW,MURRAY
+154,146.1719,-16.8069,Unassigned,,
+155,143.1294,-16.5466,Carpentaria Coast,QLD,
+156,149.9448,-37.0852,Unassigned,,
+157,140.6957,-36.729,South East Coast (Victoria),SA,
+158,140.9741,-36.7434,South East Coast (Victoria),VIC,
+159,141.3657,-35.1873,Murray-Darling Basin,VIC,
+160,142.9513,-36.377,Murray-Darling Basin,VIC,
+161,145.7139,-37.7908,South East Coast (Victoria),VIC,
+162,144.2793,-17.9195,Carpentaria Coast,QLD,
+163,145.2045,-35.3053,Murray-Darling Basin,NSW,MURRAY
+164,146.8606,-31.4852,Murray-Darling Basin,NSW,MACQUARIE
+165,146.1678,-17.7108,Unassigned,,
+166,146.8547,-35.0931,Murray-Darling Basin,NSW,MURRUMBIDGEE
+167,149.5963,-35.0654,South East Coast (NSW),NSW,HAWKESBURY
+168,145.1628,-37.1075,Murray-Darling Basin,VIC,
+169,145.7711,-34.1853,Murray-Darling Basin,NSW,MURRUMBIDGEE
+170,145.7744,-33.9598,Murray-Darling Basin,NSW,LACHLAN
+171,148.7195,-32.3757,Murray-Darling Basin,NSW,MACQUARIE
+172,148.7743,-35.0802,Murray-Darling Basin,NSW,MURRUMBIDGEE
+173,145.6164,-42.7446,Tasmania,TAS,
+174,142.1179,-36.3458,Murray-Darling Basin,VIC,
+175,143.4664,-37.2943,Murray-Darling Basin,VIC,
+176,147.9518,-35.0895,Murray-Darling Basin,NSW,MURRUMBIDGEE
+177,147.1276,-34.1914,Murray-Darling Basin,NSW,MURRUMBIDGEE
+178,146.6265,-23.1338,North East Coast,QLD,
+179,142.299,-37.9291,South East Coast (Victoria),VIC,
+180,138.3001,-35.6788,Unassigned,,
+181,145.2336,-16.801,Carpentaria Coast,QLD,
+182,143.3756,-15.8742,Carpentaria Coast,QLD,
+183,143.6087,-15.878,Carpentaria Coast,QLD,
+184,143.8418,-15.8815,Carpentaria Coast,QLD,
+185,144.075,-15.8848,Carpentaria Coast,QLD,
+186,145.0083,-15.8954,North East Coast,QLD,
+187,145.4752,-15.8992,Unassigned,,
+188,145.0061,-16.1213,North East Coast,QLD,
+189,146.6271,-22.908,North East Coast,QLD,
+190,146.8709,-22.9084,North East Coast,QLD,
+191,147.1253,-32.6129,Murray-Darling Basin,NSW,MACQUARIE
+192,146.4013,-18.3895,Unassigned,,
+193,146.2681,-39.1473,Unassigned,,
+194,142.9629,-36.1521,Murray-Darling Basin,VIC,
+195,146.3137,-34.1895,Murray-Darling Basin,NSW,MURRUMBIDGEE
+196,144.7566,-17.4739,Carpentaria Coast,QLD,
+197,140.9184,-33.8156,Murray-Darling Basin,SA,
+198,147.1348,-38.4737,Unassigned,,
+199,147.4367,-40.9507,Unassigned,,
+200,150.1102,-34.152,South East Coast (NSW),NSW,HAWKESBURY
+201,144.2687,-18.5966,Carpentaria Coast,QLD,
+202,149.9024,-35.9598,South East Coast (NSW),NSW,MORUYA
+203,150.9844,-29.3952,Murray-Darling Basin,NSW,MACINTYRE
+204,141.4493,-37.892,South East Coast (Victoria),VIC,
+205,147.4055,-35.5434,Murray-Darling Basin,NSW,MURRAY
+206,153.1625,-31.3368,Unassigned,,
+207,151.964,-33.4155,Unassigned,,
+208,146.3309,-31.9346,Murray-Darling Basin,NSW,MACQUARIE
+209,142.2509,-34.0995,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+210,143.5678,-18.1338,Carpentaria Coast,QLD,
+211,149.5964,-25.1437,North East Coast,QLD,
+212,148.6534,-28.5422,Murray-Darling Basin,QLD,
+213,138.892,-35.271,Murray-Darling Basin,SA,
+214,145.4441,-37.1116,Murray-Darling Basin,VIC,
+215,146.8416,-41.4019,Tasmania,TAS,
+216,139.1643,-35.2891,Murray-Darling Basin,SA,
+217,139.0635,-33.4851,Murray-Darling Basin,SA,
+218,142.2634,-33.8748,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+219,149.0543,-22.2179,North East Coast,QLD,
+220,144.3655,-35.7406,Murray-Darling Basin,NSW,MURRAY
+221,147.1397,-40.9515,Unassigned,,
+222,152.9235,-27.298,North East Coast,QLD,
+223,141.9126,-35.2116,Murray-Darling Basin,VIC,
+224,141.7249,-33.8528,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+225,151.9899,-28.9109,Murray-Darling Basin,NSW,MACINTYRE
+226,150.39,-34.3699,South East Coast (NSW),NSW,HAWKESBURY
+227,145.0201,-42.2856,Unassigned,,
+228,149.8939,-27.1683,Murray-Darling Basin,QLD,
+229,145.0476,-41.3854,Tasmania,TAS,
+230,144.5714,-37.998,South East Coast (Victoria),VIC,
+231,144.6351,-35.9716,Murray-Darling Basin,NSW,MURRAY
+232,144.0644,-36.4096,Murray-Darling Basin,VIC,
+233,149.6635,-28.0751,Murray-Darling Basin,QLD,
+234,148.3606,-42.5197,Unassigned,,
+235,145.7438,-35.9883,Murray-Darling Basin,VIC,
+236,149.1143,-37.5535,South East Coast (Victoria),VIC,
+237,150.5309,-23.0947,North East Coast,QLD,
+238,151.0316,-23.5336,North East Coast,,
+239,142.8025,-33.8943,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+240,147.4044,-35.318,Murray-Darling Basin,NSW,MURRUMBIDGEE
+241,147.8532,-24.0352,North East Coast,QLD,
+242,152.7434,-28.6558,South East Coast (NSW),NSW,RICHMOND
+243,147.6163,-25.8425,Murray-Darling Basin,QLD,
+244,151.8147,-24.8629,North East Coast,QLD,
+245,146.6232,-24.2629,North East Coast,QLD,
+246,150.525,-22.8693,North East Coast,QLD,
+247,144.741,-41.6049,Unassigned,,
+248,148.0651,-19.517,Unassigned,,
+249,145.9207,-19.5169,North East Coast,QLD,
+250,143.5566,-35.2696,Murray-Darling Basin,VIC,
+251,146.3997,-18.8414,Unassigned,,
+252,144.6215,-36.422,Murray-Darling Basin,VIC,
+253,141.1562,-34.2772,Murray-Darling Basin,VIC,
+254,141.4265,-34.2898,Murray-Darling Basin,VIC,
+255,141.6969,-34.3019,Murray-Darling Basin,VIC,
+256,141.9675,-34.3133,Murray-Darling Basin,VIC,
+257,142.5092,-34.3344,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+258,142.7802,-34.3441,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+259,147.1279,-34.4168,Murray-Darling Basin,NSW,MURRUMBIDGEE
+260,148.216,-34.4108,Murray-Darling Basin,NSW,MURRUMBIDGEE
+261,148.488,-34.4078,Murray-Darling Basin,NSW,MURRUMBIDGEE
+262,149.0317,-34.4,Murray-Darling Basin,NSW,LACHLAN
+263,140.5819,-34.6982,Murray-Darling Basin,SA,
+264,141.1247,-34.7257,Murray-Darling Basin,VIC,
+265,146.841,-41.627,Tasmania,TAS,
+266,141.3965,-34.7386,Murray-Darling Basin,VIC,
+267,149.5288,-32.8129,Murray-Darling Basin,NSW,MACQUARIE
+268,149.8881,-26.9428,Murray-Darling Basin,QLD,
+269,143.3546,-17.0019,Carpentaria Coast,QLD,
+270,152.0704,-25.0796,North East Coast,QLD,
+271,145.6964,-17.7082,North East Coast,QLD,
+272,145.0609,-40.9353,Tasmania,TAS,
+273,146.8376,-42.978,Tasmania,TAS,
+274,146.2923,-36.6689,Murray-Darling Basin,VIC,
+275,147.7466,-42.0751,Tasmania,TAS,
+276,147.3494,-19.0679,Unassigned,,
+277,146.6277,-22.6821,North East Coast,QLD,
+278,143.8383,-16.1072,Carpentaria Coast,QLD,
+279,144.3199,-14.9847,North East Coast,QLD,
+280,144.5522,-14.9874,North East Coast,QLD,
+281,144.2651,-18.8223,Carpentaria Coast,QLD,
+282,146.2943,-36.4436,Murray-Darling Basin,VIC,
+283,144.3115,-37.3166,Murray-Darling Basin,VIC,
+284,148.7369,-33.2774,Murray-Darling Basin,NSW,LACHLAN
+285,137.1267,-36.2606,Unassigned,,
+286,147.8353,-21.0995,North East Coast,QLD,
+287,146.1613,-19.0664,North East Coast,QLD,
+288,146.5769,-35.7687,Murray-Darling Basin,NSW,MURRAY
+289,149.3994,-27.6288,Murray-Darling Basin,QLD,
+290,148.4101,-29.4474,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+291,144.0027,-37.9849,South East Coast (Victoria),VIC,
+292,150.3978,-27.157,Murray-Darling Basin,QLD,
+293,151.4595,-28.479,Murray-Darling Basin,QLD,
+294,151.4225,-27.579,Murray-Darling Basin,QLD,
+295,144.7845,-14.9897,North East Coast,QLD,
+296,144.536,-16.3422,Carpentaria Coast,QLD,
+297,145.4394,-37.3368,Murray-Darling Basin,VIC,
+298,142.9004,-16.3167,Carpentaria Coast,QLD,
+299,143.1339,-16.3212,Carpentaria Coast,QLD,
+300,144.3195,-37.0915,Murray-Darling Basin,VIC,
+301,151.6943,-28.0206,Murray-Darling Basin,QLD,
+302,150.7499,-22.1877,Unassigned,,
+303,145.903,-22.0013,North East Coast,QLD,
+304,146.1566,-19.97,North East Coast,QLD,
+305,147.4541,-43.4274,Unassigned,,
+306,147.665,-33.5132,Murray-Darling Basin,NSW,LACHLAN
+307,146.159,-19.5182,North East Coast,QLD,
+308,150.2129,-29.4161,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+309,145.4621,-36.2104,Murray-Darling Basin,VIC,
+310,146.8514,-36.8963,Murray-Darling Basin,VIC,
+311,152.6384,-26.6346,North East Coast,QLD,
+312,145.7072,-16.1267,Unassigned,,
+313,145.4918,-34.633,Murray-Darling Basin,NSW,MURRUMBIDGEE
+314,149.0052,-33.2733,Murray-Darling Basin,NSW,MACQUARIE
+315,152.1691,-27.328,North East Coast,QLD,
+316,144.2861,-17.468,Carpentaria Coast,QLD,
+317,145.7776,-33.7344,Murray-Darling Basin,NSW,LACHLAN
+318,148.4648,-33.0554,Murray-Darling Basin,NSW,LACHLAN
+319,145.3171,-42.5154,Tasmania,TAS,
+320,148.3544,-24.9345,North East Coast,QLD,
+321,152.9153,-31.5735,Unassigned,,
+322,144.3022,-16.3393,Carpentaria Coast,QLD,
+323,148.5579,-38.0128,Unassigned,,
+324,146.3873,-22.0039,North East Coast,QLD,
+325,142.8537,-38.1752,South East Coast (Victoria),VIC,
+326,152.4429,-27.7678,North East Coast,QLD,
+327,142.0156,-37.9174,South East Coast (Victoria),VIC,
+328,147.1125,-20.1979,North East Coast,QLD,
+329,149.1017,-37.1031,South East Coast (Victoria),NSW,SNOWY
+330,141.1664,-37.8782,South East Coast (Victoria),VIC,
+331,147.7414,-41.6248,Tasmania,TAS,
+332,148.99,-32.5972,Murray-Darling Basin,NSW,MACQUARIE
+333,144.7331,-19.2801,North East Coast,QLD,
+334,143.8043,-35.9523,Murray-Darling Basin,VIC,
+335,145.693,-18.16,North East Coast,QLD,
+336,147.1421,-42.0774,Tasmania,TAS,
+337,151.9685,-28.4613,Murray-Darling Basin,QLD,
+338,149.5515,-22.8879,North East Coast,QLD,
+339,147.9625,-35.991,Murray-Darling Basin,NSW,MURRAY
+340,145.1406,-38.0084,South East Coast (Victoria),VIC,
+341,142.5554,-38.3894,South East Coast (Victoria),VIC,
+342,151.8413,-25.5378,North East Coast,QLD,
+343,142.1863,-35.2228,Murray-Darling Basin,VIC,
+344,144.0397,-18.1417,Carpentaria Coast,QLD,
+345,144.7481,-18.1513,Carpentaria Coast,QLD,
+346,151.2414,-29.3873,Murray-Darling Basin,NSW,MACINTYRE
+347,146.635,-19.7457,North East Coast,QLD,
+348,142.6858,-36.1425,Murray-Darling Basin,VIC,
+349,153.1773,-31.5611,Unassigned,,
+350,144.7774,-15.6673,North East Coast,QLD,
+351,145.5078,-33.7315,Murray-Darling Basin,NSW,LACHLAN
+352,140.1985,-36.0267,South East Coast (Victoria),SA,
+353,146.3173,-33.7386,Murray-Darling Basin,NSW,LACHLAN
+354,149.9687,-29.8727,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+355,144.032,-18.593,Carpentaria Coast,QLD,
+356,153.7603,-28.6087,Unassigned,,
+357,137.7285,-35.8602,South Australian Gulf,,
+358,143.0926,-33.4533,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+359,146.8505,-37.347,South East Coast (Victoria),VIC,
+360,137.264,-35.1501,South Australian Gulf,SA,
+361,151.4408,-28.029,Murray-Darling Basin,QLD,
+362,152.1587,-27.1032,North East Coast,QLD,
+363,143.8902,-33.7013,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+364,150.1652,-27.8389,Murray-Darling Basin,QLD,
+365,145.3049,-42.9655,Unassigned,,
+366,146.2244,-42.9754,Tasmania,TAS,
+367,144.7451,-18.3771,North East Coast,QLD,
+368,149.8393,-34.1586,Murray-Darling Basin,NSW,LACHLAN
+369,146.286,-37.345,Murray-Darling Basin,VIC,
+370,148.5085,-35.5346,Murray-Darling Basin,NSW,MURRUMBIDGEE
+371,146.8732,-20.1979,North East Coast,QLD,
+372,145.9789,-39.1451,Unassigned,,
+373,147.7338,-40.9492,Tasmania,TAS,
+374,148.5002,-35.0839,Murray-Darling Basin,NSW,MURRUMBIDGEE
+375,149.0773,-36.2022,Murray-Darling Basin,NSW,MURRUMBIDGEE
+376,152.4039,-31.8213,South East Coast (NSW),NSW,MANNING
+377,141.9941,-33.8641,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+378,139.7884,-34.4288,Murray-Darling Basin,SA,
+379,146.5643,-38.0223,South East Coast (Victoria),VIC,
+380,151.8323,-25.3129,North East Coast,QLD,
+381,147.8609,-25.164,Murray-Darling Basin,QLD,
+382,146.1657,-18.1627,Unassigned,,
+383,149.9191,-36.41,South East Coast (NSW),NSW,BEGA
+384,145.928,-18.3874,North East Coast,QLD,
+385,140.0368,-37.8166,Unassigned,,
+386,150.1526,-35.2775,South East Coast (NSW),NSW,CLYDE
+387,143.3516,-33.6866,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+388,145.698,-17.4823,North East Coast,QLD,
+389,144.9683,-33.7238,Murray-Darling Basin,NSW,LACHLAN
+390,148.3232,-40.7188,Unassigned,,
+391,149.5099,-32.137,Murray-Darling Basin,NSW,MACQUARIE
+392,139.2282,-34.619,Murray-Darling Basin,SA,
+393,146.8543,-35.3186,Murray-Darling Basin,NSW,MURRUMBIDGEE
+394,148.2732,-38.0162,Unassigned,,
+395,142.7574,-34.7937,Murray-Darling Basin,VIC,
+396,147.6813,-35.5421,Murray-Darling Basin,NSW,MURRUMBIDGEE
+397,143.8654,-34.3767,Murray-Darling Basin,NSW,MURRUMBIDGEE
+398,143.3674,-16.3253,Carpentaria Coast,QLD,
+399,143.601,-16.3292,Carpentaria Coast,QLD,
+400,139.3301,-33.5019,Murray-Darling Basin,SA,
+401,153.4654,-27.9485,Unassigned,,
+402,143.9841,-38.4349,South East Coast (Victoria),VIC,
+403,142.6816,-15.636,Carpentaria Coast,QLD,
+404,147.1416,-41.8522,Tasmania,TAS,
+405,143.5931,-16.7804,Carpentaria Coast,QLD,
+406,153.3494,-30.203,Unassigned,,
+407,146.3434,-30.1301,Murray-Darling Basin,NSW,MACQUARIE
+408,140.3987,-33.5638,Murray-Darling Basin,SA,
+409,144.5388,-16.1164,Carpentaria Coast,QLD,
+410,145.0015,-16.573,Carpentaria Coast,QLD,
+411,141.6827,-34.5263,Murray-Darling Basin,VIC,
+412,146.086,-29.9029,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+413,143.7954,-18.5891,Carpentaria Coast,QLD,
+414,149.5232,-21.3085,Unassigned,,
+415,140.6664,-33.5779,Murray-Darling Basin,SA,
+416,144.4223,-33.939,Murray-Darling Basin,NSW,LACHLAN
+417,150.2494,-30.5424,Murray-Darling Basin,NSW,NAMOI
+418,141.2022,-33.6043,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+419,146.572,-36.6703,Murray-Darling Basin,VIC,
+420,151.6846,-27.7957,Murray-Darling Basin,QLD,
+421,144.6549,-35.2959,Murray-Darling Basin,NSW,MURRAY
+422,147.9571,-35.5403,Murray-Darling Basin,NSW,MURRUMBIDGEE
+423,144.4016,-34.6147,Murray-Darling Basin,NSW,MURRUMBIDGEE
+424,148.7892,-35.7562,Murray-Darling Basin,NSW,MURRUMBIDGEE
+425,147.9341,-33.5115,Murray-Darling Basin,NSW,LACHLAN
+426,140.8837,-37.8638,South East Coast (Victoria),SA,
+427,145.7402,-36.2136,Murray-Darling Basin,VIC,
+428,144.0472,-17.6904,Carpentaria Coast,QLD,
+429,139.3944,-35.7534,Murray-Darling Basin,SA,
+430,143.3632,-16.5509,Carpentaria Coast,QLD,
+431,147.5955,-21.3263,North East Coast,QLD,
+432,146.3955,-19.971,North East Coast,QLD,
+433,144.4501,-41.3737,Unassigned,,
+434,143.5849,-17.2316,Carpentaria Coast,QLD,
+435,142.6719,-16.0867,Carpentaria Coast,QLD,
+436,144.5182,-17.6969,Carpentaria Coast,QLD,
+437,144.7538,-17.6997,Carpentaria Coast,QLD,
+438,150.2272,-29.8666,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+439,149.3828,-37.0978,South East Coast (Victoria),NSW,GENOA
+440,142.734,-35.2434,Murray-Darling Basin,VIC,
+441,145.9407,-41.6223,Tasmania,TAS,
+442,138.6658,-34.8063,South Australian Gulf,SA,
+443,140.6012,-37.8488,South East Coast (Victoria),SA,
+444,140.1134,-33.7731,Murray-Darling Basin,SA,
+445,148.9951,-32.8226,Murray-Darling Basin,NSW,MACQUARIE
+446,151.9374,-27.7868,Murray-Darling Basin,QLD,
+447,151.4166,-33.211,South East Coast (NSW),NSW,LAKE.MACQUARIE/TUGGERAH.LAKES
+448,150.9932,-29.6203,Murray-Darling Basin,NSW,MACINTYRE
+449,139.0428,-33.7084,Murray-Darling Basin,SA,
+450,141.4704,-33.6166,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+451,141.7387,-33.6283,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+452,142.0072,-33.6395,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+453,142.698,-35.9177,Murray-Darling Basin,VIC,
+454,147.8907,-29.0006,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+455,150.6516,-34.1371,South East Coast (NSW),NSW,HAWKESBURY
+456,146.5871,-33.7398,Murray-Darling Basin,NSW,MURRUMBIDGEE
+457,146.1709,-17.0329,Unassigned,,
+458,147.7546,-42.7505,Tasmania,TAS,
+459,152.8655,-26.1753,North East Coast,QLD,
+460,146.3118,-34.4149,Murray-Darling Basin,NSW,MURRUMBIDGEE
+461,145.7291,-36.8896,Murray-Darling Basin,VIC,
+462,146.5838,-34.4162,Murray-Darling Basin,NSW,MURRUMBIDGEE
+463,146.2382,-41.8498,Tasmania,TAS,
+464,147.1447,-43.2031,Tasmania,TAS,
+465,148.8151,-36.8825,South East Coast (Victoria),NSW,SNOWY
+466,151.2895,-30.5122,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+467,144.9239,-35.5262,Murray-Darling Basin,NSW,MURRAY
+468,145.2417,-15.8974,North East Coast,QLD,
+469,145.1573,-37.3328,Murray-Darling Basin,VIC,
+470,147.8577,-24.7125,North East Coast,QLD,
+471,148.5437,-19.7394,Unassigned,,
+472,146.8711,-22.6825,North East Coast,QLD,
+473,146.3863,-22.2297,North East Coast,QLD,
+474,146.4021,-18.1635,Unassigned,,
+475,140.865,-38.0879,Unassigned,,
+476,146.0008,-37.5682,Murray-Darling Basin,VIC,
+477,146.563,-38.2476,South East Coast (Victoria),VIC,
+478,152.1409,-31.8323,South East Coast (NSW),NSW,MANNING
+479,143.0825,-33.6783,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+480,146.1601,-19.2923,North East Coast,QLD,
+481,145.4577,-36.4357,Murray-Darling Basin,VIC,
+482,143.7184,-37.9773,South East Coast (Victoria),VIC,
+483,143.0407,-34.578,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+484,150.2068,-36.6279,Unassigned,,
+485,150.9756,-35.2533,Unassigned,,
+486,147.9027,-30.3542,Murray-Darling Basin,NSW,CASTLEREAGH
+487,146.8482,-38.4736,South East Coast (Victoria),VIC,
+488,152.2453,-28.9012,South East Coast (NSW),NSW,CLARENCE
+489,150.8914,-33.4538,South East Coast (NSW),NSW,HAWKESBURY
+490,143.5765,-17.6827,Carpentaria Coast,QLD,
+491,147.3561,-22.0046,North East Coast,QLD,
+492,149.1642,-28.535,Murray-Darling Basin,QLD,
+493,150.7745,-23.0891,Unassigned,,
+494,144.358,-35.9658,Murray-Darling Basin,VIC,
+495,149.5224,-32.5876,Murray-Darling Basin,NSW,MACQUARIE
+496,149.633,-36.1913,South East Coast (NSW),NSW,TUROSS
+497,149.9107,-36.1849,South East Coast (NSW),NSW,TUROSS
+498,152.1285,-31.6076,South East Coast (NSW),NSW,MANNING
+499,149.3035,-34.3952,Murray-Darling Basin,NSW,LACHLAN
+500,146.2964,-36.2182,Murray-Darling Basin,VIC,
+501,146.5745,-36.2195,Murray-Darling Basin,VIC,
+502,144.1521,-33.933,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+503,144.6926,-33.9443,Murray-Darling Basin,NSW,LACHLAN
+504,150.3544,-33.4696,South East Coast (NSW),NSW,HAWKESBURY
+505,145.0169,-14.9919,North East Coast,QLD,
+506,145.6011,-43.4198,Unassigned,,
+507,149.2859,-21.5376,North East Coast,QLD,
+508,148.0273,-40.7218,Unassigned,,
+509,137.0479,-34.6838,Unassigned,,
+510,146.8691,-24.7149,Murray-Darling Basin,QLD,
+511,151.0048,-22.6325,Unassigned,,
+512,143.8158,-17.4611,Carpentaria Coast,QLD,
+513,151.1872,-28.037,Murray-Darling Basin,QLD,
+514,146.3326,-31.7091,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+515,149.6061,-25.5948,North East Coast,QLD,
+516,141.9404,-34.7625,Murray-Darling Basin,VIC,
+517,145.3111,-42.7405,Unassigned,,
+518,148.1474,-28.9987,Murray-Darling Basin,QLD,
+519,148.1069,-24.9366,North East Coast,QLD,
+520,146.2187,-43.4256,Tasmania,TAS,
+521,144.1992,-40.242,Unassigned,,
+522,148.2655,-37.5657,South East Coast (Victoria),VIC,
+523,145.3231,-42.2904,Unassigned,,
+524,140.7321,-36.2809,South East Coast (Victoria),SA,
+525,147.1352,-38.699,Unassigned,,
+526,146.1451,-22.0028,North East Coast,QLD,
+527,148.2096,-33.96,Murray-Darling Basin,NSW,LACHLAN
+528,150.372,-33.9197,South East Coast (NSW),NSW,HAWKESBURY
+529,138.3483,-35.2331,Unassigned,,
+530,138.7325,-34.137,South Australian Gulf,SA,
+531,139.0009,-34.1549,South Australian Gulf,SA,
+532,139.5385,-34.189,Murray-Darling Basin,SA,
+533,148.5531,-37.7876,South East Coast (Victoria),VIC,
+534,139.8076,-34.2052,Murray-Darling Basin,SA,
+535,151.4511,-33.8854,Unassigned,,
+536,137.7339,-33.3921,Unassigned,,
+537,137.9993,-33.4118,South Australian Gulf,SA,
+538,152.3471,-25.7453,North East Coast,QLD,
+539,144.4086,-34.3894,Murray-Darling Basin,NSW,MURRUMBIDGEE
+540,152.6532,-31.5854,South East Coast (NSW),NSW,HASTINGS
+541,145.224,-34.404,Murray-Darling Basin,NSW,MURRUMBIDGEE
+542,148.0414,-41.6224,Tasmania,TAS,
+543,146.5708,-36.8956,Murray-Darling Basin,VIC,
+544,152.8597,-30.676,South East Coast (NSW),NSW,BELLINGER
+545,153.4789,-28.1727,South East Coast (NSW),NSW,TWEED
+546,143.8273,-16.7841,Carpentaria Coast,QLD,
+547,144.7798,-15.4414,North East Coast,QLD,
+548,146.5669,-37.5717,South East Coast (Victoria),VIC,
+549,147.7313,-40.724,Unassigned,,
+550,146.8358,-43.6533,Unassigned,,
+551,152.2119,-28.227,Murray-Darling Basin,QLD,
+552,146.585,-34.1907,Murray-Darling Basin,NSW,MURRUMBIDGEE
+553,144.762,-17.0223,Carpentaria Coast,QLD,
+554,144.9967,-17.0247,Carpentaria Coast,QLD,
+555,146.1578,-19.7441,North East Coast,QLD,
+556,148.5526,-20.6427,North East Coast,QLD,
+557,140.2177,-35.8029,South East Coast (Victoria),SA,
+558,142.3822,-36.5815,Murray-Darling Basin,VIC,
+559,145.2143,-34.8547,Murray-Darling Basin,NSW,MURRUMBIDGEE
+560,145.4717,-16.3511,Unassigned,,
+561,145.7057,-16.3526,Unassigned,,
+562,144.1056,-35.284,Murray-Darling Basin,NSW,MURRAY
+563,143.0722,-33.9033,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+564,144.0472,-36.8597,Murray-Darling Basin,VIC,
+565,151.6486,-32.5269,South East Coast (NSW),NSW,HUNTER
+566,151.3404,-31.6369,South East Coast (NSW),NSW,MANNING
+567,147.4525,-43.2023,Unassigned,,
+568,149.7858,-22.4327,North East Coast,QLD,
+569,141.3501,-35.4116,Murray-Darling Basin,VIC,
+570,142.6482,-36.8167,Murray-Darling Basin,VIC,
+571,139.3512,-36.2002,Unassigned,,
+572,145.4735,-16.1251,Unassigned,,
+573,153.1335,-30.8883,Unassigned,,
+574,147.1129,-20.6497,North East Coast,QLD,
+575,148.5503,-20.4169,North East Coast,QLD,
+576,143.7766,-36.6274,Murray-Darling Basin,VIC,
+577,141.5786,-36.0974,Murray-Darling Basin,VIC,
+578,150.144,-35.0524,South East Coast (NSW),NSW,SHOALHAVEN
+579,139.5186,-34.4126,Murray-Darling Basin,SA,
+580,153.1624,-27.0627,North East Coast,,
+581,150.9015,-33.6788,South East Coast (NSW),NSW,HAWKESBURY
+582,145.4626,-17.4806,North East Coast,QLD,
+583,143.8235,-17.0098,Carpentaria Coast,QLD,
+584,148.0601,-42.748,Unassigned,,
+585,143.1469,-15.6447,Carpentaria Coast,QLD,
+586,144.3505,-36.1909,Murray-Darling Basin,VIC,
+587,152.8999,-26.849,North East Coast,QLD,
+588,145.6896,-18.6118,North East Coast,QLD,
+589,145.6263,-42.2944,Tasmania,TAS,
+590,142.1319,-36.1212,Murray-Darling Basin,VIC,
+591,146.5827,-34.6416,Murray-Darling Basin,NSW,MURRUMBIDGEE
+592,150.7191,-29.1775,Murray-Darling Basin,NSW,MACINTYRE
+593,149.6691,-28.3005,Murray-Darling Basin,QLD,
+594,143.8488,-15.4302,North East Coast,QLD,
+595,148.5669,-21.9975,North East Coast,QLD,
+596,147.1122,-19.746,North East Coast,QLD,
+597,145.9139,-43.198,Tasmania,,
+598,145.7019,-38.4666,South East Coast (Victoria),VIC,
+599,147.1344,-38.2484,South East Coast (Victoria),VIC,
+600,142.5211,-34.1096,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+601,149.0384,-21.0893,North East Coast,QLD,
+602,140.4926,-35.8182,South East Coast (Victoria),SA,
+603,140.7676,-35.8328,South East Coast (Victoria),SA,
+604,141.594,-35.873,Murray-Darling Basin,VIC,
+605,141.8697,-35.8851,Murray-Darling Basin,VIC,
+606,142.1457,-35.8966,Murray-Darling Basin,VIC,
+607,148.1765,-31.4798,Murray-Darling Basin,NSW,MACQUARIE
+608,146.8723,-21.3273,North East Coast,QLD,
+609,143.1383,-16.0957,Carpentaria Coast,QLD,
+610,140.5991,-34.4742,Murray-Darling Basin,SA,
+611,140.8698,-34.4881,Murray-Darling Basin,SA,
+612,146.8555,-34.6423,Murray-Darling Basin,NSW,MURRUMBIDGEE
+613,145.4548,-18.3842,North East Coast,QLD,
+614,139.022,-33.9317,Murray-Darling Basin,SA,
+615,141.1406,-34.5015,Murray-Darling Basin,VIC,
+616,146.319,-33.5131,Murray-Darling Basin,NSW,LACHLAN
+617,152.8462,-30.4516,South East Coast (NSW),NSW,BELLINGER
+618,146.8727,-20.8756,North East Coast,QLD,
+619,143.8078,-17.9123,Carpentaria Coast,QLD,
+620,147.113,-20.8756,North East Coast,QLD,
+621,144.0616,-16.7876,Carpentaria Coast,QLD,
+622,151.4395,-33.6606,Unassigned,,
+623,147.4163,-37.5717,South East Coast (Victoria),VIC,
+624,149.3318,-24.2455,North East Coast,QLD,
+625,149.5778,-24.2415,North East Coast,QLD,
+626,148.3594,-25.386,Murray-Darling Basin,QLD,
+627,152.3675,-26.1948,North East Coast,QLD,
+628,146.874,-19.2942,Unassigned,,
+629,145.3465,-41.3901,Tasmania,TAS,
+630,148.3368,-41.3942,Unassigned,,
+631,152.0521,-24.6298,North East Coast,QLD,
+632,146.6205,-25.166,Murray-Darling Basin,QLD,
+633,145.1789,-36.4318,Murray-Darling Basin,VIC,
+634,145.6711,-20.8705,North East Coast,QLD,
+635,145.9853,-38.6946,South East Coast (Victoria),VIC,
+636,147.4476,-42.5269,Tasmania,TAS,
+637,146.0126,-36.6669,Murray-Darling Basin,VIC,
+638,147.8341,-20.8736,North East Coast,QLD,
+639,149.316,-34.8457,Murray-Darling Basin,NSW,LACHLAN
+640,150.9539,-34.8035,Unassigned,,
+641,150.9326,-34.3536,Unassigned,,
+642,137.6857,-33.8372,South Australian Gulf,SA,
+643,148.6191,-40.715,Unassigned,,
+644,137.9524,-33.8572,South Australian Gulf,SA,
+645,138.2195,-33.8767,South Australian Gulf,SA,
+646,140.3641,-34.0118,Murray-Darling Basin,SA,
+647,140.6331,-34.0261,Murray-Darling Basin,SA,
+648,140.9023,-34.0398,Murray-Darling Basin,SA,
+649,142.7914,-34.1192,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+650,144.1446,-34.1582,Murray-Darling Basin,NSW,LACHLAN
+651,143.7859,-36.4024,Murray-Darling Basin,VIC,
+652,146.2881,-37.1196,Murray-Darling Basin,VIC,
+653,148.7599,-34.4042,Murray-Darling Basin,NSW,LACHLAN
+654,144.5934,-37.3226,Murray-Darling Basin,VIC,
+655,151.8777,-31.8427,South East Coast (NSW),NSW,MANNING
+656,139.9431,-35.787,South East Coast (Victoria),SA,
+657,147.4175,-37.7971,South East Coast (Victoria),VIC,
+658,147.1324,-37.1217,South East Coast (Victoria),VIC,
+659,144.5303,-16.7938,Carpentaria Coast,QLD,
+660,144.7647,-16.7965,Carpentaria Coast,QLD,
+661,143.5722,-17.9083,Carpentaria Coast,QLD,
+662,145.1736,-36.657,Murray-Darling Basin,VIC,
+663,144.0435,-17.916,Carpentaria Coast,QLD,
+664,147.4508,-42.9772,Unassigned,,
+665,146.8496,-37.7977,South East Coast (Victoria),VIC,
+666,149.3419,-35.7467,Murray-Darling Basin,NSW,MURRUMBIDGEE
+667,145.2334,-33.9533,Murray-Darling Basin,NSW,MURRUMBIDGEE
+668,146.0474,-33.7368,Murray-Darling Basin,NSW,LACHLAN
+669,144.4413,-41.5987,Unassigned,,
+670,140.3107,-34.6836,Murray-Darling Basin,SA,
+671,137.3429,-34.4834,Unassigned,,
+672,147.9247,-32.6096,Murray-Darling Basin,NSW,MACQUARIE
+673,147.9652,-36.2164,Murray-Darling Basin,VIC,
+674,149.1047,-25.3772,North East Coast,QLD,
+675,144.4987,-19.0513,Carpentaria Coast,QLD,
+676,138.1493,-34.5451,Unassigned,,
+677,138.4186,-34.5644,South Australian Gulf,SA,
+678,138.9581,-34.6014,South Australian Gulf,SA,
+679,139.4985,-34.6361,Murray-Darling Basin,SA,
+680,153.7318,-28.1605,Unassigned,,
+681,148.392,-28.0939,Murray-Darling Basin,QLD,
+682,149.9177,-28.0699,Murray-Darling Basin,QLD,
+683,150.1717,-28.0642,Murray-Darling Basin,QLD,
+684,149.9056,-27.6191,Murray-Darling Basin,QLD,
+685,150.4116,-27.6076,Murray-Darling Basin,QLD,
+686,150.6644,-27.6011,Murray-Darling Basin,QLD,
+687,150.9172,-27.5942,Murray-Darling Basin,QLD,
+688,137.4283,-36.0609,Unassigned,,
+689,151.1699,-27.5868,Murray-Darling Basin,QLD,
+690,142.5691,-38.1647,South East Coast (Victoria),VIC,
+691,145.937,-41.8474,Tasmania,TAS,
+692,137.8802,-34.5251,South Australian Gulf,SA,
+693,149.2396,-31.9166,Murray-Darling Basin,NSW,CASTLEREAGH
+694,141.6538,-34.9753,Murray-Darling Basin,VIC,
+695,143.5076,-36.3946,Murray-Darling Basin,VIC,
+696,153.2389,-28.4089,South East Coast (NSW),NSW,TWEED
+697,144.2702,-38.4419,Unassigned,,
+698,152.3909,-31.5968,South East Coast (NSW),NSW,HASTINGS
+699,152.9725,-28.1959,North East Coast,QLD,
+700,146.5425,-41.4011,Tasmania,TAS,
+701,144.5861,-37.5478,South East Coast (Victoria),VIC,
+702,145.9977,-37.7935,South East Coast (Victoria),VIC,
+703,138.1729,-34.3223,Unassigned,,
+704,138.4416,-34.3415,South Australian Gulf,SA,
+705,138.7105,-34.3601,South Australian Gulf,SA,
+706,150.0938,-33.7017,South East Coast (NSW),NSW,HAWKESBURY
+707,138.9796,-34.3782,South Australian Gulf,SA,
+708,141.954,-34.5379,Murray-Darling Basin,VIC,
+709,142.4971,-34.5592,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+710,150.296,-31.8936,South East Coast (NSW),NSW,HUNTER
+711,152.1484,-26.8784,North East Coast,QLD,
+712,147.3938,-33.0634,Murray-Darling Basin,NSW,LACHLAN
+713,138.0019,-35.8812,South Australian Gulf,,
+714,148.4961,-34.8586,Murray-Darling Basin,NSW,MURRUMBIDGEE
+715,145.4486,-19.0618,North East Coast,QLD,
+716,146.8736,-19.746,North East Coast,QLD,
+717,153.2792,-29.0818,South East Coast (NSW),NSW,RICHMOND
+718,150.0919,-25.1342,North East Coast,QLD,
+719,148.8098,-36.6573,South East Coast (Victoria),NSW,SNOWY
+720,147.9156,-31.7075,Murray-Darling Basin,NSW,MACQUARIE
+721,140.4157,-33.3398,Murray-Darling Basin,SA,
+722,145.1841,-36.2065,Murray-Darling Basin,VIC,
+723,149.2735,-33.2687,Murray-Darling Basin,NSW,MACQUARIE
+724,147.6775,-35.0913,Murray-Darling Basin,NSW,MURRUMBIDGEE
+725,147.7288,-40.4988,Unassigned,,
+726,139.864,-33.534,Murray-Darling Basin,SA,
+727,147.6633,-33.2877,Murray-Darling Basin,NSW,LACHLAN
+728,150.4176,-35.045,South East Coast (NSW),NSW,SHOALHAVEN
+729,140.3815,-33.7878,Murray-Darling Basin,SA,
+730,140.6498,-33.802,Murray-Darling Basin,SA,
+731,147.6667,-33.7387,Murray-Darling Basin,NSW,LACHLAN
+732,147.9366,-33.7369,Murray-Darling Basin,NSW,LACHLAN
+733,150.102,-33.9269,South East Coast (NSW),NSW,HAWKESBURY
+734,142.5329,-33.8849,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+735,148.3147,-20.8706,North East Coast,QLD,
+736,145.3688,-40.4896,Unassigned,,
+737,140.3465,-34.2357,Murray-Darling Basin,SA,
+738,149.8026,-33.0325,Murray-Darling Basin,NSW,MACQUARIE
+739,149.621,-26.2713,North East Coast,QLD,
+740,144.9466,-34.625,Murray-Darling Basin,NSW,MURRUMBIDGEE
+741,152.4655,-28.2171,North East Coast,QLD,
+742,149.0511,-21.9922,North East Coast,QLD,
+743,144.5119,-18.1484,Carpentaria Coast,QLD,
+744,140.4175,-36.7138,South East Coast (Victoria),SA,
+745,147.3573,-22.4563,North East Coast,QLD,
+746,148.3188,-40.4936,Unassigned,,
+747,145.4681,-16.8029,North East Coast,QLD,
+748,140.8024,-35.3846,Murray-Darling Basin,SA,
+749,140.1313,-33.5492,Murray-Darling Basin,SA,
+750,144.3142,-15.4363,North East Coast,QLD,
+751,153.2128,-27.9602,North East Coast,QLD,
+752,151.1491,-33.2202,South East Coast (NSW),NSW,HAWKESBURY
+753,144.7724,-16.119,Carpentaria Coast,QLD,
+754,139.769,-34.6525,Murray-Darling Basin,SA,
+755,149.213,-30.7896,Murray-Darling Basin,NSW,NAMOI
+756,147.1263,-33.2894,Murray-Darling Basin,NSW,LACHLAN
+757,141.5473,-36.5461,South East Coast (Victoria),VIC,
+758,137.9046,-34.3025,South Australian Gulf,SA,
+759,143.589,-17.006,Carpentaria Coast,QLD,
+760,153.0638,-29.7667,South East Coast (NSW),NSW,CLARENCE
+761,147.3615,-24.0371,North East Coast,QLD,
+762,148.1499,-29.2243,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+763,148.2363,-35.7631,Murray-Darling Basin,NSW,MURRAY
+764,144.9121,-35.9767,Murray-Darling Basin,NSW,MURRAY
+765,150.5599,-31.8865,South East Coast (NSW),NSW,HUNTER
+766,149.8623,-34.8341,South East Coast (NSW),NSW,SHOALHAVEN
+767,144.6803,-34.3949,Murray-Darling Basin,NSW,MURRUMBIDGEE
+768,144.9521,-34.3997,Murray-Darling Basin,NSW,MURRUMBIDGEE
+769,147.1119,-19.2942,Unassigned,,
+770,149.3485,-35.9719,Murray-Darling Basin,NSW,MURRUMBIDGEE
+771,145.9307,-17.9356,North East Coast,QLD,
+772,147.3508,-19.7457,North East Coast,QLD,
+773,145.4785,-15.4473,Unassigned,,
+774,144.3171,-15.2105,North East Coast,QLD,
+775,144.5496,-15.2132,North East Coast,QLD,
+776,148.0678,-43.1982,Unassigned,,
+777,151.0819,-25.1102,North East Coast,QLD,
+778,147.1152,-23.5859,North East Coast,QLD,
+779,143.7912,-18.8147,Carpentaria Coast,QLD,
+780,147.939,-33.9624,Murray-Darling Basin,NSW,LACHLAN
+781,143.342,-33.9116,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+782,140.8861,-34.264,Murray-Darling Basin,SA,
+783,144.4155,-34.1642,Murray-Darling Basin,NSW,LACHLAN
+784,144.9576,-34.1744,Murray-Darling Basin,NSW,MURRUMBIDGEE
+785,150.9253,-27.8194,Murray-Darling Basin,QLD,
+786,152.7936,-29.5538,South East Coast (NSW),NSW,CLARENCE
+787,147.116,-24.4891,North East Coast,QLD,
+788,144.065,-16.5619,Carpentaria Coast,QLD,
+789,150.8236,-31.8788,South East Coast (NSW),NSW,HUNTER
+790,140.0578,-37.5929,Unassigned,,
+791,149.9714,-37.7603,Unassigned,,
+792,140.6205,-37.6248,South East Coast (Victoria),SA,
+793,141.2859,-36.3088,South East Coast (Victoria),VIC,
+794,150.4366,-35.4951,Unassigned,,
+795,145.4699,-16.577,North East Coast,QLD,
+796,151.0677,-31.4206,Murray-Darling Basin,NSW,NAMOI
+797,146.8729,-20.6497,North East Coast,QLD,
+798,145.1893,-35.9812,Murray-Darling Basin,VIC,
+799,145.6947,-17.9341,North East Coast,QLD,
+800,142.6768,-15.8614,Carpentaria Coast,QLD,
+801,151.9173,-27.3371,Murray-Darling Basin,QLD,
+802,142.2126,-34.7735,Murray-Darling Basin,VIC,
+803,151.4501,-28.254,Murray-Darling Basin,QLD,
+804,146.021,-35.9909,Murray-Darling Basin,NSW,MURRAY
+805,145.3349,-41.8403,Tasmania,TAS,
+806,147.3843,-30.8079,Murray-Darling Basin,NSW,MACQUARIE
+807,139.9824,-35.3396,Murray-Darling Basin,SA,
+808,148.2226,-34.8616,Murray-Darling Basin,NSW,MURRUMBIDGEE
+809,143.2294,-36.3861,Murray-Darling Basin,VIC,
+810,141.8104,-36.783,Murray-Darling Basin,VIC,
+811,140.75,-36.0569,South East Coast (Victoria),SA,
+812,152.6495,-26.8592,North East Coast,QLD,
+813,143.8347,-16.3328,Carpentaria Coast,QLD,
+814,146.8399,-42.0774,Tasmania,TAS,
+815,149.0598,-35.5265,Murray-Darling Basin,NSW,A.C.T.
+816,149.2824,-21.3119,North East Coast,QLD,
+817,146.6252,-23.5855,North East Coast,QLD,
+818,148.5481,-20.1911,North East Coast,QLD,
+819,151.9017,-32.2921,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+820,149.8188,-24.0116,North East Coast,QLD,
+821,146.5882,-33.5143,Murray-Darling Basin,NSW,LACHLAN
+822,149.0655,-35.7517,Murray-Darling Basin,NSW,A.C.T.
+823,149.8091,-23.5605,North East Coast,QLD,
+824,149.362,-36.4223,Murray-Darling Basin,NSW,MURRUMBIDGEE
+825,145.9114,-20.8722,North East Coast,QLD,
+826,145.6501,-41.1689,Tasmania,TAS,
+827,149.3157,-23.343,North East Coast,QLD,
+828,150.3632,-33.6947,South East Coast (NSW),NSW,HAWKESBURY
+829,145.7365,-36.439,Murray-Darling Basin,VIC,
+830,146.0038,-37.3429,Murray-Darling Basin,VIC,
+831,151.9273,-27.562,Murray-Darling Basin,QLD,
+832,152.4098,-27.0937,North East Coast,QLD,
+833,153.2929,-29.3061,South East Coast (NSW),NSW,CLARENCE
+834,139.249,-34.3957,Murray-Darling Basin,SA,
+835,148.653,-42.0656,Unassigned,,
+836,150.9221,-34.1287,South East Coast (NSW),NSW,PORT.JACKSON/GEORGES.RIVER
+837,148.6265,-26.7374,Murray-Darling Basin,QLD,
+838,152.6722,-27.3084,North East Coast,QLD,
+839,152.9851,-28.4203,South East Coast (NSW),NSW,RICHMOND
+840,147.1171,-25.618,Murray-Darling Basin,QLD,
+841,147.8366,-21.3253,North East Coast,QLD,
+842,150.2162,-36.8529,Unassigned,,
+843,153.138,-26.6138,Unassigned,,
+844,151.0484,-30.9706,Murray-Darling Basin,NSW,NAMOI
+845,144.9001,-36.4272,Murray-Darling Basin,VIC,
+846,141.7641,-37.4562,South East Coast (Victoria),VIC,
+847,143.612,-33.9193,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+848,145.2272,-17.4787,Carpentaria Coast,QLD,
+849,149.5417,-33.2635,Murray-Darling Basin,NSW,MACQUARIE
+850,147.4126,-36.8957,Murray-Darling Basin,VIC,
+851,147.1143,-22.4567,North East Coast,QLD,
+852,149.0484,-35.0759,Murray-Darling Basin,NSW,MURRUMBIDGEE
+853,139.6269,-36.2176,Unassigned,,
+854,147.672,-34.415,Murray-Darling Basin,NSW,LACHLAN
+855,151.806,-24.6379,North East Coast,QLD,
+856,144.7642,-40.9299,Tasmania,TAS,
+857,147.6383,-29.6789,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+858,146.0839,-30.1285,Murray-Darling Basin,NSW,MACQUARIE
+859,136.579,-36.2137,Unassigned,,
+860,144.2927,-17.0166,Carpentaria Coast,QLD,
+861,141.2527,-36.7573,South East Coast (Victoria),VIC,
+862,136.8526,-36.2374,Unassigned,,
+863,152.8065,-29.7782,South East Coast (NSW),NSW,CLARENCE
+864,144.0558,-36.6346,Murray-Darling Basin,VIC,
+865,144.7749,-15.8931,North East Coast,QLD,
+866,152.1796,-27.5528,North East Coast,QLD,
+867,145.6979,-38.6918,Unassigned,,
+868,144.0811,-35.9594,Murray-Darling Basin,VIC,
+869,142.8148,-38.8493,Unassigned,,
+870,142.2383,-34.3242,Murray-Darling Basin,VIC,
+871,140.3189,-37.833,Unassigned,,
+872,143.5176,-36.1696,Murray-Darling Basin,VIC,
+873,143.7952,-36.1773,Murray-Darling Basin,VIC,
+874,146.0398,-34.4131,Murray-Darling Basin,NSW,MURRUMBIDGEE
+875,137.4192,-33.8166,Unassigned,,
+876,153.6114,-26.1429,Unassigned,,
+877,141.6834,-38.5781,Unassigned,,
+878,142.2553,-38.6027,Unassigned,,
+879,139.5185,-37.335,Unassigned,,
+880,142.0457,-37.4684,South East Coast (Victoria),VIC,
+881,142.3274,-37.4799,South East Coast (Victoria),VIC,
+882,142.6093,-37.4908,South East Coast (Victoria),VIC,
+883,142.3133,-37.7045,South East Coast (Victoria),VIC,
+884,141.1485,-38.1024,South East Coast (Victoria),VIC,
+885,146.2838,-37.5703,Murray-Darling Basin,VIC,
+886,147.9824,-37.5684,South East Coast (Victoria),VIC,
+887,145.7177,-37.5655,Murray-Darling Basin,VIC,
+888,148.5484,-37.5623,South East Coast (Victoria),VIC,
+889,148.8314,-37.5583,South East Coast (Victoria),VIC,
+890,144.6614,-35.0707,Murray-Darling Basin,NSW,MURRAY
+891,149.7288,-30.5543,Murray-Darling Basin,NSW,NAMOI
+892,139.5582,-33.9654,Murray-Darling Basin,SA,
+893,147.3661,-25.6175,Murray-Darling Basin,QLD,
+894,141.7951,-37.0074,Murray-Darling Basin,VIC,
+895,143.4769,-37.0694,Murray-Darling Basin,VIC,
+896,149.1079,-37.3283,South East Coast (Victoria),VIC,
+897,149.3899,-37.323,South East Coast (Victoria),VIC,
+898,146.5656,-37.797,South East Coast (Victoria),VIC,
+899,147.1336,-37.7977,South East Coast (Victoria),VIC,
+900,147.7015,-37.7957,South East Coast (Victoria),VIC,
+901,148.8369,-37.7835,South East Coast (Victoria),VIC,
+902,149.4043,-37.7733,South East Coast (Victoria),VIC,
+903,146.8388,-42.5277,Tasmania,TAS,
+904,142.0895,-36.7949,Murray-Darling Basin,VIC,
+905,151.1706,-33.67,South East Coast (NSW),NSW,HAWKESBURY
+906,145.9916,-38.2441,South East Coast (Victoria),VIC,
+907,152.8328,-30.2271,South East Coast (NSW),NSW,CLARENCE
+908,149.9536,-37.3102,South East Coast (NSW),NSW,TOWAMBA
+909,139.5626,-36.8881,Unassigned,,
+910,139.8409,-36.9053,South East Coast (Victoria),SA,
+911,142.6608,-36.5919,Murray-Darling Basin,VIC,
+912,143.4975,-36.6195,Murray-Darling Basin,VIC,
+913,151.2138,-28.7122,Murray-Darling Basin,QLD,
+914,138.5968,-35.4754,South Australian Gulf,SA,
+915,138.8695,-35.4942,Murray-Darling Basin,SA,
+916,139.4157,-35.53,Murray-Darling Basin,SA,
+917,139.6892,-35.547,Murray-Darling Basin,SA,
+918,139.9628,-35.5633,Murray-Darling Basin,SA,
+919,149.8171,-33.483,Murray-Darling Basin,NSW,MACQUARIE
+920,140.2367,-35.5791,South East Coast (Victoria),SA,
+921,140.5108,-35.5942,South East Coast (Victoria),SA,
+922,140.7851,-35.6087,South East Coast (Victoria),SA,
+923,141.0596,-35.6226,Murray-Darling Basin,VIC,
+924,141.3343,-35.6359,Murray-Darling Basin,VIC,
+925,142.1594,-35.672,Murray-Darling Basin,VIC,
+926,145.4532,-36.661,Murray-Darling Basin,VIC,
+927,145.7329,-36.6643,Murray-Darling Basin,VIC,
+928,151.0248,-23.3083,Unassigned,,
+929,152.1534,-32.0569,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+930,144.0118,-37.7599,South East Coast (Victoria),VIC,
+931,152.4171,-32.0459,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+932,152.6807,-32.0343,Unassigned,,
+933,152.9441,-32.0222,Unassigned,,
+934,147.4113,-36.6703,Murray-Darling Basin,VIC,
+935,146.0665,-31.9329,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+936,147.3889,-31.9358,Murray-Darling Basin,NSW,MACQUARIE
+937,147.6534,-31.9347,Murray-Darling Basin,NSW,MACQUARIE
+938,140.6585,-37.1769,South East Coast (Victoria),SA,
+939,145.7577,-35.0869,Murray-Darling Basin,NSW,MURRAY
+940,146.0319,-35.0894,Murray-Darling Basin,NSW,MURRAY
+941,145.5341,-32.1534,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+942,148.0451,-41.8476,Tasmania,TAS,
+943,147.1426,-42.3026,Tasmania,TAS,
+944,147.1145,-22.6825,North East Coast,QLD,
+945,144.9652,-19.7345,North East Coast,QLD,
+946,148.0718,-43.4233,Unassigned,,
+947,144.4845,-40.4737,Unassigned,,
+948,141.184,-37.6541,South East Coast (Victoria),VIC,
+949,148.6472,-41.8405,Unassigned,,
+950,140.9564,-36.9676,South East Coast (Victoria),SA,
+951,150.245,-37.5278,Unassigned,,
+952,139.8198,-37.1289,South East Coast (Victoria),SA,
+953,144.3273,-36.8663,Murray-Darling Basin,VIC,
+954,141.8404,-36.3341,Murray-Darling Basin,VIC,
+955,139.6057,-36.4411,Unassigned,,
+956,139.8824,-36.458,South East Coast (Victoria),SA,
+957,148.076,-21.0981,North East Coast,QLD,
+958,147.7058,-38.2463,Unassigned,,
+959,150.2606,-21.9726,Unassigned,,
+960,145.9047,-21.7755,Unassigned,QLD,
+961,147.1304,-35.9948,Murray-Darling Basin,NSW,MURRAY
+962,149.8767,-26.492,Murray-Darling Basin,QLD,
+963,146.8602,-31.7107,Murray-Darling Basin,NSW,MACQUARIE
+964,143.7083,-38.2023,South East Coast (Victoria),VIC,
+965,153.0774,-29.991,South East Coast (NSW),NSW,CLARENCE
+966,153.335,-29.9788,Unassigned,,
+967,146.3449,-29.9045,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+968,146.6039,-29.9055,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+969,146.8628,-29.906,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+970,147.1218,-29.906,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+971,147.3808,-29.9056,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+972,147.6397,-29.9046,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+973,147.8986,-29.903,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+974,148.1576,-29.901,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+975,148.4164,-29.8985,Murray-Darling Basin,NSW,NAMOI
+976,148.9341,-29.8919,Murray-Darling Basin,NSW,NAMOI
+977,149.1928,-29.8879,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+978,149.4515,-29.8833,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+979,151.0022,-29.8454,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+980,151.5183,-29.8287,Murray-Darling Basin,NSW,MACINTYRE
+981,147.9737,-36.8924,Murray-Darling Basin,VIC,
+982,148.2542,-36.8898,South East Coast (Victoria),VIC,
+983,149.6639,-37.0918,South East Coast (NSW),NSW,TOWAMBA
+984,149.1506,-27.8585,Murray-Darling Basin,QLD,
+985,147.968,-36.4417,Murray-Darling Basin,VIC,
+986,149.5684,-34.1645,Murray-Darling Basin,NSW,LACHLAN
+987,144.8427,-38.4539,Unassigned,,
+988,149.1166,-26.054,North East Coast,QLD,
+989,151.888,-26.6625,North East Coast,QLD,
+990,151.5598,-24.6456,North East Coast,QLD,
+991,146.5816,-34.8671,Murray-Darling Basin,NSW,MURRUMBIDGEE
+992,152.2981,-24.6214,Unassigned,,
+993,148.5392,-37.1118,South East Coast (Victoria),VIC,
+994,148.8205,-37.1078,South East Coast (Victoria),VIC,
+995,149.0833,-36.4275,South East Coast (Victoria),NSW,SNOWY
+996,144.9564,-20.4118,Unassigned,QLD,
+997,145.4354,-20.4168,North East Coast,QLD,
+998,145.675,-20.4188,North East Coast,QLD,
+999,147.6852,-35.9929,Murray-Darling Basin,VIC,
+1000,148.2328,-35.5378,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1001,136.6378,-35.7703,South Australian Gulf,,
+1002,146.85,-37.5724,South East Coast (Victoria),VIC,
+1003,152.034,-29.81,South East Coast (NSW),NSW,CLARENCE
+1004,148.0952,-23.582,North East Coast,QLD,
+1005,144.9991,-16.7989,Carpentaria Coast,QLD,
+1006,143.162,-37.7352,South East Coast (Victoria),VIC,
+1007,150.8138,-24.441,North East Coast,QLD,
+1008,147.4078,-35.9942,Murray-Darling Basin,VIC,
+1009,144.9985,-42.9606,Unassigned,,
+1010,147.3799,-29.6799,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1011,146.6323,-20.8752,North East Coast,QLD,
+1012,152.0007,-29.1357,Murray-Darling Basin,NSW,MACINTYRE
+1013,151.5598,-30.7283,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1014,143.2615,-35.7114,Murray-Darling Basin,VIC,
+1015,150.7117,-35.4869,Unassigned,,
+1016,148.6079,-25.3835,North East Coast,QLD,
+1017,146.5861,-33.9653,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1018,140.9342,-33.5914,Murray-Darling Basin,SA,
+1019,146.1668,-17.9367,Unassigned,,
+1020,148.5347,-36.8865,South East Coast (Victoria),NSW,SNOWY
+1021,149.587,-24.6926,North East Coast,QLD,
+1022,148.3672,-26.063,Murray-Darling Basin,QLD,
+1023,145.4708,-35.7598,Murray-Darling Basin,NSW,MURRAY
+1024,147.409,-36.2196,Murray-Darling Basin,VIC,
+1025,150.0384,-22.8794,North East Coast,QLD,
+1026,149.8442,-25.1392,North East Coast,QLD,
+1027,149.3277,-24.0198,North East Coast,QLD,
+1028,146.0548,-33.0604,Murray-Darling Basin,NSW,LACHLAN
+1029,147.1147,-22.9084,North East Coast,QLD,
+1030,152.6669,-31.8099,South East Coast (NSW),NSW,MANNING
+1031,148.5302,-36.6612,South East Coast (Victoria),NSW,SNOWY
+1032,145.7254,-37.1149,Murray-Darling Basin,VIC,
+1033,140.9204,-37.4157,South East Coast (Victoria),SA,
+1034,148.0639,-42.9731,Unassigned,,
+1035,147.4397,-41.4011,Tasmania,TAS,
+1036,147.8742,-26.9697,Murray-Darling Basin,QLD,
+1037,148.1261,-26.9679,Murray-Darling Basin,QLD,
+1038,150.628,-26.4748,Murray-Darling Basin,QLD,
+1039,150.8783,-26.4683,Murray-Darling Basin,QLD,
+1040,151.1285,-26.4612,Murray-Darling Basin,QLD,
+1041,151.3786,-26.4538,North East Coast,QLD,
+1042,143.2402,-36.1612,Murray-Darling Basin,VIC,
+1043,150.856,-25.7926,North East Coast,QLD,
+1044,151.3534,-25.7785,North East Coast,QLD,
+1045,148.6233,-26.5117,Murray-Darling Basin,QLD,
+1046,143.5374,-35.7196,Murray-Darling Basin,VIC,
+1047,143.8133,-35.7272,Murray-Darling Basin,VIC,
+1048,142.0307,-37.6929,South East Coast (Victoria),VIC,
+1049,137.21,-35.5944,Unassigned,,
+1050,150.0779,-33.2514,Murray-Darling Basin,NSW,MACQUARIE
+1051,150.3373,-33.0193,South East Coast (NSW),NSW,HAWKESBURY
+1052,148.633,-27.1886,Murray-Darling Basin,QLD,
+1053,146.3243,-32.8367,Murray-Darling Basin,NSW,LACHLAN
+1054,150.0545,-32.5758,South East Coast (NSW),NSW,HUNTER
+1055,150.9647,-35.0284,Unassigned,,
+1056,150.1793,-35.9527,Unassigned,,
+1057,145.4665,-35.9851,Murray-Darling Basin,VIC,
+1058,137.2371,-35.3722,Unassigned,,
+1059,144.0894,-35.7343,Murray-Darling Basin,VIC,
+1060,144.3802,-35.2903,Murray-Darling Basin,NSW,MURRAY
+1061,148.6302,-41.1652,Unassigned,,
+1062,143.8398,-35.052,Murray-Darling Basin,NSW,MURRAY
+1063,143.857,-34.6018,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1064,144.1292,-34.6085,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1065,143.5939,-34.3694,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1066,143.0618,-34.1282,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1067,142.5446,-33.6601,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1068,143.3611,-33.4615,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1069,151.058,-31.1956,Murray-Darling Basin,NSW,NAMOI
+1070,148.1971,-33.0582,Murray-Darling Basin,NSW,LACHLAN
+1071,146.8679,-25.8437,Murray-Darling Basin,QLD,
+1072,151.5278,-23.7453,Unassigned,,
+1073,151.7723,-23.7379,Unassigned,,
+1074,148.7873,-20.1888,Unassigned,,
+1075,143.5589,-18.5849,Carpentaria Coast,QLD,
+1076,144.137,-34.3834,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1077,146.5344,-42.5269,Tasmania,TAS,
+1078,145.3407,-41.6152,Tasmania,TAS,
+1079,144.7699,-16.3448,Carpentaria Coast,QLD,
+1080,146.2486,-40.9491,Unassigned,,
+1081,148.6246,-40.9401,Unassigned,,
+1082,144.476,-40.6987,Unassigned,,
+1083,145.6592,-40.7186,Unassigned,,
+1084,145.9552,-40.7216,Unassigned,,
+1085,140.359,-37.3854,South East Coast (Victoria),SA,
+1086,140.6396,-37.4009,South East Coast (Victoria),SA,
+1087,147.9795,-37.3431,South East Coast (Victoria),VIC,
+1088,138.2756,-35.9016,Unassigned,,
+1089,139.0982,-35.9589,Unassigned,,
+1090,139.3729,-35.9768,Unassigned,,
+1091,139.6479,-35.9941,Murray-Darling Basin,SA,
+1092,141.3022,-36.0845,Murray-Darling Basin,VIC,
+1093,150.1884,-36.1778,Unassigned,,
+1094,150.4659,-36.1701,Unassigned,,
+1095,136.6667,-35.5485,Unassigned,,
+1096,137.4821,-35.6164,South Australian Gulf,,
+1097,137.7544,-35.6378,Unassigned,,
+1098,146.0266,-35.5401,Murray-Darling Basin,NSW,MURRAY
+1099,136.91,-35.7937,South Australian Gulf,,
+1100,147.5903,-19.971,North East Coast,QLD,
+1101,147.8292,-19.9701,North East Coast,QLD,
+1102,148.0681,-19.9688,North East Coast,QLD,
+1103,148.307,-19.9672,Unassigned,,
+1104,142.4218,-35.9075,Murray-Darling Basin,VIC,
+1105,147.1407,-41.4019,Tasmania,TAS,
+1106,148.5459,-19.9653,Unassigned,,
+1107,148.7847,-19.963,Unassigned,,
+1108,148.7925,-20.6404,Unassigned,,
+1109,149.0323,-20.6378,Unassigned,,
+1110,149.2721,-20.6348,Unassigned,,
+1111,144.717,-20.4089,Carpentaria Coast,QLD,
+1112,147.1136,-21.5532,North East Coast,QLD,
+1113,147.355,-21.5529,North East Coast,QLD,
+1114,147.5964,-21.5522,North East Coast,QLD,
+1115,147.8379,-21.5512,North East Coast,QLD,
+1116,148.562,-21.546,North East Coast,QLD,
+1117,148.8034,-21.5435,North East Coast,QLD,
+1118,149.0447,-21.5407,North East Coast,QLD,
+1119,146.3883,-21.778,North East Coast,QLD,
+1120,146.6301,-21.7787,North East Coast,QLD,
+1121,144.2085,-40.017,Unassigned,,
+1122,147.6128,-25.1652,Murray-Darling Basin,QLD,
+1123,151.0526,-24.2093,North East Coast,QLD,
+1124,149.0428,-34.8506,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1125,151.7762,-29.8196,Murray-Darling Basin,NSW,MACINTYRE
+1126,146.2795,-38.0209,South East Coast (Victoria),VIC,
+1127,148.0915,-23.1305,North East Coast,QLD,
+1128,150.2764,-22.6491,North East Coast,QLD,
+1129,149.3004,-22.4403,North East Coast,QLD,
+1130,149.7769,-21.9815,Unassigned,,
+1131,140.1594,-36.4743,South East Coast (Victoria),SA,
+1132,149.0264,-20.1862,Unassigned,,
+1133,146.6011,-30.5823,Murray-Darling Basin,NSW,MACQUARIE
+1134,144.9708,-19.2829,North East Coast,QLD,
+1135,147.1137,-21.7791,North East Coast,QLD,
+1136,147.5974,-21.7781,North East Coast,QLD,
+1137,148.081,-21.7756,North East Coast,QLD,
+1138,148.3227,-21.7739,North East Coast,QLD,
+1139,148.5645,-21.7717,North East Coast,QLD,
+1140,149.0478,-21.7665,North East Coast,QLD,
+1141,149.2895,-21.7633,North East Coast,QLD,
+1142,149.5311,-21.7598,Unassigned,,
+1143,145.9064,-21.5497,Unassigned,QLD,
+1144,146.1478,-21.5511,North East Coast,QLD,
+1145,146.3892,-21.5522,North East Coast,QLD,
+1146,144.6417,-35.7464,Murray-Darling Basin,NSW,MURRAY
+1147,144.918,-35.7515,Murray-Darling Basin,NSW,MURRAY
+1148,145.1944,-35.7559,Murray-Darling Basin,NSW,MURRAY
+1149,145.7473,-35.763,Murray-Darling Basin,NSW,MURRAY
+1150,148.484,-34.1824,Murray-Darling Basin,NSW,LACHLAN
+1151,146.0238,-35.7655,Murray-Darling Basin,NSW,MURRAY
+1152,146.3004,-35.7674,Murray-Darling Basin,NSW,MURRAY
+1153,146.8535,-35.7694,Murray-Darling Basin,NSW,MURRAY
+1154,147.1301,-35.7694,Murray-Darling Basin,NSW,MURRAY
+1155,145.2437,-15.6715,North East Coast,QLD,
+1156,147.9598,-35.7656,Murray-Darling Basin,NSW,MURRAY
+1157,144.6483,-35.5211,Murray-Darling Basin,NSW,MURRAY
+1158,145.4751,-35.5344,Murray-Darling Basin,NSW,MURRAY
+1159,145.7508,-35.5376,Murray-Darling Basin,NSW,MURRAY
+1160,146.3023,-35.542,Murray-Darling Basin,NSW,MURRAY
+1161,142.4601,-35.2334,Murray-Darling Basin,VIC,
+1162,143.8311,-35.2771,Murray-Darling Basin,NSW,MURRAY
+1163,145.4794,-35.3091,Murray-Darling Basin,NSW,MURRAY
+1164,145.7543,-35.3122,Murray-Darling Basin,NSW,MURRAY
+1165,147.1294,-35.3186,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1166,149.6035,-35.2906,South East Coast (NSW),NSW,SHOALHAVEN
+1167,150.4271,-35.2701,South East Coast (NSW),NSW,CLYDE
+1168,150.7014,-35.262,Unassigned,,
+1169,137.3169,-34.7057,Unassigned,,
+1170,137.5861,-34.727,South Australian Gulf,SA,
+1171,137.8556,-34.7477,South Australian Gulf,SA,
+1172,138.3954,-34.7873,Unassigned,,
+1173,150.3288,-32.7942,South East Coast (NSW),NSW,HUNTER
+1174,146.5616,-38.4729,South East Coast (Victoria),VIC,
+1175,144.963,-33.9491,Murray-Darling Basin,NSW,LACHLAN
+1176,138.9363,-34.8246,South Australian Gulf,SA,
+1177,139.2071,-34.8424,Murray-Darling Basin,SA,
+1178,139.4781,-34.8596,Murray-Darling Basin,SA,
+1179,139.7494,-34.8761,Murray-Darling Basin,SA,
+1180,144.1136,-35.0589,Murray-Darling Basin,NSW,MURRAY
+1181,146.5804,-35.0925,Murray-Darling Basin,NSW,MURRAY
+1182,147.9415,-34.1878,Murray-Darling Basin,NSW,LACHLAN
+1183,148.7552,-34.1789,Murray-Darling Basin,NSW,LACHLAN
+1184,149.2974,-34.1699,Murray-Darling Basin,NSW,LACHLAN
+1185,150.3809,-34.1448,South East Coast (NSW),NSW,HAWKESBURY
+1186,138.2423,-33.6538,South Australian Gulf,SA,
+1187,138.7758,-33.6908,South Australian Gulf,SA,
+1188,139.3102,-33.7254,Murray-Darling Basin,SA,
+1189,139.5777,-33.7419,Murray-Darling Basin,SA,
+1190,148.2064,-33.7346,Murray-Darling Basin,NSW,LACHLAN
+1191,148.4762,-33.7316,Murray-Darling Basin,NSW,LACHLAN
+1192,149.2853,-33.7193,Murray-Darling Basin,NSW,LACHLAN
+1193,149.5549,-33.714,Murray-Darling Basin,NSW,MACQUARIE
+1194,138.0223,-33.1891,South Australian Gulf,SA,
+1195,138.2873,-33.2081,South Australian Gulf,SA,
+1196,138.5526,-33.2265,South Australian Gulf,SA,
+1197,138.8181,-33.2444,Murray-Darling Basin,SA,
+1198,139.0839,-33.2617,Murray-Darling Basin,SA,
+1199,140.6827,-33.3538,Murray-Darling Basin,SA,
+1200,140.9499,-33.3671,Murray-Darling Basin,SA,
+1201,141.2172,-33.3799,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+1202,141.4847,-33.3921,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1203,141.7523,-33.4038,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1204,142.0201,-33.4148,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1205,146.0449,-33.9622,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1206,142.5561,-33.4352,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1207,142.8243,-33.4446,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1208,137.976,-33.6345,South Australian Gulf,SA,
+1209,143.6296,-33.4691,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1210,143.8982,-33.4761,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1211,144.167,-33.4826,Murray-Darling Basin,NSW,LACHLAN
+1212,144.4358,-33.4884,Murray-Darling Basin,NSW,LACHLAN
+1213,144.7047,-33.4937,Murray-Darling Basin,NSW,LACHLAN
+1214,144.9736,-33.4984,Murray-Darling Basin,NSW,LACHLAN
+1215,145.2426,-33.5025,Murray-Darling Basin,NSW,LACHLAN
+1216,145.5117,-33.506,Murray-Darling Basin,NSW,LACHLAN
+1217,151.696,-33.4259,Unassigned,,
+1218,140.9654,-33.1429,Murray-Darling Basin,SA,
+1219,141.232,-33.1556,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+1220,141.4988,-33.1677,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1221,141.7658,-33.1792,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1222,142.0329,-33.1902,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1223,142.5675,-33.2104,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1224,143.1027,-33.2284,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1225,143.3704,-33.2365,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1226,143.6383,-33.244,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1227,143.9062,-33.251,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1228,144.1743,-33.2574,Murray-Darling Basin,NSW,LACHLAN
+1229,144.4424,-33.2632,Murray-Darling Basin,NSW,LACHLAN
+1230,144.7106,-33.2684,Murray-Darling Basin,NSW,LACHLAN
+1231,144.9788,-33.2731,Murray-Darling Basin,NSW,LACHLAN
+1232,145.2471,-33.2771,Murray-Darling Basin,NSW,LACHLAN
+1233,145.5155,-33.2806,Murray-Darling Basin,NSW,LACHLAN
+1234,145.7839,-33.2835,Murray-Darling Basin,NSW,LACHLAN
+1235,146.0523,-33.2859,Murray-Darling Basin,NSW,LACHLAN
+1236,146.5893,-33.2888,Murray-Darling Basin,NSW,LACHLAN
+1237,146.8578,-33.2894,Murray-Darling Basin,NSW,LACHLAN
+1238,147.3948,-33.2889,Murray-Darling Basin,NSW,LACHLAN
+1239,147.9317,-33.286,Murray-Darling Basin,NSW,LACHLAN
+1240,145.4308,-20.8684,North East Coast,QLD,
+1241,148.2002,-33.2837,Murray-Darling Basin,NSW,LACHLAN
+1242,148.4686,-33.2808,Murray-Darling Basin,NSW,LACHLAN
+1243,149.8098,-33.2577,Murray-Darling Basin,NSW,MACQUARIE
+1244,150.6137,-33.2369,South East Coast (NSW),NSW,HAWKESBURY
+1245,150.8814,-33.2289,South East Coast (NSW),NSW,HAWKESBURY
+1246,141.7791,-32.9547,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1247,142.0455,-32.9655,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1248,147.655,-32.1602,Murray-Darling Basin,NSW,MACQUARIE
+1249,142.3121,-32.9758,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1250,142.5788,-32.9856,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1251,142.8457,-32.9948,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1252,143.1126,-33.0034,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1253,143.6469,-33.0189,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1254,144.1815,-33.0321,Murray-Darling Basin,NSW,LACHLAN
+1255,151.9512,-33.1908,Unassigned,,
+1256,144.4489,-33.0379,Murray-Darling Basin,NSW,LACHLAN
+1257,144.7164,-33.0431,Murray-Darling Basin,NSW,LACHLAN
+1258,144.984,-33.0477,Murray-Darling Basin,NSW,LACHLAN
+1259,145.2516,-33.0517,Murray-Darling Basin,NSW,LACHLAN
+1260,145.5193,-33.0552,Murray-Darling Basin,NSW,LACHLAN
+1261,144.9354,-35.0756,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1262,145.787,-33.0581,Murray-Darling Basin,NSW,LACHLAN
+1263,146.3225,-33.0621,Murray-Darling Basin,NSW,LACHLAN
+1264,146.5903,-33.0633,Murray-Darling Basin,NSW,LACHLAN
+1265,146.8581,-33.0639,Murray-Darling Basin,NSW,LACHLAN
+1266,147.126,-33.0639,Murray-Darling Basin,NSW,LACHLAN
+1267,148.7325,-33.052,Murray-Darling Basin,NSW,LACHLAN
+1268,150.07,-33.0262,South East Coast (NSW),NSW,HAWKESBURY
+1269,150.6044,-33.0119,South East Coast (NSW),NSW,HAWKESBURY
+1270,151.1385,-32.9953,South East Coast (NSW),NSW,HUNTER
+1271,150.8715,-33.0039,South East Coast (NSW),NSW,HAWKESBURY
+1272,151.672,-32.9764,South East Coast (NSW),NSW,LAKE.MACQUARIE/TUGGERAH.LAKES
+1273,151.9386,-32.9662,Unassigned,,
+1274,152.2051,-32.9553,Unassigned,,
+1275,143.6554,-32.7938,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1276,146.8713,-22.4567,North East Coast,QLD,
+1277,143.9219,-32.8006,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1278,144.1886,-32.8069,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1279,144.4554,-32.8126,Murray-Darling Basin,NSW,LACHLAN
+1280,144.7222,-32.8177,Murray-Darling Basin,NSW,LACHLAN
+1281,144.9891,-32.8223,Murray-Darling Basin,NSW,LACHLAN
+1282,145.256,-32.8263,Murray-Darling Basin,NSW,LACHLAN
+1283,145.523,-32.8298,Murray-Darling Basin,NSW,LACHLAN
+1284,145.7901,-32.8326,Murray-Darling Basin,NSW,LACHLAN
+1285,146.0572,-32.8349,Murray-Darling Basin,NSW,LACHLAN
+1286,146.5914,-32.8378,Murray-Darling Basin,NSW,LACHLAN
+1287,146.8585,-32.8384,Murray-Darling Basin,NSW,LACHLAN
+1288,147.3928,-32.8379,Murray-Darling Basin,NSW,LACHLAN
+1289,147.6599,-32.8367,Murray-Darling Basin,NSW,LACHLAN
+1290,148.1941,-32.8328,Murray-Darling Basin,NSW,MACQUARIE
+1291,148.4611,-32.8299,Murray-Darling Basin,NSW,MACQUARIE
+1292,148.7281,-32.8265,Murray-Darling Basin,NSW,MACQUARIE
+1293,149.262,-32.818,Murray-Darling Basin,NSW,MACQUARIE
+1294,149.7955,-32.8073,Murray-Darling Basin,NSW,MACQUARIE
+1295,151.7979,-30.2693,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1296,150.5953,-32.7868,South East Coast (NSW),NSW,HAWKESBURY
+1297,150.8617,-32.7789,South East Coast (NSW),NSW,HUNTER
+1298,151.128,-32.7704,South East Coast (NSW),NSW,HUNTER
+1299,151.3942,-32.7613,South East Coast (NSW),NSW,HUNTER
+1300,151.9262,-32.7415,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+1301,152.192,-32.7307,Unassigned,,
+1302,143.9297,-32.5754,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1303,144.9941,-32.5969,Murray-Darling Basin,NSW,LACHLAN
+1304,145.5268,-32.6043,Murray-Darling Basin,NSW,LACHLAN
+1305,145.7931,-32.6072,Murray-Darling Basin,NSW,LACHLAN
+1306,146.0595,-32.6094,Murray-Darling Basin,NSW,LACHLAN
+1307,146.326,-32.6112,Murray-Darling Basin,NSW,LACHLAN
+1308,146.5924,-32.6123,Murray-Darling Basin,NSW,LACHLAN
+1309,147.3918,-32.6123,Murray-Darling Basin,NSW,MACQUARIE
+1310,147.6582,-32.6112,Murray-Darling Basin,NSW,MACQUARIE
+1311,148.1911,-32.6073,Murray-Darling Basin,NSW,MACQUARIE
+1312,148.4574,-32.6045,Murray-Darling Basin,NSW,MACQUARIE
+1313,148.7238,-32.6011,Murray-Darling Basin,NSW,MACQUARIE
+1314,149.2563,-32.5927,Murray-Darling Basin,NSW,MACQUARIE
+1315,149.7885,-32.582,Murray-Darling Basin,NSW,MACQUARIE
+1316,150.3205,-32.5691,South East Coast (NSW),NSW,HUNTER
+1317,150.5863,-32.5617,South East Coast (NSW),NSW,HUNTER
+1318,148.3462,-41.8444,Unassigned,,
+1319,150.852,-32.5539,South East Coast (NSW),NSW,HUNTER
+1320,151.1177,-32.5454,South East Coast (NSW),NSW,HUNTER
+1321,152.444,-32.4949,Unassigned,,
+1322,152.7088,-32.4831,Unassigned,,
+1323,144.7336,-32.3671,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1324,141.2467,-32.9312,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+1325,144.9991,-32.3716,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1326,145.2648,-32.3755,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1327,145.5304,-32.3789,Murray-Darling Basin,NSW,LACHLAN
+1328,145.7961,-32.3817,Murray-Darling Basin,NSW,LACHLAN
+1329,146.3276,-32.3856,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1330,147.125,-32.3874,Murray-Darling Basin,NSW,MACQUARIE
+1331,147.3908,-32.3868,Murray-Darling Basin,NSW,MACQUARIE
+1332,147.6566,-32.3857,Murray-Darling Basin,NSW,MACQUARIE
+1333,148.1881,-32.3818,Murray-Darling Basin,NSW,MACQUARIE
+1334,148.4538,-32.379,Murray-Darling Basin,NSW,MACQUARIE
+1335,150.0469,-32.3506,South East Coast (NSW),NSW,HUNTER
+1336,150.3122,-32.3439,South East Coast (NSW),NSW,HUNTER
+1337,150.5774,-32.3367,South East Coast (NSW),NSW,HUNTER
+1338,150.8425,-32.3289,South East Coast (NSW),NSW,HUNTER
+1339,151.1074,-32.3205,South East Coast (NSW),NSW,HUNTER
+1340,152.4305,-32.2704,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+1341,152.6947,-32.2587,Unassigned,,
+1342,145.269,-32.1501,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1343,145.7991,-32.1562,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1344,146.0642,-32.1584,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1345,146.3293,-32.1601,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1346,146.5944,-32.1612,Murray-Darling Basin,NSW,MACQUARIE
+1347,148.4502,-32.1536,Murray-Darling Basin,NSW,MACQUARIE
+1348,149.5162,-32.3623,Murray-Darling Basin,NSW,MACQUARIE
+1349,148.4431,-31.7026,Murray-Darling Basin,NSW,MACQUARIE
+1350,148.7069,-31.6994,Murray-Darling Basin,NSW,CASTLEREAGH
+1351,148.9705,-31.6956,Murray-Darling Basin,NSW,CASTLEREAGH
+1352,149.2342,-31.6912,Murray-Darling Basin,NSW,CASTLEREAGH
+1353,149.4977,-31.6863,Murray-Darling Basin,NSW,CASTLEREAGH
+1354,149.7612,-31.6809,Murray-Darling Basin,NSW,CASTLEREAGH
+1355,150.288,-31.6684,Murray-Darling Basin,NSW,NAMOI
+1356,150.5512,-31.6613,Murray-Darling Basin,NSW,NAMOI
+1357,150.8144,-31.6537,Murray-Darling Basin,NSW,NAMOI
+1358,147.3898,-32.1613,Murray-Darling Basin,NSW,MACQUARIE
+1359,151.0774,-31.6456,South East Coast (NSW),NSW,HUNTER
+1360,150.3646,-26.0303,North East Coast,QLD,
+1361,151.6032,-31.6277,South East Coast (NSW),NSW,MANNING
+1362,149.6108,-35.5158,South East Coast (NSW),NSW,SHOALHAVEN
+1363,151.8659,-31.6179,South East Coast (NSW),NSW,MANNING
+1364,146.5974,-31.4846,Murray-Darling Basin,NSW,MACQUARIE
+1365,147.1238,-31.4852,Murray-Darling Basin,NSW,MACQUARIE
+1366,148.4397,-31.4771,Murray-Darling Basin,NSW,MACQUARIE
+1367,148.7028,-31.4739,Murray-Darling Basin,NSW,CASTLEREAGH
+1368,148.9658,-31.4701,Murray-Darling Basin,NSW,CASTLEREAGH
+1369,149.2288,-31.4658,Murray-Darling Basin,NSW,CASTLEREAGH
+1370,149.4917,-31.461,Murray-Darling Basin,NSW,CASTLEREAGH
+1371,149.7546,-31.4556,Murray-Darling Basin,NSW,NAMOI
+1372,147.9201,-32.1586,Murray-Darling Basin,NSW,MACQUARIE
+1373,151.33,-31.412,Murray-Darling Basin,NSW,NAMOI
+1374,151.5922,-31.4028,South East Coast (NSW),NSW,MANNING
+1375,151.8542,-31.3932,South East Coast (NSW),NSW,MANNING
+1376,151.3723,-32.3116,South East Coast (NSW),NSW,HUNTER
+1377,152.1162,-31.383,South East Coast (NSW),NSW,HASTINGS
+1378,152.9012,-31.3491,South East Coast (NSW),NSW,HASTINGS
+1379,146.5983,-31.259,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1380,146.8609,-31.2596,Murray-Darling Basin,NSW,MACQUARIE
+1381,147.3861,-31.2591,Murray-Darling Basin,NSW,MACQUARIE
+1382,147.6487,-31.258,Murray-Darling Basin,NSW,MACQUARIE
+1383,147.9112,-31.2564,Murray-Darling Basin,NSW,MACQUARIE
+1384,148.4362,-31.2517,Murray-Darling Basin,NSW,CASTLEREAGH
+1385,148.6987,-31.2484,Murray-Darling Basin,NSW,CASTLEREAGH
+1386,146.5757,-35.9941,Murray-Darling Basin,VIC,
+1387,149.8238,-24.2371,North East Coast,QLD,
+1388,150.0697,-24.2324,North East Coast,QLD,
+1389,150.3155,-24.2272,North East Coast,QLD,
+1390,150.5613,-24.2216,North East Coast,QLD,
+1391,149.5473,-22.6623,North East Coast,QLD,
+1392,144.9943,-17.2506,Carpentaria Coast,QLD,
+1393,148.7943,-35.9815,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1394,151.6256,-32.0773,South East Coast (NSW),NSW,MANNING
+1395,147.6518,-31.7091,Murray-Darling Basin,NSW,MACQUARIE
+1396,143.4122,-38.4188,South East Coast (Victoria),VIC,
+1397,150.9432,-34.5786,Unassigned,,
+1398,152.0228,-29.5853,South East Coast (NSW),NSW,CLARENCE
+1399,148.9171,-28.9899,Murray-Darling Basin,QLD,
+1400,148.9611,-31.2447,Murray-Darling Basin,NSW,CASTLEREAGH
+1401,149.2235,-31.2404,Murray-Darling Basin,NSW,CASTLEREAGH
+1402,149.4858,-31.2356,Murray-Darling Basin,NSW,CASTLEREAGH
+1403,149.748,-31.2303,Murray-Darling Basin,NSW,NAMOI
+1404,150.0102,-31.2244,Murray-Darling Basin,NSW,NAMOI
+1405,151.3197,-31.1871,Murray-Darling Basin,NSW,NAMOI
+1406,148.7842,-35.5309,Murray-Darling Basin,NSW,A.C.T.
+1407,152.104,-31.1583,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1408,152.3652,-31.1476,South East Coast (NSW),NSW,HASTINGS
+1409,152.8872,-31.1248,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1410,153.1479,-31.1126,Unassigned,,
+1411,146.5993,-31.0335,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1412,146.8612,-31.034,Murray-Darling Basin,NSW,MACQUARIE
+1413,147.3852,-31.0335,Murray-Darling Basin,NSW,MACQUARIE
+1414,147.6471,-31.0325,Murray-Darling Basin,NSW,MACQUARIE
+1415,147.9091,-31.0309,Murray-Darling Basin,NSW,MACQUARIE
+1416,148.171,-31.0288,Murray-Darling Basin,NSW,CASTLEREAGH
+1417,148.4328,-31.0261,Murray-Darling Basin,NSW,CASTLEREAGH
+1418,145.4877,-34.8584,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1419,148.3509,-42.0695,Unassigned,,
+1420,146.1438,-22.2286,North East Coast,QLD,
+1421,150.2801,-31.4432,Murray-Darling Basin,NSW,NAMOI
+1422,146.23,-42.5252,Tasmania,TAS,
+1423,153.5777,-29.742,Unassigned,,
+1424,148.9298,-29.6664,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1425,145.6861,-19.0636,North East Coast,QLD,
+1426,149.93,-28.5206,Murray-Darling Basin,QLD,
+1427,152.1382,-26.6536,North East Coast,QLD,
+1428,151.6602,-32.7517,South East Coast (NSW),NSW,HUNTER
+1429,149.4247,-28.7562,Murray-Darling Basin,NSW,MACINTYRE
+1430,149.43,-28.9816,Murray-Darling Basin,NSW,MACINTYRE
+1431,146.5456,-40.9507,Unassigned,,
+1432,152.8542,-25.9508,North East Coast,QLD,
+1433,143.0513,-34.3531,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1434,143.8197,-17.2354,Carpentaria Coast,QLD,
+1435,144.0545,-17.239,Carpentaria Coast,QLD,
+1436,145.9177,-19.9687,North East Coast,QLD,
+1437,146.8725,-21.1015,North East Coast,QLD,
+1438,148.6947,-31.023,Murray-Darling Basin,NSW,CASTLEREAGH
+1439,148.9565,-31.0193,Murray-Darling Basin,NSW,CASTLEREAGH
+1440,149.4799,-31.0103,Murray-Darling Basin,NSW,NAMOI
+1441,149.7415,-31.005,Murray-Darling Basin,NSW,NAMOI
+1442,150.0031,-30.9992,Murray-Darling Basin,NSW,NAMOI
+1443,150.2646,-30.9928,Murray-Darling Basin,NSW,NAMOI
+1444,150.7872,-30.9785,Murray-Darling Basin,NSW,NAMOI
+1445,151.8313,-30.9436,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1446,152.092,-30.9336,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1447,152.3526,-30.9231,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1448,152.6131,-30.912,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1449,146.3389,-30.8068,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1450,146.6002,-30.8079,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1451,146.8616,-30.8084,Murray-Darling Basin,NSW,MACQUARIE
+1452,147.6456,-30.8069,Murray-Darling Basin,NSW,MACQUARIE
+1453,148.1682,-30.8033,Murray-Darling Basin,NSW,CASTLEREAGH
+1454,152.0684,-30.4842,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1455,153.2258,-28.1845,North East Coast,QLD,
+1456,148.9519,-30.7938,Murray-Darling Basin,NSW,CASTLEREAGH
+1457,149.9961,-30.7739,Murray-Darling Basin,NSW,NAMOI
+1458,150.2569,-30.7676,Murray-Darling Basin,NSW,NAMOI
+1459,150.5177,-30.7608,Murray-Darling Basin,NSW,NAMOI
+1460,151.039,-30.7456,Murray-Darling Basin,NSW,NAMOI
+1461,151.2994,-30.7372,Murray-Darling Basin,NSW,NAMOI
+1462,151.82,-30.7189,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1463,152.0802,-30.7089,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1464,152.3402,-30.6985,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1465,152.6,-30.6875,South East Coast (NSW),NSW,BELLINGER
+1466,146.3404,-30.5813,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1467,147.1226,-30.5829,Murray-Darling Basin,NSW,MACQUARIE
+1468,147.3834,-30.5824,Murray-Darling Basin,NSW,MACQUARIE
+1469,147.6441,-30.5813,Murray-Darling Basin,NSW,MACQUARIE
+1470,147.9048,-30.5798,Murray-Darling Basin,NSW,CASTLEREAGH
+1471,148.1655,-30.5777,Murray-Darling Basin,NSW,CASTLEREAGH
+1472,148.4262,-30.5751,Murray-Darling Basin,NSW,CASTLEREAGH
+1473,148.6868,-30.572,Murray-Darling Basin,NSW,NAMOI
+1474,150.7696,-30.5283,Murray-Darling Basin,NSW,NAMOI
+1475,151.5493,-30.5034,Murray-Darling Basin,NSW,MACLEAY.RIVER.C.A.
+1476,152.3278,-30.4738,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1477,153.1051,-30.4397,Unassigned,,
+1478,153.3639,-30.4273,Unassigned,,
+1479,146.3419,-30.3557,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1480,146.6021,-30.3567,Murray-Darling Basin,NSW,MACQUARIE
+1481,146.8622,-30.3573,Murray-Darling Basin,NSW,MACQUARIE
+1482,147.1223,-30.3573,Murray-Darling Basin,NSW,MACQUARIE
+1483,147.3825,-30.3568,Murray-Darling Basin,NSW,MACQUARIE
+1484,147.6426,-30.3557,Murray-Darling Basin,NSW,MACQUARIE
+1485,148.1628,-30.3522,Murray-Darling Basin,NSW,NAMOI
+1486,148.4229,-30.3496,Murray-Darling Basin,NSW,NAMOI
+1487,139.9231,-36.0107,South East Coast (Victoria),SA,
+1488,151.469,-28.704,Murray-Darling Basin,QLD,
+1489,148.9255,-29.4409,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1490,149.1831,-29.437,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1491,149.6981,-29.4275,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1492,148.6829,-30.3465,Murray-Darling Basin,NSW,NAMOI
+1493,149.2028,-30.3388,Murray-Darling Basin,NSW,NAMOI
+1494,146.8625,-30.1316,Murray-Darling Basin,NSW,MACQUARIE
+1495,151.5933,-25.5458,North East Coast,QLD,
+1496,145.7027,-16.8045,North East Coast,QLD,
+1497,152.5952,-25.736,North East Coast,QLD,
+1498,149.3236,-23.7942,North East Coast,QLD,
+1499,149.5688,-23.7903,North East Coast,QLD,
+1500,150.2419,-30.3171,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1501,149.0415,-21.315,North East Coast,QLD,
+1502,152.0988,-25.7543,North East Coast,QLD,
+1503,149.6863,-28.9767,Murray-Darling Basin,NSW,MACINTYRE
+1504,149.9426,-28.9714,Murray-Darling Basin,NSW,MACINTYRE
+1505,150.5015,-30.3104,Murray-Darling Basin,NSW,NAMOI
+1506,147.1229,-30.8085,Murray-Darling Basin,NSW,MACQUARIE
+1507,149.7225,-30.329,Murray-Darling Basin,NSW,NAMOI
+1508,150.1988,-28.9655,Murray-Darling Basin,NSW,MACINTYRE
+1509,151.4787,-28.9289,Murray-Darling Basin,QLD,
+1510,151.7343,-28.9202,Murray-Darling Basin,NSW,MACINTYRE
+1511,152.234,-28.6765,South East Coast (NSW),NSW,CLARENCE
+1512,152.6954,-27.7576,North East Coast,QLD,
+1513,152.9477,-27.7469,North East Coast,QLD,
+1514,153.452,-27.7242,North East Coast,,
+1515,153.704,-27.7122,Unassigned,,
+1516,149.1462,-27.6329,Murray-Darling Basin,QLD,
+1517,143.8037,-18.1379,Carpentaria Coast,QLD,
+1518,149.8139,-23.7861,North East Coast,QLD,
+1519,149.0354,-20.8635,Unassigned,,
+1520,147.8725,-26.744,Murray-Darling Basin,QLD,
+1521,148.1238,-26.7423,Murray-Darling Basin,QLD,
+1522,148.3752,-26.74,Murray-Darling Basin,QLD,
+1523,147.1221,-30.1317,Murray-Darling Basin,NSW,MACQUARIE
+1524,153.1143,-26.165,Unassigned,,
+1525,152.8432,-25.7262,North East Coast,QLD,
+1526,153.3388,-25.7054,Unassigned,,
+1527,146.6191,-25.6175,Murray-Darling Basin,QLD,
+1528,152.0798,-25.3045,North East Coast,QLD,
+1529,152.2567,-29.1259,South East Coast (NSW),NSW,CLARENCE
+1530,144.5788,-37.7729,South East Coast (Victoria),VIC,
+1531,152.6608,-27.0838,North East Coast,QLD,
+1532,147.4492,-42.7521,Tasmania,TAS,
+1533,147.8392,-21.777,North East Coast,QLD,
+1534,144.7203,-20.1831,Carpentaria Coast,QLD,
+1535,145.6843,-19.2895,North East Coast,QLD,
+1536,143.5807,-17.4571,Carpentaria Coast,QLD,
+1537,151.4316,-27.804,Murray-Darling Basin,QLD,
+1538,148.492,-34.6332,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1539,148.0827,-22.0014,North East Coast,QLD,
+1540,142.0003,-38.1419,South East Coast (Victoria),VIC,
+1541,151.5388,-30.2785,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1542,150.304,-32.1188,South East Coast (NSW),NSW,HUNTER
+1543,145.7099,-38.016,South East Coast (Victoria),VIC,
+1544,147.944,-34.4132,Murray-Darling Basin,NSW,LACHLAN
+1545,143.7672,-36.8524,Murray-Darling Basin,VIC,
+1546,151.9581,-28.2365,Murray-Darling Basin,QLD,
+1547,151.5764,-25.0957,North East Coast,QLD,
+1548,142.4475,-35.4581,Murray-Darling Basin,VIC,
+1549,141.5128,-32.9432,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1550,147.1247,-32.1618,Murray-Darling Basin,NSW,MACQUARIE
+1551,148.9474,-30.5684,Murray-Darling Basin,NSW,NAMOI
+1552,146.2984,-35.9928,Murray-Darling Basin,NSW,MURRAY
+1553,148.6297,-26.963,Murray-Darling Basin,QLD,
+1554,144.6865,-34.1696,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1555,148.7899,-20.4146,North East Coast,QLD,
+1556,146.8393,-42.3025,Tasmania,TAS,
+1557,145.2377,-16.3492,North East Coast,QLD,
+1558,140.9022,-37.6398,South East Coast (Victoria),SA,
+1559,143.5971,-16.5548,Carpentaria Coast,QLD,
+1560,143.1265,-38.4097,South East Coast (Victoria),VIC,
+1561,138.7543,-33.9139,South Australian Gulf,SA,
+1562,142.1038,-36.5703,Murray-Darling Basin,VIC,
+1563,149.8318,-33.9334,Murray-Darling Basin,NSW,LACHLAN
+1564,149.7679,-31.9062,Murray-Darling Basin,NSW,MACQUARIE
+1565,144.7279,-32.5924,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1566,149.2079,-30.5642,Murray-Darling Basin,NSW,NAMOI
+1567,149.4684,-30.5595,Murray-Darling Basin,NSW,NAMOI
+1568,150.5095,-30.5356,Murray-Darling Basin,NSW,NAMOI
+1569,148.404,-28.9962,Murray-Darling Basin,QLD,
+1570,150.833,-32.1038,South East Coast (NSW),NSW,HUNTER
+1571,150.059,-23.7814,North East Coast,QLD,
+1572,151.0204,-30.2955,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1573,151.3452,-25.5534,North East Coast,QLD,
+1574,148.3402,-23.5801,North East Coast,QLD,
+1575,145.0148,-15.2178,North East Coast,QLD,
+1576,144.7565,-41.1549,Tasmania,TAS,
+1577,144.2355,-39.342,Unassigned,,
+1578,146.3833,-22.9072,North East Coast,QLD,
+1579,145.9097,-21.098,North East Coast,QLD,
+1580,146.1504,-21.0994,North East Coast,QLD,
+1581,137.6364,-34.2821,South Australian Gulf,SA,
+1582,146.3911,-21.1004,North East Coast,QLD,
+1583,145.4331,-20.6426,North East Coast,QLD,
+1584,145.673,-20.6446,North East Coast,QLD,
+1585,149.5352,-33.0382,Murray-Darling Basin,NSW,MACQUARIE
+1586,149.5917,-24.9182,North East Coast,QLD,
+1587,145.2294,-17.2528,Carpentaria Coast,QLD,
+1588,144.3053,-16.1136,Carpentaria Coast,QLD,
+1589,144.5021,-18.8256,Carpentaria Coast,QLD,
+1590,144.7392,-18.8286,North East Coast,QLD,
+1591,145.4377,-20.191,North East Coast,QLD,
+1592,144.9816,-18.3797,North East Coast,QLD,
+1593,144.2266,-39.567,Unassigned,,
+1594,145.2182,-18.3821,North East Coast,QLD,
+1595,142.3956,-36.3568,Murray-Darling Basin,VIC,
+1596,147.8257,-19.2923,Unassigned,,
+1597,149.9363,-28.746,Murray-Darling Basin,NSW,MACINTYRE
+1598,145.2111,-19.0596,North East Coast,QLD,
+1599,145.9146,-20.4204,North East Coast,QLD,
+1600,146.8596,-32.1618,Murray-Darling Basin,NSW,MACQUARIE
+1601,153.0107,-28.8691,South East Coast (NSW),NSW,RICHMOND
+1602,140.3391,-37.6092,South East Coast (Victoria),SA,
+1603,148.2579,-37.1151,South East Coast (Victoria),VIC,
+1604,147.415,-37.3464,South East Coast (Victoria),VIC,
+1605,144.3034,-37.5417,South East Coast (Victoria),VIC,
+1606,146.4043,-17.4857,Unassigned,,
+1607,150.455,-28.9592,Murray-Darling Basin,NSW,MACINTYRE
+1608,150.7111,-28.9523,Murray-Darling Basin,NSW,MACINTYRE
+1609,145.2158,-18.6079,North East Coast,QLD,
+1610,145.4527,-18.61,North East Coast,QLD,
+1611,149.6261,-26.4968,Murray-Darling Basin,QLD,
+1612,144.3874,-35.0651,Murray-Darling Basin,NSW,MURRAY
+1613,146.6355,-19.5198,North East Coast,QLD,
+1614,146.8522,-36.4456,Murray-Darling Basin,VIC,
+1615,147.6891,-36.4437,Murray-Darling Basin,VIC,
+1616,149.9362,-36.8601,Unassigned,NSW,BEGA
+1617,141.3183,-35.8602,Murray-Darling Basin,VIC,
+1618,144.9763,-18.8313,North East Coast,QLD,
+1619,144.7299,-19.5059,North East Coast,QLD,
+1620,147.8316,-20.4218,North East Coast,QLD,
+1621,147.3523,-20.4235,North East Coast,QLD,
+1622,147.592,-20.4228,North East Coast,QLD,
+1623,144.0281,-18.8186,Carpentaria Coast,QLD,
+1624,144.7673,-16.5706,Carpentaria Coast,QLD,
+1625,145.9385,-16.5799,Unassigned,,
+1626,146.1728,-16.581,Unassigned,,
+1627,147.4,-34.4162,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1628,143.6124,-15.6524,Carpentaria Coast,QLD,
+1629,143.8453,-15.6558,North East Coast,QLD,
+1630,144.0783,-15.6591,North East Coast,QLD,
+1631,144.5443,-15.6648,North East Coast,QLD,
+1632,146.2158,-43.6507,Unassigned,,
+1633,147.1458,-43.6533,Unassigned,,
+1634,140.9385,-37.1917,South East Coast (Victoria),SA,
+1635,141.2187,-37.2057,South East Coast (Victoria),VIC,
+1636,147.7602,-43.2007,Tasmania,TAS,
+1637,144.4675,-40.9237,Unassigned,,
+1638,139.29,-33.9488,Murray-Darling Basin,SA,
+1639,141.5154,-36.9948,South East Coast (Victoria),VIC,
+1640,139.8266,-33.9815,Murray-Darling Basin,SA,
+1641,140.0953,-33.9969,Murray-Darling Basin,SA,
+1642,143.1144,-38.6345,South East Coast (Victoria),VIC,
+1643,145.1232,-38.684,Unassigned,,
+1644,145.4105,-38.6882,Unassigned,,
+1645,141.7324,-37.905,South East Coast (Victoria),VIC,
+1646,153.8043,-29.2809,Unassigned,,
+1647,143.1384,-38.1849,South East Coast (Victoria),VIC,
+1648,145.7807,-33.509,Murray-Darling Basin,NSW,LACHLAN
+1649,141.4991,-37.2191,South East Coast (Victoria),VIC,
+1650,146.6334,-20.4234,North East Coast,QLD,
+1651,142.9051,-16.0913,Carpentaria Coast,QLD,
+1652,146.275,-38.4715,South East Coast (Victoria),VIC,
+1653,153.3752,-26.3785,Unassigned,,
+1654,144.7717,-40.7048,Unassigned,,
+1655,146.6345,-19.9716,North East Coast,QLD,
+1656,147.3518,-20.1976,North East Coast,QLD,
+1657,141.7797,-37.2318,South East Coast (Victoria),VIC,
+1658,143.1849,-37.2856,Murray-Darling Basin,VIC,
+1659,143.6562,-39.3268,Unassigned,,
+1660,147.9854,-37.7937,South East Coast (Victoria),VIC,
+1661,148.2693,-37.791,South East Coast (Victoria),VIC,
+1662,149.6879,-37.7671,Unassigned,,
+1663,143.748,-37.3024,Murray-Darling Basin,VIC,
+1664,147.6911,-36.669,Murray-Darling Basin,VIC,
+1665,147.9708,-36.6671,Murray-Darling Basin,VIC,
+1666,148.2505,-36.6645,South East Coast (Victoria),NSW,SNOWY
+1667,142.075,-37.0194,Murray-Darling Basin,VIC,
+1668,140.3787,-37.1616,South East Coast (Victoria),SA,
+1669,144.6283,-36.1968,Murray-Darling Basin,VIC,
+1670,144.9062,-36.202,Murray-Darling Basin,VIC,
+1671,145.9058,-43.6482,Unassigned,,
+1672,140.6772,-36.953,South East Coast (Victoria),SA,
+1673,142.3413,-37.2553,South East Coast (Victoria),VIC,
+1674,145.2493,-14.9938,North East Coast,QLD,
+1675,150.5135,-22.4185,Unassigned,,
+1676,139.8618,-36.6817,South East Coast (Victoria),SA,
+1677,140.1395,-36.6981,South East Coast (Victoria),SA,
+1678,140.9916,-36.5193,South East Coast (Victoria),VIC,
+1679,141.2694,-36.533,South East Coast (Victoria),VIC,
+1680,144.1214,-34.8337,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1681,147.1124,-19.972,North East Coast,QLD,
+1682,147.3513,-19.9716,North East Coast,QLD,
+1683,142.7102,-35.6929,Murray-Darling Basin,VIC,
+1684,148.5128,-35.76,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1685,150.1703,-35.7277,South East Coast (NSW),NSW,CLYDE
+1686,136.7236,-35.105,Unassigned,,
+1687,136.9936,-35.1278,South Australian Gulf,SA,
+1688,137.5605,-34.9493,South Australian Gulf,SA,
+1689,137.8307,-34.9702,Unassigned,,
+1690,138.372,-35.0102,Unassigned,,
+1691,139.1858,-35.0658,Murray-Darling Basin,SA,
+1692,140.0017,-35.1159,Murray-Darling Basin,SA,
+1693,140.2741,-35.1314,Murray-Darling Basin,SA,
+1694,140.5467,-35.1463,Murray-Darling Basin,SA,
+1695,140.8196,-35.1605,Murray-Darling Basin,SA,
+1696,141.0925,-35.1742,Murray-Darling Basin,VIC,
+1697,141.6391,-35.1997,Murray-Darling Basin,VIC,
+1698,140.2925,-34.9075,Murray-Darling Basin,SA,
+1699,140.5644,-34.9223,Murray-Darling Basin,SA,
+1700,140.8365,-34.9364,Murray-Darling Basin,SA,
+1701,141.1087,-34.95,Murray-Darling Basin,VIC,
+1702,141.3812,-34.9629,Murray-Darling Basin,VIC,
+1703,141.9266,-34.987,Murray-Darling Basin,VIC,
+1704,142.1995,-34.9981,Murray-Darling Basin,VIC,
+1705,142.4725,-35.0087,Murray-Darling Basin,VIC,
+1706,142.7458,-35.0186,Murray-Darling Basin,VIC,
+1707,143.2925,-35.0365,Murray-Darling Basin,VIC,
+1708,143.5661,-35.0446,Murray-Darling Basin,NSW,MURRAY
+1709,146.0424,-34.1877,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1710,148.4801,-33.9571,Murray-Darling Basin,NSW,LACHLAN
+1711,149.021,-33.9494,Murray-Darling Basin,NSW,LACHLAN
+1712,149.5616,-33.9393,Murray-Darling Basin,NSW,LACHLAN
+1713,142.3002,-33.2006,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1714,147.6616,-33.0622,Murray-Darling Basin,NSW,LACHLAN
+1715,146.8589,-32.6129,Murray-Darling Basin,NSW,LACHLAN
+1716,149.1978,-30.1133,Murray-Darling Basin,NSW,NAMOI
+1717,149.4571,-30.1087,Murray-Darling Basin,NSW,NAMOI
+1718,152.2916,-29.7999,South East Coast (NSW),NSW,CLARENCE
+1719,153.3208,-29.7546,Unassigned,,
+1720,146.3464,-29.6789,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1721,149.7163,-30.1036,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1722,149.9755,-30.098,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1723,150.2345,-30.0919,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1724,150.4935,-30.0852,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1725,150.7524,-30.0781,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1726,151.0112,-30.0704,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1727,151.5285,-30.0536,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1728,152.0453,-30.0348,South East Coast (NSW),NSW,CLARENCE
+1729,147.6993,-37.5704,South East Coast (Victoria),VIC,
+1730,146.5954,-31.9357,Murray-Darling Basin,NSW,MACQUARIE
+1731,142.9744,-35.9273,Murray-Darling Basin,VIC,
+1732,146.8599,-31.9363,Murray-Darling Basin,NSW,MACQUARIE
+1733,147.1244,-31.9363,Murray-Darling Basin,NSW,MACQUARIE
+1734,141.8551,-36.1096,Murray-Darling Basin,VIC,
+1735,143.8484,-34.8269,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1736,136.9382,-35.5717,Unassigned,,
+1737,147.9293,-33.0605,Murray-Darling Basin,NSW,LACHLAN
+1738,148.7694,-34.8549,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1739,148.1852,-32.1563,Murray-Darling Basin,NSW,MACQUARIE
+1740,147.9007,-30.1286,Murray-Darling Basin,NSW,NAMOI
+1741,148.6715,-29.6699,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1742,153.5344,-29.0695,Unassigned,,
+1743,148.362,-25.6117,North East Coast,QLD,
+1744,148.6109,-25.6091,North East Coast,QLD,
+1745,150.1034,-25.5851,North East Coast,QLD,
+1746,137.2906,-34.9279,South Australian Gulf,SA,
+1747,150.3519,-25.5796,North East Coast,QLD,
+1748,150.6004,-25.5737,North East Coast,QLD,
+1749,150.8487,-25.5673,North East Coast,QLD,
+1750,151.097,-25.5606,North East Coast,QLD,
+1751,141.4151,-38.3405,South East Coast (Victoria),VIC,
+1752,146.8592,-32.3874,Murray-Darling Basin,NSW,MACQUARIE
+1753,138.6882,-34.5832,South Australian Gulf,SA,
+1754,147.4201,-38.2477,Unassigned,,
+1755,138.0521,-35.4359,Unassigned,,
+1756,146.5602,-38.6982,Unassigned,,
+1757,148.9802,-32.1464,Murray-Darling Basin,NSW,MACQUARIE
+1758,150.5343,-31.2111,Murray-Darling Basin,NSW,NAMOI
+1759,150.7962,-31.2036,Murray-Darling Basin,NSW,NAMOI
+1760,153.1192,-30.664,Unassigned,,
+1761,148.1602,-30.1266,Murray-Darling Basin,NSW,NAMOI
+1762,148.4196,-30.124,Murray-Darling Basin,NSW,NAMOI
+1763,148.6791,-30.121,Murray-Darling Basin,NSW,NAMOI
+1764,148.9385,-30.1174,Murray-Darling Basin,NSW,NAMOI
+1765,146.6048,-29.6799,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1766,147.8966,-29.6775,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1767,148.155,-29.6755,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1768,148.4133,-29.6729,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1769,149.1879,-29.6624,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1770,148.2294,-35.3124,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1771,149.446,-29.6579,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1772,149.7041,-29.6529,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1773,149.9621,-29.6474,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1774,150.4778,-29.6348,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1775,151.2508,-29.6123,Murray-Darling Basin,NSW,MACINTYRE
+1776,151.5082,-29.6038,Murray-Darling Basin,NSW,MACINTYRE
+1777,145.6407,-41.6191,Tasmania,TAS,
+1778,148.0488,-42.0727,Tasmania,TAS,
+1779,152.5368,-29.5648,South East Coast (NSW),NSW,CLARENCE
+1780,153.0503,-29.5423,South East Coast (NSW),NSW,CLARENCE
+1781,153.3068,-29.5303,South East Coast (NSW),NSW,CLARENCE
+1782,147.6369,-29.4533,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1783,148.1524,-29.4499,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1784,148.6678,-29.4444,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1785,152.2682,-29.3506,South East Coast (NSW),NSW,CLARENCE
+1786,152.7808,-29.3293,South East Coast (NSW),NSW,CLARENCE
+1787,153.0369,-29.3179,South East Coast (NSW),NSW,RICHMOND
+1788,153.5487,-29.2937,Unassigned,,
+1789,147.8927,-29.2262,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1790,148.407,-29.2218,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+1791,148.6642,-29.2189,Murray-Darling Basin,NSW,MOONIE(NOT_NOTIFIED)
+1792,148.9212,-29.2154,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1793,149.1783,-29.2115,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1794,149.4353,-29.207,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1795,149.6922,-29.2021,Murray-Darling Basin,NSW,MACINTYRE
+1796,150.2058,-29.1908,Murray-Darling Basin,NSW,MACINTYRE
+1797,150.4625,-29.1844,Murray-Darling Basin,NSW,MACINTYRE
+1798,152.7682,-29.1048,South East Coast (NSW),NSW,RICHMOND
+1799,152.0892,-25.5294,North East Coast,QLD,
+1800,152.8214,-25.277,North East Coast,QLD,
+1801,145.4959,-34.4076,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1802,143.272,-35.4864,Murray-Darling Basin,VIC,
+1803,147.1154,-23.8117,North East Coast,QLD,
+1804,147.3609,-23.8113,North East Coast,QLD,
+1805,146.8707,-23.1342,North East Coast,QLD,
+1806,147.1148,-23.1342,North East Coast,QLD,
+1807,148.3166,-21.0964,North East Coast,QLD,
+1808,145.9237,-19.0651,North East Coast,QLD,
+1809,150.192,-28.7402,Murray-Darling Basin,NSW,MACINTYRE
+1810,144.5332,-16.568,Carpentaria Coast,QLD,
+1811,143.831,-16.5585,Carpentaria Coast,QLD,
+1812,142.6734,-36.3672,Murray-Darling Basin,VIC,
+1813,143.8118,-17.6867,Carpentaria Coast,QLD,
+1814,140.8532,-34.7123,Murray-Darling Basin,SA,
+1815,148.6589,-42.2906,Unassigned,,
+1816,148.6414,-41.6154,Unassigned,,
+1817,150.1152,-26.0359,North East Coast,QLD,
+1818,143.8737,-34.1516,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+1819,147.1331,-37.5724,South East Coast (Victoria),VIC,
+1820,152.7191,-28.2067,North East Coast,QLD,
+1821,149.616,-26.0458,North East Coast,QLD,
+1822,150.621,-26.2496,North East Coast,QLD,
+1823,147.6002,-22.4556,North East Coast,QLD,
+1824,149.4093,-28.0798,Murray-Darling Basin,QLD,
+1825,150.8708,-26.243,North East Coast,QLD,
+1826,145.1348,-38.2336,South East Coast (Victoria),VIC,
+1827,143.9359,-39.5597,Unassigned,,
+1828,142.6354,-37.0414,Murray-Darling Basin,VIC,
+1829,138.5309,-33.4496,South Australian Gulf,SA,
+1830,143.2509,-35.9363,Murray-Darling Basin,VIC,
+1831,152.2798,-29.5753,South East Coast (NSW),NSW,CLARENCE
+1832,145.0127,-15.4437,North East Coast,QLD,
+1833,145.2456,-15.4456,Unassigned,,
+1834,145.5959,-43.6448,Unassigned,,
+1835,144.6005,-37.0975,Murray-Darling Basin,VIC,
+1836,149.6525,-27.6242,Murray-Darling Basin,QLD,
+1837,146.8619,-30.5829,Murray-Darling Basin,NSW,MACQUARIE
+1838,149.5038,-31.9117,Murray-Darling Basin,NSW,MACQUARIE
+1839,145.7011,-17.0304,North East Coast,QLD,
+1840,145.1682,-36.8823,Murray-Darling Basin,VIC,
+1841,149.5483,-33.4888,Murray-Darling Basin,NSW,MACQUARIE
+1842,151.3135,-24.6529,North East Coast,QLD,
+1843,147.4428,-41.8515,Tasmania,TAS,
+1844,144.7593,-17.2481,Carpentaria Coast,QLD,
+1845,137.1825,-35.8165,South Australian Gulf,,
+1846,150.967,-28.945,Murray-Darling Basin,NSW,MACINTYRE
+1847,151.6144,-31.8525,South East Coast (NSW),NSW,MANNING
+1848,151.2037,-34.3446,Unassigned,,
+1849,147.4188,-38.0224,South East Coast (Victoria),VIC,
+1850,147.7036,-38.021,Unassigned,,
+1851,143.6161,-15.4267,North East Coast,QLD,
+1852,144.7331,-41.8299,Unassigned,,
+1853,145.034,-41.8355,Unassigned,,
+1854,145.636,-41.8442,Tasmania,TAS,
+1855,145.9333,-42.0725,Tasmania,TAS,
+1856,141.1305,-38.3265,Unassigned,,
+1857,145.6769,-20.1929,North East Coast,QLD,
+1858,145.9257,-42.5228,Tasmania,TAS,
+1859,146.8487,-38.2483,South East Coast (Victoria),VIC,
+1860,150.8859,-26.6935,Murray-Darling Basin,QLD,
+1861,152.7557,-28.8803,South East Coast (NSW),NSW,RICHMOND
+1862,153.7748,-28.8328,Unassigned,,
+1863,147.8888,-28.775,Murray-Darling Basin,QLD,
+1864,148.1449,-28.7731,Murray-Darling Basin,QLD,
+1865,148.4009,-28.7707,Murray-Darling Basin,QLD,
+1866,148.6569,-28.7678,Murray-Darling Basin,QLD,
+1867,148.9129,-28.7644,Murray-Darling Basin,QLD,
+1868,149.1688,-28.7605,Murray-Darling Basin,QLD,
+1869,149.6805,-28.7513,Murray-Darling Basin,NSW,MACINTYRE
+1870,150.7031,-28.7272,Murray-Darling Basin,NSW,MACINTYRE
+1871,151.7241,-28.6953,Murray-Darling Basin,QLD,
+1872,151.9791,-28.6861,Murray-Darling Basin,QLD,
+1873,152.4887,-28.6664,South East Coast (NSW),NSW,CLARENCE
+1874,150.1851,-28.5149,Murray-Darling Basin,QLD,
+1875,150.6952,-28.502,Murray-Darling Basin,QLD,
+1876,151.2603,-29.8373,Murray-Darling Basin,NSW,MACINTYRE
+1877,150.9585,-28.7199,Murray-Darling Basin,QLD,
+1878,145.9516,-40.9468,Unassigned,,
+1879,143.2185,-36.611,Murray-Darling Basin,VIC,
+1880,142.0604,-37.2439,South East Coast (Victoria),VIC,
+1881,149.0894,-36.6527,South East Coast (Victoria),NSW,SNOWY
+1882,152.4771,-28.4417,South East Coast (NSW),NSW,CLARENCE
+1883,153.746,-28.3846,Unassigned,,
+1884,148.6499,-28.3166,Murray-Darling Basin,QLD,
+1885,149.1596,-28.3095,Murray-Darling Basin,QLD,
+1886,149.4144,-28.3052,Murray-Darling Basin,QLD,
+1887,149.9238,-28.2953,Murray-Darling Basin,QLD,
+1888,150.4329,-28.2834,Murray-Darling Basin,QLD,
+1889,150.6873,-28.2768,Murray-Darling Basin,QLD,
+1890,150.6796,-28.0516,Murray-Darling Basin,QLD,
+1891,150.9334,-28.0445,Murray-Darling Basin,QLD,
+1892,152.0117,-29.3605,Murray-Darling Basin,NSW,MACINTYRE
+1893,146.6318,-21.1011,North East Coast,QLD,
+1894,149.4195,-28.5307,Murray-Darling Basin,QLD,
+1895,147.1118,-19.0682,Unassigned,,
+1896,147.587,-19.0673,Unassigned,,
+1897,151.4135,-27.354,Murray-Darling Basin,QLD,
+1898,145.4568,-18.1583,North East Coast,QLD,
+1899,149.2913,-33.9446,Murray-Darling Basin,NSW,LACHLAN
+1900,149.8781,-35.2844,South East Coast (NSW),NSW,SHOALHAVEN
+1901,149.7747,-32.1315,South East Coast (NSW),NSW,HUNTER
+1902,149.1086,-25.6028,North East Coast,QLD,
+1903,148.3979,-28.5451,Murray-Darling Basin,QLD,
+1904,151.9477,-28.0117,Murray-Darling Basin,QLD,
+1905,152.201,-28.0023,Murray-Darling Basin,QLD,
+1906,146.0619,-32.3839,Murray-Darling Basin,NSW,LACHLAN
+1907,147.4102,-36.445,Murray-Darling Basin,VIC,
+1908,145.0543,-41.1603,Tasmania,TAS,
+1909,145.6214,-42.5195,Tasmania,TAS,
+1910,150.5368,-23.3201,North East Coast,QLD,
+1911,151.8427,-31.1684,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1912,145.4818,-14.9955,Unassigned,,
+1913,150.9118,-33.9038,South East Coast (NSW),NSW,PORT.JACKSON/GEORGES.RIVER
+1914,141.711,-34.0774,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+1915,149.4043,-27.8543,Murray-Darling Basin,QLD,
+1916,149.658,-27.8496,Murray-Darling Basin,QLD,
+1917,149.9116,-27.8445,Murray-Darling Basin,QLD,
+1918,143.1022,-38.8592,Unassigned,,
+1919,151.1785,-27.8119,Murray-Darling Basin,QLD,
+1920,151.1925,-34.1198,Unassigned,,
+1921,148.5991,-24.7064,North East Coast,QLD,
+1922,146.0182,-36.2162,Murray-Darling Basin,VIC,
+1923,148.5797,-23.1263,North East Coast,QLD,
+1924,148.8238,-23.1237,North East Coast,QLD,
+1925,149.0678,-23.1207,North East Coast,QLD,
+1926,152.1661,-32.2815,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+1927,149.6798,-37.542,South East Coast (Victoria),VIC,
+1928,151.0114,-22.8578,Unassigned,,
+1929,152.0431,-24.4049,Unassigned,,
+1930,147.3567,-22.2305,North East Coast,QLD,
+1931,148.0844,-22.2273,North East Coast,QLD,
+1932,148.3269,-22.2255,North East Coast,QLD,
+1933,148.5694,-22.2233,North East Coast,QLD,
+1934,148.8119,-22.2208,North East Coast,QLD,
+1935,146.6289,-22.2305,North East Coast,QLD,
+1936,149.5391,-22.2111,North East Coast,QLD,
+1937,148.8461,-24.7036,North East Coast,QLD,
+1938,149.0931,-24.7003,North East Coast,QLD,
+1939,149.3401,-24.6967,North East Coast,QLD,
+1940,152.3884,-26.6443,North East Coast,QLD,
+1941,149.8339,-24.6882,North East Coast,QLD,
+1942,150.0806,-24.6833,North East Coast,QLD,
+1943,150.3274,-24.678,North East Coast,QLD,
+1944,148.5962,-24.4807,North East Coast,QLD,
+1945,146.8695,-24.2633,North East Coast,QLD,
+1946,145.9334,-17.4837,North East Coast,QLD,
+1947,149.3755,-26.5012,Murray-Darling Basin,QLD,
+1948,151.2321,-29.1623,Murray-Darling Basin,NSW,MACINTYRE
+1949,151.3832,-32.5365,South East Coast (NSW),NSW,HUNTER
+1950,148.7994,-36.2067,South East Coast (Victoria),NSW,SNOWY
+1951,152.7072,-27.9822,North East Coast,QLD,
+1952,143.1249,-16.7721,Carpentaria Coast,QLD,
+1953,147.9884,-38.019,Unassigned,,
+1954,143.1962,-37.0607,Murray-Darling Basin,VIC,
+1955,151.869,-26.2126,North East Coast,QLD,
+1956,150.5427,-31.4362,Murray-Darling Basin,NSW,NAMOI
+1957,146.8509,-37.1217,South East Coast (Victoria),VIC,
+1958,141.4323,-38.1162,South East Coast (Victoria),VIC,
+1959,153.3786,-30.6515,Unassigned,,
+1960,142.4347,-35.6828,Murray-Darling Basin,VIC,
+1961,141.8985,-35.4361,Murray-Darling Basin,VIC,
+1962,144.6741,-34.6202,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1963,148.2128,-34.1854,Murray-Darling Basin,NSW,LACHLAN
+1964,145.2604,-32.6009,Murray-Darling Basin,NSW,LACHLAN
+1965,149.7351,-30.7797,Murray-Darling Basin,NSW,NAMOI
+1966,149.9822,-30.3233,Murray-Darling Basin,NSW,NAMOI
+1967,149.7102,-29.8783,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+1968,151.7041,-28.2455,Murray-Darling Basin,QLD,
+1969,145.9294,-18.1615,North East Coast,QLD,
+1970,147.8641,-25.6155,Murray-Darling Basin,QLD,
+1971,148.1131,-25.6138,Murray-Darling Basin,QLD,
+1972,147.6074,-24.0363,North East Coast,QLD,
+1973,148.5549,-20.8686,North East Coast,QLD,
+1974,148.7952,-20.8662,North East Coast,QLD,
+1975,149.2755,-20.8605,Unassigned,,
+1976,149.8942,-35.7346,South East Coast (NSW),NSW,MORUYA
+1977,151.3509,-31.8618,South East Coast (NSW),NSW,HUNTER
+1978,147.6952,-37.1197,South East Coast (Victoria),VIC,
+1979,153.4389,-27.5,North East Coast,,
+1980,148.8891,-27.411,Murray-Darling Basin,QLD,
+1981,149.1418,-27.4074,Murray-Darling Basin,QLD,
+1982,149.3945,-27.4033,Murray-Darling Basin,QLD,
+1983,149.6471,-27.3987,Murray-Darling Basin,QLD,
+1984,147.9544,-35.3149,Murray-Darling Basin,NSW,MURRUMBIDGEE
+1985,149.8997,-27.3937,Murray-Darling Basin,QLD,
+1986,150.1522,-27.3882,Murray-Darling Basin,QLD,
+1987,150.4046,-27.3823,Murray-Darling Basin,QLD,
+1988,150.657,-27.3759,Murray-Darling Basin,QLD,
+1989,150.9093,-27.369,Murray-Darling Basin,QLD,
+1990,149.6418,-27.1732,Murray-Darling Basin,QLD,
+1991,146.8491,-38.023,South East Coast (Victoria),VIC,
+1992,152.8734,-30.9004,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+1993,150.6496,-27.1506,Murray-Darling Basin,QLD,
+1994,150.9014,-27.1438,Murray-Darling Basin,QLD,
+1995,151.153,-27.1366,Murray-Darling Basin,QLD,
+1996,151.6561,-27.1208,Murray-Darling Basin,QLD,
+1997,151.9074,-27.1122,North East Coast,QLD,
+1998,153.413,-27.0514,North East Coast,,
+1999,153.6634,-27.0397,Unassigned,,
+2000,148.8815,-26.9599,Murray-Darling Basin,QLD,
+2001,150.4083,-34.82,South East Coast (NSW),NSW,SHOALHAVEN
+2002,144.8689,-37.5532,South East Coast (Victoria),VIC,
+2003,150.1396,-26.9375,Murray-Darling Basin,QLD,
+2004,150.391,-26.9316,Murray-Darling Basin,QLD,
+2005,150.3777,-26.481,Murray-Darling Basin,QLD,
+2006,150.6423,-26.9254,Murray-Darling Basin,QLD,
+2007,150.8936,-26.9187,Murray-Darling Basin,QLD,
+2008,153.4002,-26.8271,Unassigned,,
+2009,153.6502,-26.8155,Unassigned,,
+2010,147.6211,-26.7453,Murray-Darling Basin,QLD,
+2011,148.8778,-26.7343,Murray-Darling Basin,QLD,
+2012,149.129,-26.7307,Murray-Darling Basin,QLD,
+2013,149.6313,-26.7223,Murray-Darling Basin,QLD,
+2014,149.8824,-26.7174,Murray-Darling Basin,QLD,
+2015,150.1334,-26.7121,Murray-Darling Basin,QLD,
+2016,150.6351,-26.7001,Murray-Darling Basin,QLD,
+2017,151.1366,-26.6864,Murray-Darling Basin,QLD,
+2018,151.3871,-26.6788,Murray-Darling Basin,QLD,
+2019,151.6376,-26.6709,North East Coast,QLD,
+2020,147.3689,-26.5205,Murray-Darling Basin,QLD,
+2021,148.1216,-26.5166,Murray-Darling Basin,QLD,
+2022,148.3725,-26.5144,Murray-Darling Basin,QLD,
+2023,148.8741,-26.5087,Murray-Darling Basin,QLD,
+2024,151.4046,-27.1289,Murray-Darling Basin,QLD,
+2025,151.6286,-26.4459,North East Coast,QLD,
+2026,151.8784,-26.4375,North East Coast,QLD,
+2027,152.3779,-26.4196,North East Coast,QLD,
+2028,147.6186,-26.2939,Murray-Darling Basin,QLD,
+2029,147.869,-26.2926,Murray-Darling Basin,QLD,
+2030,148.1194,-26.2909,Murray-Darling Basin,QLD,
+2031,148.3698,-26.2887,Murray-Darling Basin,QLD,
+2032,149.2677,-33.0434,Murray-Darling Basin,NSW,MACQUARIE
+2033,148.8704,-26.2831,Murray-Darling Basin,QLD,
+2034,149.1207,-26.2796,Murray-Darling Basin,QLD,
+2035,149.3709,-26.2757,North East Coast,QLD,
+2036,149.8711,-26.2665,North East Coast,QLD,
+2037,150.1211,-26.2613,North East Coast,QLD,
+2038,150.3711,-26.2556,Murray-Darling Basin,QLD,
+2039,151.1205,-26.2361,North East Coast,QLD,
+2040,151.3701,-26.2287,North East Coast,QLD,
+2041,152.1183,-26.204,North East Coast,QLD,
+2042,147.3675,-26.069,Murray-Darling Basin,QLD,
+2043,147.6174,-26.0682,Murray-Darling Basin,QLD,
+2044,147.8674,-26.0669,Murray-Darling Basin,QLD,
+2045,148.1173,-26.0652,Murray-Darling Basin,QLD,
+2046,151.7446,-29.1451,Murray-Darling Basin,NSW,MACINTYRE
+2047,150.8052,-31.4287,Murray-Darling Basin,NSW,NAMOI
+2048,150.1459,-27.1628,Murray-Darling Basin,QLD,
+2049,150.574,-24.6723,North East Coast,QLD,
+2050,150.8206,-24.6663,North East Coast,QLD,
+2051,151.0671,-24.6598,North East Coast,QLD,
+2052,152.544,-24.6125,Unassigned,,
+2053,148.617,-26.0605,Murray-Darling Basin,QLD,
+2054,148.8668,-26.0574,North East Coast,QLD,
+2055,150.614,-26.0243,North East Coast,QLD,
+2056,150.8633,-26.0178,North East Coast,QLD,
+2057,151.6196,-26.2209,North East Coast,QLD,
+2058,151.3617,-26.0036,North East Coast,QLD,
+2059,151.6107,-25.9959,North East Coast,QLD,
+2060,152.3572,-25.9701,North East Coast,QLD,
+2061,153.1026,-25.9405,North East Coast,QLD,
+2062,153.3508,-25.9298,Unassigned,,
+2063,153.5988,-25.9187,Unassigned,,
+2064,146.6184,-25.8433,Murray-Darling Basin,QLD,
+2065,147.1173,-25.8437,Murray-Darling Basin,QLD,
+2066,147.3668,-25.8433,Murray-Darling Basin,QLD,
+2067,147.8657,-25.8412,Murray-Darling Basin,QLD,
+2068,148.1152,-25.8395,Murray-Darling Basin,QLD,
+2069,148.3646,-25.8374,North East Coast,QLD,
+2070,153.3876,-26.6028,Unassigned,,
+2071,149.3098,-34.6205,Murray-Darling Basin,NSW,LACHLAN
+2072,146.5964,-31.7102,Murray-Darling Basin,NSW,MACQUARIE
+2073,146.637,-18.842,Unassigned,,
+2074,150.4701,-29.4096,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2075,150.7682,-22.8637,North East Coast,QLD,
+2076,142.4849,-34.7839,Murray-Darling Basin,VIC,
+2077,143.3324,-34.1366,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2078,146.8559,-34.4168,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2079,138.7971,-33.4676,South Australian Gulf,SA,
+2080,151.8089,-30.4941,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+2081,144.7488,-41.3799,Unassigned,,
+2082,152.6274,-26.41,North East Coast,QLD,
+2083,147.3654,-25.3918,Murray-Darling Basin,QLD,
+2084,141.563,-36.3217,Murray-Darling Basin,VIC,
+2085,148.6139,-25.8348,North East Coast,QLD,
+2086,148.8633,-25.8318,North East Coast,QLD,
+2087,149.1126,-25.8284,North East Coast,QLD,
+2088,149.3618,-25.8246,North East Coast,QLD,
+2089,149.611,-25.8203,North East Coast,QLD,
+2090,149.8602,-25.8156,North East Coast,QLD,
+2091,150.1092,-25.8105,North East Coast,QLD,
+2092,150.3582,-25.8049,North East Coast,QLD,
+2093,150.6072,-25.799,North East Coast,QLD,
+2094,145.9179,-42.973,Tasmania,TAS,
+2095,148.6049,-25.1578,North East Coast,QLD,
+2096,150.0394,-32.1254,South East Coast (NSW),NSW,HUNTER
+2097,146.8681,-25.6179,Murray-Darling Basin,QLD,
+2098,151.7082,-33.6507,Unassigned,,
+2099,147.8502,-23.5836,North East Coast,QLD,
+2100,152.337,-25.5206,North East Coast,QLD,
+2101,149.1207,-37.7787,Unassigned,,
+2102,136.6953,-35.3268,Unassigned,,
+2103,148.8062,-21.7693,North East Coast,QLD,
+2104,150.5259,-30.9859,Murray-Darling Basin,NSW,NAMOI
+2105,151.787,-30.0444,South East Coast (NSW),NSW,CLARENCE
+2106,147.8946,-29.4518,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+2107,150.8345,-25.1168,North East Coast,QLD,
+2108,151.3292,-25.1032,North East Coast,QLD,
+2109,149.6181,-35.741,South East Coast (NSW),NSW,SHOALHAVEN
+2110,150.7784,-30.7534,Murray-Darling Basin,NSW,NAMOI
+2111,151.2699,-30.0623,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2112,152.3173,-25.071,North East Coast,QLD,
+2113,146.8684,-25.3922,Murray-Darling Basin,QLD,
+2114,147.1169,-25.3922,Murray-Darling Basin,QLD,
+2115,147.614,-25.391,Murray-Darling Basin,QLD,
+2116,147.8625,-25.3897,Murray-Darling Basin,QLD,
+2117,150.3395,-25.1288,North East Coast,QLD,
+2118,148.111,-25.388,Murray-Darling Basin,QLD,
+2119,147.3648,-25.166,Murray-Darling Basin,QLD,
+2120,148.8563,-25.3805,North East Coast,QLD,
+2121,149.8494,-25.3646,North East Coast,QLD,
+2122,149.6365,-26.9478,Murray-Darling Basin,QLD,
+2123,150.0976,-25.3596,North East Coast,QLD,
+2124,150.3457,-25.3542,North East Coast,QLD,
+2125,150.8416,-25.3421,North East Coast,QLD,
+2126,151.0894,-25.3354,North East Coast,QLD,
+2127,151.3372,-25.3283,North East Coast,QLD,
+2128,149.353,-25.3734,North East Coast,QLD,
+2129,152.5641,-25.0619,Unassigned,,
+2130,152.8107,-25.0524,Unassigned,,
+2131,153.0572,-25.0426,Unassigned,,
+2132,153.3036,-25.0323,North East Coast,,
+2133,145.706,-38.2413,South East Coast (Victoria),VIC,
+2134,153.5498,-25.0216,Unassigned,,
+2135,146.6212,-24.9402,Murray-Darling Basin,QLD,
+2136,146.8688,-24.9406,Murray-Darling Basin,QLD,
+2137,147.1165,-24.9407,North East Coast,QLD,
+2138,147.3641,-24.9403,Murray-Darling Basin,QLD,
+2139,147.6117,-24.9394,Murray-Darling Basin,QLD,
+2140,147.8593,-24.9382,Murray-Darling Basin,QLD,
+2141,148.602,-24.9321,North East Coast,QLD,
+2142,148.8495,-24.9292,North East Coast,QLD,
+2143,149.0969,-24.9259,North East Coast,QLD,
+2144,149.839,-24.9137,North East Coast,QLD,
+2145,150.3334,-24.9034,North East Coast,QLD,
+2146,150.5805,-24.8977,North East Coast,QLD,
+2147,150.8275,-24.8915,North East Coast,QLD,
+2148,140.4741,-36.0421,South East Coast (Victoria),SA,
+2149,148.8363,-24.0265,North East Coast,QLD,
+2150,147.6042,-23.3589,North East Coast,QLD,
+2151,147.8547,-24.2609,North East Coast,QLD,
+2152,148.1009,-24.2593,North East Coast,QLD,
+2153,143.3897,-38.8685,Unassigned,,
+2154,151.0744,-24.885,North East Coast,QLD,
+2155,151.3213,-24.878,North East Coast,QLD,
+2156,152.6397,-31.361,South East Coast (NSW),NSW,HASTINGS
+2157,150.1272,-26.4867,Murray-Darling Basin,QLD,
+2158,143.4451,-37.7441,South East Coast (Victoria),VIC,
+2159,152.554,-24.8372,Unassigned,,
+2160,152.8001,-24.8278,Unassigned,,
+2161,153.0462,-24.818,Unassigned,,
+2162,152.0612,-24.8548,North East Coast,QLD,
+2163,153.2921,-24.8079,Unassigned,,
+2164,147.1163,-24.7149,North East Coast,QLD,
+2165,147.6106,-24.7137,North East Coast,QLD,
+2166,148.1049,-24.7108,North East Coast,QLD,
+2167,148.352,-24.7088,North East Coast,QLD,
+2168,147.1158,-24.2633,North East Coast,QLD,
+2169,147.3621,-24.2629,North East Coast,QLD,
+2170,147.6084,-24.2621,North East Coast,QLD,
+2171,146.8704,-23.36,North East Coast,QLD,
+2172,147.115,-23.36,North East Coast,QLD,
+2173,141.9809,-34.0887,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2174,147.3596,-23.3597,North East Coast,QLD,
+2175,148.3472,-24.2574,North East Coast,QLD,
+2176,148.5934,-24.255,North East Coast,QLD,
+2177,148.8395,-24.2522,North East Coast,QLD,
+2178,149.0857,-24.249,North East Coast,QLD,
+2179,150.807,-24.2157,North East Coast,QLD,
+2180,151.2982,-24.2026,North East Coast,QLD,
+2181,151.5436,-24.1955,North East Coast,QLD,
+2182,151.7889,-24.1879,North East Coast,QLD,
+2183,145.9885,-38.4694,South East Coast (Victoria),VIC,
+2184,152.0342,-24.18,Unassigned,,
+2185,152.2793,-24.1717,Unassigned,,
+2186,146.6239,-24.0371,North East Coast,QLD,
+2187,146.8698,-24.0375,North East Coast,QLD,
+2188,143.7382,-37.5274,South East Coast (Victoria),VIC,
+2189,153.1261,-26.3894,Unassigned,,
+2190,147.1156,-24.0375,North East Coast,QLD,
+2191,148.8428,-24.4779,North East Coast,QLD,
+2192,149.0894,-24.4747,North East Coast,QLD,
+2193,149.0644,-22.895,North East Coast,QLD,
+2194,147.5937,-20.8746,North East Coast,QLD,
+2195,149.3359,-24.4711,North East Coast,QLD,
+2196,149.5824,-24.4671,North East Coast,QLD,
+2197,149.8288,-24.4626,North East Coast,QLD,
+2198,150.4186,-27.8329,Murray-Darling Basin,QLD,
+2199,150.0751,-24.4578,North East Coast,QLD,
+2200,150.3214,-24.4526,North East Coast,QLD,
+2201,151.0598,-24.4346,North East Coast,QLD,
+2202,151.3058,-24.4278,North East Coast,QLD,
+2203,151.5516,-24.4205,North East Coast,QLD,
+2204,151.7974,-24.4129,North East Coast,QLD,
+2205,152.2886,-24.3965,Unassigned,,
+2206,144.5564,-38.4483,Unassigned,,
+2207,144.836,-38.679,Unassigned,,
+2208,141.1123,-38.5506,Unassigned,,
+2209,143.0081,-35.2527,Murray-Darling Basin,VIC,
+2210,140.0208,-34.8921,Murray-Darling Basin,SA,
+2211,147.8446,-22.6803,North East Coast,QLD,
+2212,148.0879,-22.6789,North East Coast,QLD,
+2213,148.3312,-22.677,North East Coast,QLD,
+2214,148.5745,-22.6748,North East Coast,QLD,
+2215,149.061,-22.6693,North East Coast,QLD,
+2216,149.3042,-22.666,North East Coast,QLD,
+2217,147.5886,-19.5192,Unassigned,,
+2218,147.3958,-33.5144,Murray-Darling Basin,NSW,LACHLAN
+2219,150.0643,-24.0069,North East Coast,QLD,
+2220,143.3127,-34.5866,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2221,145.2192,-34.6293,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2222,146.531,-42.9771,Tasmania,TAS,
+2223,147.8562,-24.4867,North East Coast,QLD,
+2224,151.3958,-26.9039,Murray-Darling Basin,QLD,
+2225,146.4036,-17.7116,Unassigned,,
+2226,142.4088,-36.1321,Murray-Darling Basin,VIC,
+2227,148.1029,-24.4851,North East Coast,QLD,
+2228,148.3496,-24.4831,North East Coast,QLD,
+2229,144.8753,-37.328,South East Coast (Victoria),VIC,
+2230,151.0296,-30.5205,Murray-Darling Basin,NSW,NAMOI
+2231,141.0762,-35.3984,Murray-Darling Basin,VIC,
+2232,146.3342,-31.4835,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2233,153.4258,-27.2757,Unassigned,,
+2234,145.4587,-17.9324,North East Coast,QLD,
+2235,151.8505,-25.7628,North East Coast,QLD,
+2236,139.7984,-37.3524,Unassigned,,
+2237,143.6774,-38.877,Unassigned,,
+2238,153.0353,-24.5935,Unassigned,,
+2239,153.2808,-24.5834,Unassigned,,
+2240,146.6226,-24.4887,Unassigned,QLD,
+2241,146.8693,-24.4891,North East Coast,QLD,
+2242,149.308,-22.8917,North East Coast,QLD,
+2243,147.6063,-23.8105,North East Coast,QLD,
+2244,149.2182,-31.015,Murray-Darling Basin,NSW,NAMOI
+2245,147.8517,-23.8094,North East Coast,QLD,
+2246,145.0058,-42.7356,Unassigned,,
+2247,143.2074,-36.8359,Murray-Darling Basin,VIC,
+2248,148.0971,-23.8078,North East Coast,QLD,
+2249,148.3425,-23.8059,North East Coast,QLD,
+2250,148.5878,-23.8035,North East Coast,QLD,
+2251,148.8331,-23.8008,North East Coast,QLD,
+2252,150.5489,-23.7709,North East Coast,QLD,
+2253,150.7938,-23.7651,North East Coast,QLD,
+2254,151.0385,-23.7589,North East Coast,QLD,
+2255,145.6312,-42.0693,Tasmania,TAS,
+2256,147.6022,-22.9073,North East Coast,QLD,
+2257,148.7979,-21.092,North East Coast,QLD,
+2258,143.3027,-34.8116,Murray-Darling Basin,VIC,
+2259,143.5755,-34.8195,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2260,144.941,-34.8503,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2261,145.7611,-34.8615,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2262,147.4353,-40.7255,Unassigned,,
+2263,150.0236,-22.2028,North East Coast,QLD,
+2264,141.7483,-37.6806,South East Coast (Victoria),VIC,
+2265,143.9159,-40.0096,Tasmania,,
+2266,147.3602,-23.5855,North East Coast,QLD,
+2267,147.6053,-23.5847,North East Coast,QLD,
+2268,148.5851,-23.5778,North East Coast,QLD,
+2269,149.0748,-23.5721,North East Coast,QLD,
+2270,150.2983,-23.5509,North East Coast,QLD,
+2271,150.5428,-23.5455,North East Coast,QLD,
+2272,146.0154,-36.4416,Murray-Darling Basin,VIC,
+2273,147.7388,-41.3996,Tasmania,TAS,
+2274,149.1551,-28.084,Murray-Darling Basin,QLD,
+2275,148.3415,-41.6193,Unassigned,,
+2276,146.8567,-33.9659,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2277,150.6712,-34.5871,South East Coast (NSW),NSW,LAKE.ILLAWARRA/PORT.HACKING
+2278,149.3758,-36.8727,South East Coast (Victoria),NSW,SNOWY
+2279,151.428,-33.4358,South East Coast (NSW),NSW,HAWKESBURY
+2280,139.5969,-33.5183,Murray-Darling Basin,SA,
+2281,142.6224,-37.2661,Murray-Darling Basin,VIC,
+2282,153.7178,-27.9364,Unassigned,,
+2283,149.0263,-34.1747,Murray-Darling Basin,NSW,LACHLAN
+2284,140.077,-34.2207,Murray-Darling Basin,SA,
+2285,151.6655,-27.3458,Murray-Darling Basin,QLD,
+2286,150.4759,-36.395,Unassigned,,
+2287,142.9097,-15.8659,Carpentaria Coast,QLD,
+2288,150.1354,-34.8274,South East Coast (NSW),NSW,SHOALHAVEN
+2289,151.1126,-26.0109,North East Coast,QLD,
+2290,146.0372,-34.6385,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2291,150.2817,-22.8745,North East Coast,QLD,
+2292,142.9858,-35.7025,Murray-Darling Basin,VIC,
+2293,142.8789,-37.7257,South East Coast (Victoria),VIC,
+2294,151.602,-25.7709,North East Coast,QLD,
+2295,153.0238,-29.0935,South East Coast (NSW),NSW,RICHMOND
+2296,150.4402,-28.5087,Murray-Darling Basin,QLD,
+2297,153.6903,-27.4881,Unassigned,,
+2298,141.6242,-35.4242,Murray-Darling Basin,VIC,
+2299,143.3715,-16.0998,Carpentaria Coast,QLD,
+2300,143.6049,-16.1036,Carpentaria Coast,QLD,
+2301,143.0191,-35.0278,Murray-Darling Basin,VIC,
+2302,144.9843,-18.1539,North East Coast,QLD,
+2303,149.3849,-26.9523,Murray-Darling Basin,QLD,
+2304,149.5557,-23.1135,North East Coast,QLD,
+2305,151.1597,-33.4451,South East Coast (NSW),NSW,HAWKESBURY
+2306,149.8861,-35.5095,South East Coast (NSW),NSW,SHOALHAVEN
+2307,141.4661,-37.6677,South East Coast (Victoria),VIC,
+2308,151.8597,-25.9877,North East Coast,QLD,
+2309,140.1195,-36.9218,South East Coast (Victoria),SA,
+2310,145.1995,-35.5306,Murray-Darling Basin,NSW,MURRAY
+2311,146.5393,-41.8514,Tasmania,TAS,
+2312,150.1975,-36.4028,Unassigned,,
+2313,149.8702,-35.0592,South East Coast (NSW),NSW,SHOALHAVEN
+2314,144.9868,-17.9281,North East Coast,QLD,
+2315,142.9036,-37.2762,South East Coast (Victoria),VIC,
+2316,143.9652,-38.8849,Unassigned,,
+2317,150.6324,-33.687,South East Coast (NSW),NSW,HAWKESBURY
+2318,145.6938,-38.917,Unassigned,,
+2319,147.7519,-42.5253,Tasmania,TAS,
+2320,145.9821,-38.9199,Unassigned,,
+2321,143.8222,-35.5022,Murray-Darling Basin,VIC,
+2322,147.1308,-36.2202,Murray-Darling Basin,VIC,
+2323,148.3779,-26.9657,Murray-Darling Basin,QLD,
+2324,148.7792,-35.3056,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2325,148.4724,-33.5062,Murray-Darling Basin,NSW,LACHLAN
+2326,143.6123,-40.2263,Unassigned,,
+2327,149.949,-29.1967,Murray-Darling Basin,NSW,MACINTYRE
+2328,143.1735,-37.5104,South East Coast (Victoria),VIC,
+2329,143.4558,-37.5192,South East Coast (Victoria),VIC,
+2330,151.4629,-34.1102,Unassigned,,
+2331,146.6219,-24.7144,Unassigned,QLD,
+2332,150.587,-25.123,North East Coast,QLD,
+2333,146.5588,-38.9235,Unassigned,,
+2334,148.8598,-25.6062,North East Coast,QLD,
+2335,149.3552,-36.1971,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2336,147.7363,-41.1744,Tasmania,TAS,
+2337,147.6032,-23.1331,North East Coast,QLD,
+2338,147.8474,-23.132,North East Coast,QLD,
+2339,148.3356,-23.1286,North East Coast,QLD,
+2340,148.7414,-33.5027,Murray-Darling Basin,NSW,LACHLAN
+2341,146.603,-30.1311,Murray-Darling Basin,NSW,MACQUARIE
+2342,139.7295,-35.0998,Murray-Darling Basin,SA,
+2343,143.5848,-34.5945,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2344,147.9766,-37.1177,South East Coast (Victoria),VIC,
+2345,148.8425,-38.0087,Unassigned,,
+2346,148.2193,-34.6362,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2347,138.265,-33.431,South Australian Gulf,SA,
+2348,145.2475,-15.2197,North East Coast,QLD,
+2349,143.4011,-38.6436,South East Coast (Victoria),VIC,
+2350,153.0684,-25.2671,North East Coast,,
+2351,141.6092,-35.6486,Murray-Darling Basin,VIC,
+2352,141.8842,-35.6606,Murray-Darling Basin,VIC,
+2353,145.2094,-35.08,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2354,148.4295,-30.8006,Murray-Darling Basin,NSW,CASTLEREAGH
+2355,151.568,-24.8707,North East Coast,QLD,
+2356,144.7792,-40.4798,Unassigned,,
+2357,137.7022,-36.0827,Unassigned,,
+2358,153.3152,-25.2567,Unassigned,,
+2359,147.1167,-25.1664,Murray-Darling Basin,QLD,
+2360,144.9623,-19.9603,North East Coast,QLD,
+2361,145.2011,-19.9629,North East Coast,QLD,
+2362,149.7814,-22.2071,Unassigned,,
+2363,145.4399,-19.9651,North East Coast,QLD,
+2364,136.9661,-35.3498,Unassigned,,
+2365,149.8244,-33.7082,Murray-Darling Basin,NSW,MACQUARIE
+2366,153.1873,-27.5114,North East Coast,QLD,
+2367,152.3271,-25.2958,North East Coast,QLD,
+2368,151.637,-32.3021,South East Coast (NSW),NSW,HUNTER
+2369,147.1432,-42.5277,Tasmania,TAS,
+2370,141.6999,-38.3537,Unassigned,,
+2371,145.9373,-16.8059,Unassigned,,
+2372,142.2758,-33.6501,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2373,152.8768,-26.3999,North East Coast,QLD,
+2374,143.9934,-38.2099,South East Coast (Victoria),VIC,
+2375,149.9555,-29.422,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2376,150.0334,-22.6538,North East Coast,QLD,
+2377,143.3226,-34.3616,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2378,145.0105,-15.6695,North East Coast,QLD,
+2379,139.6686,-35.7705,Murray-Darling Basin,SA,
+2380,151.1959,-28.2621,Murray-Darling Basin,QLD,
+2381,138.9143,-35.0478,Murray-Darling Basin,SA,
+2382,146.3208,-33.2876,Murray-Darling Basin,NSW,LACHLAN
+2383,140.6162,-34.2501,Murray-Darling Basin,SA,
+2384,144.7268,-19.7316,North East Coast,QLD,
+2385,147.1297,-35.544,Murray-Darling Basin,NSW,MURRAY
+2386,151.675,-27.5707,Murray-Darling Basin,QLD,
+2387,150.7356,-29.6278,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2388,147.6012,-22.6814,North East Coast,QLD,
+2389,142.9396,-36.6018,Murray-Darling Basin,VIC,
+2390,138.3243,-35.4559,South Australian Gulf,SA,
+2391,151.1048,-25.7858,North East Coast,QLD,
+2392,147.4558,-43.6525,Unassigned,,
+2393,150.4475,-28.7339,Murray-Darling Basin,NSW,MACINTYRE
+2394,146.5682,-37.3463,South East Coast (Victoria),VIC,
+2395,148.9008,-28.0877,Murray-Darling Basin,QLD,
+2396,148.3291,-22.4513,North East Coast,QLD,
+2397,148.572,-22.4491,North East Coast,QLD,
+2398,145.4252,-38.0126,South East Coast (Victoria),VIC,
+2399,145.43,-37.7873,South East Coast (Victoria),VIC,
+2400,147.1139,-22.005,North East Coast,QLD,
+2401,149.0576,-22.4436,North East Coast,QLD,
+2402,144.4919,-19.5028,North East Coast,QLD,
+2403,150.7559,-22.413,Unassigned,,
+2404,147.1141,-22.2308,North East Coast,QLD,
+2405,146.4005,-18.6154,Unassigned,,
+2406,147.6702,-34.1896,Murray-Darling Basin,NSW,LACHLAN
+2407,144.4589,-41.1487,Unassigned,,
+2408,148.1823,-31.9309,Murray-Darling Basin,NSW,MACQUARIE
+2409,150.032,-31.9002,South East Coast (NSW),NSW,HUNTER
+2410,148.5214,-36.2106,South East Coast (Victoria),NSW,SNOWY
+2411,151.3095,-30.9621,Murray-Darling Basin,NSW,NAMOI
+2412,150.672,-27.8263,Murray-Darling Basin,QLD,
+2413,146.6283,-22.4563,North East Coast,QLD,
+2414,148.0728,-20.6464,North East Coast,QLD,
+2415,148.3127,-20.6447,North East Coast,QLD,
+2416,148.6358,-41.3903,Unassigned,,
+2417,149.9624,-37.5353,Unassigned,,
+2418,146.1465,-21.7769,North East Coast,QLD,
+2419,152.1085,-25.9791,North East Coast,QLD,
+2420,147.3634,-24.7145,North East Coast,QLD,
+2421,150.5676,-24.447,North East Coast,QLD,
+2422,148.3108,-20.4189,North East Coast,QLD,
+2423,149.5644,-23.5647,North East Coast,QLD,
+2424,150.8003,-23.9904,North East Coast,QLD,
+2425,151.0455,-23.9841,North East Coast,QLD,
+2426,148.0712,-20.4205,North East Coast,QLD,
+2427,145.7678,-34.4107,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2428,145.9947,-38.0188,South East Coast (Victoria),VIC,
+2429,144.2894,-17.2423,Carpentaria Coast,QLD,
+2430,150.6811,-34.812,South East Coast (NSW),NSW,SHOALHAVEN
+2431,146.0346,-34.8639,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2432,153.0912,-30.2153,South East Coast (NSW),NSW,CLARENCE
+2433,150.1784,-28.2896,Murray-Darling Basin,QLD,
+2434,148.809,-21.995,North East Coast,QLD,
+2435,149.2931,-21.989,North East Coast,QLD,
+2436,145.3578,-40.9399,Tasmania,TAS,
+2437,144.287,-37.9918,South East Coast (Victoria),VIC,
+2438,148.2469,-36.4391,Murray-Darling Basin,NSW,MURRAY
+2439,144.0581,-17.0133,Carpentaria Coast,QLD,
+2440,145.7645,-34.6361,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2441,148.7506,-33.9535,Murray-Darling Basin,NSW,LACHLAN
+2442,145.6825,-19.5153,North East Coast,QLD,
+2443,149.0713,-23.3464,North East Coast,QLD,
+2444,149.56,-23.3391,North East Coast,QLD,
+2445,149.8043,-23.335,North East Coast,QLD,
+2446,150.0486,-23.3304,North East Coast,QLD,
+2447,150.761,-30.3032,Murray-Darling Basin,NSW,NAMOI
+2448,147.134,-38.023,South East Coast (Victoria),VIC,
+2449,141.4827,-37.4434,South East Coast (Victoria),VIC,
+2450,145.4155,-38.463,Unassigned,,
+2451,149.5432,-22.4367,North East Coast,QLD,
+2452,150.0285,-22.4283,North East Coast,QLD,
+2453,141.6683,-34.7508,Murray-Darling Basin,VIC,
+2454,152.3156,-30.2492,South East Coast (NSW),NSW,CLARENCE
+2455,147.846,-22.9062,North East Coast,QLD,
+2456,136.8815,-36.0156,South Australian Gulf,,
+2457,152.6165,-26.1853,North East Coast,QLD,
+2458,150.7808,-23.3144,Unassigned,,
+2459,151.4884,-29.1539,Murray-Darling Basin,NSW,MACINTYRE
+2460,151.2796,-30.2873,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2461,146.8531,-35.9948,Murray-Darling Basin,NSW,MURRAY
+2462,145.5038,-33.9569,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2463,147.5993,-22.2298,North East Coast,QLD,
+2464,142.2255,-34.5488,Murray-Darling Basin,VIC,
+2465,146.1646,-18.3886,Unassigned,,
+2466,149.1271,-38.0039,Unassigned,,
+2467,147.3584,-22.908,North East Coast,QLD,
+2468,149.1332,-26.9563,Murray-Darling Basin,QLD,
+2469,147.5894,-19.7451,North East Coast,QLD,
+2470,145.4487,-36.8863,Murray-Darling Basin,VIC,
+2471,151.7656,-29.5948,Murray-Darling Basin,NSW,MACINTYRE
+2472,151.0973,-32.0955,South East Coast (NSW),NSW,HUNTER
+2473,148.6605,-28.9933,Murray-Darling Basin,QLD,
+2474,146.1699,-17.2589,Unassigned,,
+2475,138.1963,-34.0995,South Australian Gulf,SA,
+2476,152.399,-26.869,North East Coast,QLD,
+2477,147.1286,-34.8677,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2478,148.0934,-23.3563,North East Coast,QLD,
+2479,148.3334,-22.9028,North East Coast,QLD,
+2480,149.795,-22.8838,North East Coast,QLD,
+2481,151.7806,-23.9629,Unassigned,,
+2482,149.5733,-24.0159,North East Coast,QLD,
+2483,152.0254,-23.9551,Unassigned,,
+2484,147.1241,-31.7107,Murray-Darling Basin,NSW,MACQUARIE
+2485,147.1266,-33.5149,Murray-Darling Basin,NSW,LACHLAN
+2486,148.0897,-22.9047,North East Coast,QLD,
+2487,149.2789,-21.0862,Unassigned,,
+2488,148.3052,-19.7413,Unassigned,,
+2489,143.9057,-40.2345,Unassigned,,
+2490,149.6718,-37.3169,South East Coast (Victoria),NSW,GENOA
+2491,143.6878,-38.6521,South East Coast (Victoria),VIC,
+2492,152.8196,-30.0027,South East Coast (NSW),NSW,CLARENCE
+2493,143.4872,-36.8445,Murray-Darling Basin,VIC,
+2494,147.9178,-31.933,Murray-Darling Basin,NSW,MACQUARIE
+2495,149.0784,-23.7977,North East Coast,QLD,
+2496,145.3291,-42.0653,Tasmania,TAS,
+2497,150.1269,-34.6022,South East Coast (NSW),NSW,HAWKESBURY
+2498,146.536,-42.3017,Tasmania,TAS,
+2499,146.2817,-37.7956,South East Coast (Victoria),VIC,
+2500,146.3938,-20.4228,North East Coast,QLD,
+2501,141.1717,-34.0529,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+2502,140.0991,-37.1455,South East Coast (Victoria),SA,
+2503,141.8255,-36.5585,Murray-Darling Basin,VIC,
+2504,148.2433,-36.2138,Murray-Darling Basin,NSW,MURRAY
+2505,144.564,-38.2232,South East Coast (Victoria),VIC,
+2506,146.3081,-34.8658,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2507,140.8461,-38.3119,Unassigned,,
+2508,145.0408,-41.6104,Tasmania,TAS,
+2509,142.667,-16.3121,Carpentaria Coast,QLD,
+2510,148.9753,-31.921,Murray-Darling Basin,NSW,CASTLEREAGH
+2511,152.96,-27.9714,North East Coast,QLD,
+2512,149.3663,-26.0501,North East Coast,QLD,
+2513,144.2953,-37.7667,South East Coast (Victoria),VIC,
+2514,141.5314,-36.7705,South East Coast (Victoria),VIC,
+2515,151.1614,-27.3617,Murray-Darling Basin,QLD,
+2516,153.1748,-27.2871,Unassigned,,
+2517,153.6768,-27.2639,Unassigned,,
+2518,147.8707,-26.5183,Murray-Darling Basin,QLD,
+2519,149.535,-21.9854,Unassigned,,
+2520,150.9919,-22.1819,Unassigned,,
+2521,150.1185,-34.3771,South East Coast (NSW),NSW,HAWKESBURY
+2522,149.0714,-35.977,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2523,147.1134,-21.3274,North East Coast,QLD,
+2524,146.3043,-35.3166,Murray-Darling Basin,NSW,MURRAY
+2525,146.6258,-23.3596,North East Coast,QLD,
+2526,147.3968,-33.7398,Murray-Darling Basin,NSW,LACHLAN
+2527,145.238,-33.7279,Murray-Darling Basin,NSW,LACHLAN
+2528,153.5631,-29.5179,Unassigned,,
+2529,148.8208,-22.898,North East Coast,QLD,
+2530,139.4367,-35.3065,Murray-Darling Basin,SA,
+2531,146.0499,-33.5113,Murray-Darling Basin,NSW,LACHLAN
+2532,150.4856,-29.86,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2533,144.7235,-19.9574,Carpentaria Coast,QLD,
+2534,145.7216,-37.3402,Murray-Darling Basin,VIC,
+2535,143.603,-34.1444,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2536,148.8269,-23.3494,North East Coast,QLD,
+2537,150.4257,-28.0581,Murray-Darling Basin,QLD,
+2538,148.2033,-33.5091,Murray-Darling Basin,NSW,LACHLAN
+2539,142.7688,-34.5689,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2540,149.8546,-34.6089,South East Coast (NSW),NSW,HAWKESBURY
+2541,148.5258,-36.4359,South East Coast (Victoria),NSW,SNOWY
+2542,147.927,-32.835,Murray-Darling Basin,NSW,MACQUARIE
+2543,146.2434,-41.3995,Tasmania,TAS,
+2544,140.5289,-35.3702,Murray-Darling Basin,SA,
+2545,144.3351,-36.6412,Murray-Darling Basin,VIC,
+2546,146.8405,-41.8522,Tasmania,TAS,
+2547,148.0307,-40.947,Tasmania,TAS,
+2548,148.8148,-22.4465,North East Coast,QLD,
+2549,150.9757,-29.1701,Murray-Darling Basin,NSW,MACINTYRE
+2550,141.9849,-38.3663,Unassigned,,
+2551,145.0271,-42.0605,Unassigned,,
+2552,147.387,-31.4847,Murray-Darling Basin,NSW,MACQUARIE
+2553,143.9141,-33.0258,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2554,151.8977,-26.8873,North East Coast,QLD,
+2555,151.2906,-23.9774,North East Coast,QLD,
+2556,151.018,-23.0831,Unassigned,,
+2557,146.2902,-36.8943,Murray-Darling Basin,VIC,
+2558,146.0097,-36.8923,Murray-Darling Basin,VIC,
+2559,147.5911,-20.1969,North East Coast,QLD,
+2560,147.6931,-36.8944,Murray-Darling Basin,VIC,
+2561,148.3569,-25.1603,North East Coast,QLD,
+2562,147.7574,-42.9756,Unassigned,,
+2563,142.8279,-38.6246,Unassigned,,
+2564,148.517,-35.9853,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2565,148.7152,-32.1503,Murray-Darling Basin,NSW,MACQUARIE
+2566,146.857,-33.7404,Murray-Darling Basin,NSW,LACHLAN
+2567,145.6114,-42.9696,Tasmania,TAS,
+2568,143.2823,-35.2615,Murray-Darling Basin,VIC,
+2569,144.5416,-15.8906,Carpentaria Coast,QLD,
+2570,149.6406,-36.4164,South East Coast (NSW),NSW,BEGA
+2571,146.1635,-18.6145,North East Coast,QLD,
+2572,148.3248,-21.9997,North East Coast,QLD,
+2573,146.3155,-33.964,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2574,151.3615,-32.0867,South East Coast (NSW),NSW,HUNTER
+2575,139.7768,-37.576,Unassigned,,
+2576,143.3796,-15.6486,Carpentaria Coast,QLD,
+2577,152.5125,-29.1156,South East Coast (NSW),NSW,CLARENCE
+2578,147.8304,-20.1959,North East Coast,QLD,
+2579,148.3089,-20.193,North East Coast,QLD,
+2580,150.6912,-35.037,Unassigned,,
+2581,150.1586,-27.6136,Murray-Darling Basin,QLD,
+2582,146.8717,-22.005,North East Coast,QLD,
+2583,147.6198,-26.5196,Murray-Darling Basin,QLD,
+2584,145.9444,-41.3971,Tasmania,TAS,
+2585,145.1518,-37.558,South East Coast (Victoria),VIC,
+2586,148.8853,-27.1855,Murray-Darling Basin,QLD,
+2587,137.9286,-34.0799,South Australian Gulf,SA,
+2588,151.4053,-32.9862,South East Coast (NSW),NSW,HUNTER
+2589,146.837,-43.2031,Tasmania,TAS,
+2590,146.3062,-35.0912,Murray-Darling Basin,NSW,MURRAY
+2591,151.2048,-28.4871,Murray-Darling Basin,QLD,
+2592,147.1256,-32.8384,Murray-Darling Basin,NSW,LACHLAN
+2593,147.1316,-36.671,Murray-Darling Basin,VIC,
+2594,152.9978,-28.6447,South East Coast (NSW),NSW,RICHMOND
+2595,147.6685,-33.9641,Murray-Darling Basin,NSW,LACHLAN
+2596,149.1248,-26.5052,Murray-Darling Basin,QLD,
+2597,149.3443,-24.9223,North East Coast,QLD,
+2598,147.6095,-24.4879,North East Coast,QLD,
+2599,144.4291,-33.7137,Murray-Darling Basin,NSW,LACHLAN
+2600,138.62,-35.2524,Murray-Darling Basin,SA,
+2601,144.9894,-17.7023,North East Coast,QLD,
+2602,147.4067,-35.7688,Murray-Darling Basin,NSW,MURRAY
+2603,152.4576,-32.7194,Unassigned,,
+2604,148.3448,-24.0316,North East Coast,QLD,
+2605,146.3981,-19.2932,North East Coast,QLD,
+2606,147.6502,-31.4836,Murray-Darling Basin,NSW,MACQUARIE
+2607,146.2658,-39.3726,Unassigned,,
+2608,147.1412,-41.6271,Tasmania,TAS,
+2609,139.2696,-34.1723,Murray-Darling Basin,SA,
+2610,146.8574,-33.5149,Murray-Darling Basin,NSW,LACHLAN
+2611,146.3358,-31.258,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2612,146.5327,-42.752,Tasmania,TAS,
+2613,137.394,-34.0389,Unassigned,,
+2614,149.2451,-32.142,Murray-Darling Basin,NSW,MACQUARIE
+2615,146.392,-20.8745,North East Coast,QLD,
+2616,147.1269,-33.7404,Murray-Darling Basin,NSW,LACHLAN
+2617,149.5194,-21.0828,Unassigned,,
+2618,145.2315,-17.0269,Carpentaria Coast,QLD,
+2619,145.1462,-37.7832,South East Coast (Victoria),VIC,
+2620,147.3578,-22.6822,North East Coast,QLD,
+2621,149.5892,-34.8402,South East Coast (NSW),NSW,HAWKESBURY
+2622,152.6058,-25.9607,North East Coast,QLD,
+2623,152.0568,-30.2595,South East Coast (NSW),NSW,CLARENCE
+2624,145.4607,-17.7065,North East Coast,QLD,
+2625,146.8364,-43.4282,Tasmania,TAS,
+2626,145.2228,-17.9304,North East Coast,QLD,
+2627,149.4627,-30.3341,Murray-Darling Basin,NSW,NAMOI
+2628,152.9116,-27.0735,North East Coast,QLD,
+2629,148.0343,-41.1721,Tasmania,TAS,
+2630,149.3897,-27.1778,Murray-Darling Basin,QLD,
+2631,150.7873,-23.5397,North East Coast,QLD,
+2632,151.2759,-23.5271,Unassigned,,
+2633,150.9983,-22.4072,Unassigned,,
+2634,150.2927,-23.3254,North East Coast,QLD,
+2635,141.4559,-33.841,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+2636,146.5275,-43.4273,Tasmania,TAS,
+2637,147.1453,-43.4282,Unassigned,,
+2638,145.2987,-43.1905,Unassigned,,
+2639,146.5293,-43.2022,Tasmania,TAS,
+2640,144.0728,-36.1845,Murray-Darling Basin,VIC,
+2641,151.5848,-25.3208,North East Coast,QLD,
+2642,145.3522,-41.165,Tasmania,TAS,
+2643,148.6464,-28.091,Murray-Darling Basin,QLD,
+2644,146.5441,-41.1759,Tasmania,TAS,
+2645,145.913,-20.6463,North East Coast,QLD,
+2646,146.1529,-20.6476,North East Coast,QLD,
+2647,143.6981,-38.4272,South East Coast (Victoria),VIC,
+2648,141.026,-36.071,South East Coast (Victoria),VIC,
+2649,144.0509,-17.4647,Carpentaria Coast,QLD,
+2650,152.5617,-30.0139,South East Coast (NSW),NSW,CLARENCE
+2651,143.3797,-33.0114,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2652,142.9142,-15.6404,Carpentaria Coast,QLD,
+2653,141.2358,-36.9815,South East Coast (Victoria),VIC,
+2654,149.6255,-35.9661,South East Coast (NSW),NSW,TUROSS
+2655,147.4011,-34.6417,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2656,146.8527,-36.2202,Murray-Darling Basin,VIC,
+2657,150.456,-35.9451,Unassigned,,
+2658,145.6788,-19.9671,North East Coast,QLD,
+2659,144.7822,-15.2156,North East Coast,QLD,
+2660,148.83,-23.5751,North East Coast,QLD,
+2661,147.3539,-21.1011,North East Coast,QLD,
+2662,145.9081,-21.3238,North East Coast,QLD,
+2663,146.31,-34.6404,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2664,149.656,-36.8667,South East Coast (NSW),NSW,TOWAMBA
+2665,146.1491,-21.3252,North East Coast,QLD,
+2666,150.1614,-35.5026,South East Coast (NSW),NSW,CLYDE
+2667,146.2355,-42.0749,Tasmania,TAS,
+2668,151.9138,-32.5168,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+2669,143.3836,-15.4231,Carpentaria Coast,QLD,
+2670,145.6807,-19.7412,North East Coast,QLD,
+2671,146.8738,-19.5201,North East Coast,QLD,
+2672,147.3503,-19.5198,North East Coast,QLD,
+2673,146.1542,-20.4218,North East Coast,QLD,
+2674,149.9276,-36.635,South East Coast (NSW),NSW,BEGA
+2675,146.246,-41.1743,Tasmania,TAS,
+2676,149.0955,-36.8779,South East Coast (Victoria),NSW,SNOWY
+2677,147.744,-41.8499,Tasmania,TAS,
+2678,151.1448,-26.9115,Murray-Darling Basin,QLD,
+2679,146.3902,-21.3263,North East Coast,QLD,
+2680,146.6312,-21.327,North East Coast,QLD,
+2681,149.4406,-29.4325,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2682,149.6012,-25.3692,North East Coast,QLD,
+2683,137.3686,-34.2612,Unassigned,,
+2684,148.0378,-41.3973,Tasmania,TAS,
+2685,146.638,-18.3901,Unassigned,,
+2686,149.5822,-34.615,South East Coast (NSW),NSW,HAWKESBURY
+2687,151.215,-34.5695,Unassigned,,
+2688,137.6612,-34.0597,South Australian Gulf,SA,
+2689,146.3929,-20.6487,North East Coast,QLD,
+2690,144.3083,-15.8878,North East Coast,QLD,
+2691,145.013,-42.5106,Unassigned,,
+2692,151.7141,-28.4704,Murray-Darling Basin,QLD,
+2693,151.684,-33.2012,Unassigned,,
+2694,149.2967,-22.2147,North East Coast,QLD,
+2695,144.2617,-38.667,Unassigned,,
+2696,144.894,-36.6524,Murray-Darling Basin,VIC,
+2697,145.9295,-42.2977,Tasmania,TAS,
+2698,146.2705,-38.9221,South East Coast (Victoria),VIC,
+2699,147.359,-23.1338,North East Coast,QLD,
+2700,141.0089,-36.2952,South East Coast (Victoria),VIC,
+2701,145.4348,-37.5621,South East Coast (Victoria),VIC,
+2702,149.6483,-36.6416,South East Coast (NSW),NSW,BEGA
+2703,148.8046,-36.432,South East Coast (Victoria),NSW,SNOWY
+2704,148.226,-35.087,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2705,147.6757,-34.8659,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2706,144.2723,-18.3709,Carpentaria Coast,QLD,
+2707,152.9356,-27.5225,North East Coast,QLD,
+2708,142.8409,-38.3999,South East Coast (Victoria),VIC,
+2709,145.6547,-40.9437,Tasmania,TAS,
+2710,143.1426,-15.8702,Carpentaria Coast,QLD,
+2711,144.3429,-36.4161,Murray-Darling Basin,VIC,
+2712,149.1375,-27.1818,Murray-Darling Basin,QLD,
+2713,145.4836,-35.0837,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2714,146.6295,-22.0046,North East Coast,QLD,
+2715,147.4022,-34.8671,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2716,152.179,-32.5061,South East Coast (NSW),NSW,PORT.STEPHENS/WALLIS.LAKE
+2717,141.4413,-34.0654,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+2718,148.5824,-23.3521,North East Coast,QLD,
+2719,150.95,-28.4948,Murray-Darling Basin,QLD,
+2720,142.2881,-33.4253,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2721,143.6454,-39.5517,Unassigned,,
+2722,144.5054,-18.5999,Carpentaria Coast,QLD,
+2723,145.2397,-16.1233,North East Coast,QLD,
+2724,146.0687,-31.7074,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2725,149.3689,-36.6475,South East Coast (Victoria),NSW,SNOWY
+2726,144.0385,-37.0848,Murray-Darling Basin,VIC,
+2727,148.0776,-21.3239,North East Coast,QLD,
+2728,148.3186,-21.3222,North East Coast,QLD,
+2729,148.8006,-21.3178,North East Coast,QLD,
+2730,145.1985,-20.1887,North East Coast,QLD,
+2731,144.968,-19.5087,North East Coast,QLD,
+2732,149.8548,-25.5901,North East Coast,QLD,
+2733,137.6114,-34.5045,South Australian Gulf,SA,
+2734,144.2787,-38.2169,South East Coast (Victoria),VIC,
+2735,146.8427,-40.9515,Unassigned,,
+2736,147.5946,-21.1005,North East Coast,QLD,
+2737,142.2846,-38.1536,South East Coast (Victoria),VIC,
+2738,146.5934,-32.3868,Murray-Darling Basin,NSW,LACHLAN
+2739,137.5347,-35.1717,Unassigned,,
+2740,146.0293,-35.3147,Murray-Darling Basin,NSW,MURRAY
+2741,150.0434,-23.1049,North East Coast,QLD,
+2742,147.6973,-37.3451,South East Coast (Victoria),VIC,
+2743,142.8351,-33.2197,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2744,145.9218,-42.7479,Tasmania,TAS,
+2745,144.9919,-17.4764,Carpentaria Coast,QLD,
+2746,138.5089,-33.6726,South Australian Gulf,SA,
+2747,148.9429,-30.3429,Murray-Darling Basin,NSW,NAMOI
+2748,147.8405,-22.0029,North East Coast,QLD,
+2749,147.1132,-21.1015,North East Coast,QLD,
+2750,143.1511,-15.4192,Carpentaria Coast,QLD,
+2751,152.1282,-26.4288,North East Coast,QLD,
+2752,147.4382,-41.1759,Tasmania,TAS,
+2753,144.9594,-20.1861,North East Coast,QLD,
+2754,145.6063,-43.1947,Unassigned,,
+2755,145.9161,-20.1946,North East Coast,QLD,
+2756,146.1554,-20.1959,North East Coast,QLD,
+2757,146.1689,-17.4848,Unassigned,,
+2758,151.2832,-23.7523,North East Coast,,
+2759,149.3196,-23.5686,North East Coast,QLD,
+2760,148.5573,-21.0944,North East Coast,QLD,
+2761,148.0238,-40.4966,Unassigned,,
+2762,153.2522,-28.6332,South East Coast (NSW),NSW,RICHMOND
+2763,149.1735,-28.986,Murray-Darling Basin,NSW,MACINTYRE
+2764,146.3853,-22.4556,North East Coast,QLD,
+2765,144.3946,-34.8399,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2766,146.8563,-34.1913,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2767,151.4983,-29.3788,Murray-Darling Basin,NSW,MACINTYRE
+2768,147.3628,-24.4887,North East Coast,QLD,
+2769,153.3629,-26.1541,Unassigned,,
+2770,144.2959,-16.7908,Carpentaria Coast,QLD,
+2771,138.0768,-35.2132,Unassigned,,
+2772,147.3989,-34.1908,Murray-Darling Basin,NSW,LACHLAN
+2773,147.4214,-38.473,Unassigned,,
+2774,146.87,-23.8117,North East Coast,QLD,
+2775,150.5192,-22.6439,North East Coast,QLD,
+2776,150.7621,-22.6384,North East Coast,QLD,
+2777,146.8421,-41.1767,Tasmania,TAS,
+2778,143.5276,-35.9446,Murray-Darling Basin,VIC,
+2779,151.8235,-25.0879,North East Coast,QLD,
+2780,137.7575,-33.1696,Unassigned,,
+2781,148.1737,-31.2543,Murray-Darling Basin,NSW,MACQUARIE
+2782,149.8469,-34.3837,South East Coast (NSW),NSW,HAWKESBURY
+2783,144.5213,-17.4711,Carpentaria Coast,QLD,
+2784,148.3379,-23.3544,North East Coast,QLD,
+2785,153.1501,-26.8383,Unassigned,,
+2786,147.9466,-34.6387,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2787,145.948,-41.172,Tasmania,TAS,
+2788,148.7646,-34.6296,Murray-Darling Basin,NSW,LACHLAN
+2789,152.6263,-31.1365,South East Coast (NSW),NSW,HASTINGS
+2790,152.8883,-26.6244,North East Coast,QLD,
+2791,150.2353,-37.3029,Unassigned,,
+2792,147.828,-19.7442,North East Coast,QLD,
+2793,148.0666,-19.7429,Unassigned,,
+2794,149.0294,-20.412,Unassigned,,
+2795,147.5983,-22.0039,North East Coast,QLD,
+2796,146.8382,-42.7528,Tasmania,TAS,
+2797,145.2062,-19.5113,North East Coast,QLD,
+2798,145.4443,-19.5135,North East Coast,QLD,
+2799,146.2408,-41.6246,Tasmania,TAS,
+2800,150.5937,-25.3483,North East Coast,QLD,
+2801,144.6677,-34.8454,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2802,150.744,-29.853,Murray-Darling Basin,NSW,GWYDIR.RIVER.C.A.
+2803,148.5596,-21.3202,North East Coast,QLD,
+2804,146.5377,-42.0766,Tasmania,TAS,
+2805,148.3655,-42.7448,Unassigned,,
+2806,150.623,-33.462,South East Coast (NSW),NSW,HAWKESBURY
+2807,150.271,-22.4236,North East Coast,QLD,
+2808,152.7312,-28.4313,South East Coast (NSW),NSW,RICHMOND
+2809,142.8135,-33.6695,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2810,145.936,-17.0318,Unassigned,,
+2811,149.8656,-26.0411,North East Coast,QLD,
+2812,145.4663,-17.0288,North East Coast,QLD,
+2813,141.0429,-35.8468,Murray-Darling Basin,VIC,
+2814,138.4643,-34.1186,South Australian Gulf,SA,
+2815,146.5733,-36.4449,Murray-Darling Basin,VIC,
+2816,144.6146,-36.6471,Murray-Darling Basin,VIC,
+2817,140.2985,-38.0568,Unassigned,,
+2818,147.6738,-34.6405,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2819,147.5928,-20.6487,North East Coast,QLD,
+2820,152.4541,-27.9925,North East Coast,QLD,
+2821,146.5409,-41.6262,Tasmania,TAS,
+2822,147.1437,-42.7528,Tasmania,TAS,
+2823,150.4463,-35.7201,Unassigned,,
+2824,147.1121,-19.5201,North East Coast,QLD,
+2825,143.4343,-37.969,South East Coast (Victoria),VIC,
+2826,146.636,-19.2939,North East Coast,QLD,
+2827,152.1902,-27.7775,North East Coast,QLD,
+2828,143.6208,-33.6942,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+2829,147.1235,-31.2596,Murray-Darling Basin,NSW,MACQUARIE
+2830,149.082,-24.0234,North East Coast,QLD,
+2831,149.0001,-33.048,Murray-Darling Basin,NSW,MACQUARIE
+2832,143.6345,-39.7766,Unassigned,,
+2833,149.3118,-23.1173,North East Coast,QLD,
+2834,148.6201,-26.2861,Murray-Darling Basin,QLD,
+2835,136.7516,-34.8832,Unassigned,,
+2836,144.8879,-36.8776,Murray-Darling Basin,VIC,
+2837,145.4204,-38.2378,Unassigned,,
+2838,146.8686,-25.1664,Murray-Darling Basin,QLD,
+2839,149.0157,-33.724,Murray-Darling Basin,NSW,LACHLAN
+2840,149.3971,-37.5481,South East Coast (Victoria),VIC,
+2841,150.0537,-23.5559,North East Coast,QLD,
+2842,137.1547,-36.0385,Unassigned,,
+2843,137.8056,-35.1928,Unassigned,,
+2844,149.7996,-23.1094,North East Coast,QLD,
+2845,142.9277,-36.8266,Murray-Darling Basin,VIC,
+2846,150.2257,-37.0779,Unassigned,,
+2847,144.0684,-16.3362,Carpentaria Coast,QLD,
+2848,149.3353,-35.5215,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2849,152.5743,-30.2384,South East Coast (NSW),NSW,CLARENCE
+2850,146.8518,-36.6709,Murray-Darling Basin,VIC,
+2851,148.6648,-42.5157,Unassigned,,
+2852,143.3589,-16.7764,Carpentaria Coast,QLD,
+2853,144.4953,-19.277,Carpentaria Coast,QLD,
+2854,143.7576,-37.0774,Murray-Darling Basin,VIC,
+2855,139.1205,-35.7357,Unassigned,,
+2856,149.5271,-21.5341,Unassigned,,
+2857,145.2086,-19.2854,North East Coast,QLD,
+2858,151.6468,-26.8958,North East Coast,QLD,
+2859,148.3557,-42.2946,Unassigned,,
+2860,140.1791,-36.2505,South East Coast (Victoria),SA,
+2861,148.9048,-28.3133,Murray-Darling Basin,QLD,
+2862,138.8467,-35.7173,Unassigned,,
+2863,145.2036,-19.7371,North East Coast,QLD,
+2864,151.2229,-28.9372,Murray-Darling Basin,NSW,MACINTYRE
+2865,148.0563,-42.5229,Unassigned,,
+2866,140.0585,-34.4446,Murray-Darling Basin,SA,
+2867,146.1517,-20.8735,North East Coast,QLD,
+2868,148.3207,-21.548,North East Coast,QLD,
+2869,139.9029,-36.2344,South East Coast (Victoria),SA,
+2870,148.3322,-41.1691,Unassigned,,
+2871,137.4553,-35.8387,South Australian Gulf,,
+2872,147.8488,-23.3578,North East Coast,QLD,
+2873,147.6871,-36.2183,Murray-Darling Basin,VIC,
+2874,144.1957,-32.5816,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2875,150.9417,-28.2697,Murray-Darling Basin,QLD,
+2876,145.2205,-18.1562,North East Coast,QLD,
+2877,146.8631,-29.6804,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+2878,152.4317,-27.5431,North East Coast,QLD,
+2879,145.0038,-16.3472,Carpentaria Coast,QLD,
+2880,146.2328,-42.3001,Tasmania,TAS,
+2881,142.2701,-38.3782,Unassigned,,
+2882,147.1402,-41.1767,Tasmania,TAS,
+2883,144.8816,-37.1028,Murray-Darling Basin,VIC,
+2884,146.0067,-37.1176,Murray-Darling Basin,VIC,
+2885,146.5695,-37.121,Murray-Darling Basin,VIC,
+2886,147.1328,-37.347,South East Coast (Victoria),VIC,
+2887,148.2617,-37.3404,South East Coast (Victoria),VIC,
+2888,148.1089,-25.1623,Murray-Darling Basin,QLD,
+2889,148.5438,-37.337,South East Coast (Victoria),VIC,
+2890,141.2015,-37.4299,South East Coast (Victoria),VIC,
+2891,147.3879,-31.7102,Murray-Darling Basin,NSW,MACQUARIE
+2892,146.8731,-20.4238,North East Coast,QLD,
+2893,146.2272,-42.7503,Tasmania,TAS,
+2894,149.4117,-37.9984,Unassigned,,
+2895,144.6076,-36.8723,Murray-Darling Basin,VIC,
+2896,151.0873,-31.8706,South East Coast (NSW),NSW,HUNTER
+2897,144.6987,-33.719,Murray-Darling Basin,NSW,LACHLAN
+2898,151.4748,-34.335,Unassigned,,
+2899,138.1254,-34.7678,Unassigned,,
+2900,149.0104,-33.4987,Murray-Darling Basin,NSW,LACHLAN
+2901,145.7042,-16.5786,Unassigned,,
+2902,143.1503,-37.9601,South East Coast (Victoria),VIC,
+2903,151.5813,-31.178,Murray-Darling Basin,NSW,NAMOI
+2904,147.1127,-20.4238,North East Coast,QLD,
+2905,148.6907,-30.7975,Murray-Darling Basin,NSW,CASTLEREAGH
+2906,147.763,-43.4258,Unassigned,,
+2907,146.5574,-39.1488,Unassigned,,
+2908,141.7162,-38.1294,South East Coast (Victoria),VIC,
+2909,148.8529,-25.1549,North East Coast,QLD,
+2910,139.4575,-35.0831,Murray-Darling Basin,SA,
+2911,149.5753,-34.3898,Murray-Darling Basin,NSW,LACHLAN
+2912,144.4618,-32.5873,Murray-Darling Basin,NSW,DARLING(NOT_NOTIFIED)
+2913,148.4467,-31.9281,Murray-Darling Basin,NSW,MACQUARIE
+2914,148.711,-31.9248,Murray-Darling Basin,NSW,MACQUARIE
+2915,152.3076,-24.8462,North East Coast,QLD,
+2916,146.3947,-20.1969,North East Coast,QLD,
+2917,141.1871,-33.8286,Murray-Darling Basin,NSW,LAKE.VICTORIA(NOT_NOTIFIED)
+2918,147.6832,-35.7675,Murray-Darling Basin,NSW,MURRAY
+2919,152.8322,-25.5016,North East Coast,,
+2920,147.1283,-34.6423,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2921,148.099,-24.0336,North East Coast,QLD,
+2922,150.0174,-31.4497,Murray-Darling Basin,NSW,NAMOI
+2923,147.8328,-20.6477,North East Coast,QLD,
+2924,149.3802,-26.7267,Murray-Darling Basin,QLD,
+2925,152.3036,-30.0246,South East Coast (NSW),NSW,CLARENCE
+2926,145.1291,-38.4588,Unassigned,,
+2927,142.8913,-37.5009,South East Coast (Victoria),VIC,
+2928,144.3113,-15.6621,North East Coast,QLD,
+2929,145.4421,-19.7393,North East Coast,QLD,
+2930,152.5847,-25.5113,North East Coast,QLD,
+2931,140.714,-36.505,South East Coast (Victoria),SA,
+2932,140.3287,-34.4597,Murray-Darling Basin,SA,
+2933,145.6996,-17.2564,North East Coast,QLD,
+2934,150.2723,-31.218,Murray-Darling Basin,NSW,NAMOI
+2935,144.547,-15.439,North East Coast,QLD,
+2936,147.3534,-20.8753,North East Coast,QLD,
+2937,142.3688,-36.8061,Murray-Darling Basin,VIC,
+2938,143.9747,-38.6599,Unassigned,,
+2939,144.1596,-33.7078,Murray-Darling Basin,NSW,LACHLAN
+2940,146.6329,-20.6493,North East Coast,QLD,
+2941,144.7509,-17.9255,Carpentaria Coast,QLD,
+2942,146.8715,-22.2308,North East Coast,QLD,
+2943,144.3729,-35.5154,Murray-Darling Basin,NSW,MURRAY
+2944,149.5156,-20.8571,Unassigned,,
+2945,146.556,-39.374,Unassigned,,
+2946,143.7284,-37.7524,South East Coast (Victoria),VIC,
+2947,146.8539,-35.544,Murray-Darling Basin,NSW,MURRAY
+2948,144.5243,-17.2453,Carpentaria Coast,QLD,
+2949,153.7895,-29.0568,Unassigned,,
+2950,147.1392,-40.7263,Unassigned,,
+2951,151.2686,-23.3019,Unassigned,,
+2952,148.14,-28.3218,Murray-Darling Basin,QLD,
+2953,148.0744,-20.8722,North East Coast,QLD,
+2954,145.2135,-18.8338,North East Coast,QLD,
+2955,142.9157,-37.0514,Murray-Darling Basin,VIC,
+2956,150.3097,-24.0018,North East Coast,QLD,
+2957,147.6355,-29.2277,Murray-Darling Basin,NSW,CONDAMINE/CULGOA(NOT_NOTIFIED)
+2958,140.0398,-34.6683,Murray-Darling Basin,SA,
+2959,145.7086,-15.9007,Unassigned,,
+2960,147.6794,-35.3167,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2961,140.3982,-36.9377,South East Coast (Victoria),SA,
+2962,147.3556,-21.7788,North East Coast,QLD,
+2963,137.7099,-33.6147,Unassigned,,
+2964,146.634,-20.1975,North East Coast,QLD,
+2965,147.3499,-19.2939,Unassigned,,
+2966,150.0188,-21.9772,Unassigned,,
+2967,139.5843,-36.6646,Unassigned,,
+2968,152.2229,-28.4518,South East Coast (NSW),NSW,CLARENCE
+2969,149.3224,-35.071,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2970,150.2658,-22.1981,Unassigned,,
+2971,153.5203,-28.8454,South East Coast (NSW),NSW,RICHMOND
+2972,146.8734,-19.9719,North East Coast,QLD,
+2973,146.3964,-19.7451,North East Coast,QLD,
+2974,150.6419,-33.9121,South East Coast (NSW),NSW,HAWKESBURY
+2975,149.9891,-30.5486,Murray-Darling Basin,NSW,NAMOI
+2976,148.746,-33.7281,Murray-Darling Basin,NSW,LACHLAN
+2977,152.6837,-27.533,North East Coast,QLD,
+2978,138.0271,-35.6586,Unassigned,,
+2979,150.0858,-33.4765,South East Coast (NSW),NSW,HAWKESBURY
+2980,148.3277,-40.9439,Unassigned,,
+2981,146.8719,-21.7791,North East Coast,QLD,
+2982,146.6375,-18.616,Unassigned,,
+2983,148.6753,-29.8955,Murray-Darling Basin,NSW,NAMOI
+2984,142.1729,-35.4474,Murray-Darling Basin,VIC,
+2985,152.5246,-29.3402,South East Coast (NSW),NSW,CLARENCE
+2986,136.6085,-35.992,Unassigned,,
+2987,151.5357,-23.9704,Unassigned,,
+2988,147.8432,-22.4545,North East Coast,QLD,
+2989,145.4802,-15.2214,Unassigned,,
+2990,147.3545,-21.327,North East Coast,QLD,
+2991,147.129,-35.0931,Murray-Darling Basin,NSW,MURRUMBIDGEE
+2992,144.0208,-37.5349,South East Coast (Victoria),VIC,
+2993,146.3843,-22.6814,North East Coast,QLD,
+2994,152.5743,-25.2866,North East Coast,QLD,
+2995,150.5079,-22.1931,Unassigned,,
+2996,143.5634,-18.3594,Carpentaria Coast,QLD,
+2997,143.7996,-18.3635,Carpentaria Coast,QLD,
+2998,149.1008,-25.1516,North East Coast,QLD,
+2999,144.0359,-18.3673,Carpentaria Coast,QLD,
+3000,144.5087,-18.3741,Carpentaria Coast,QLD,
+3001,150.3843,-26.7063,Murray-Darling Basin,QLD,
+3002,148.8178,-22.6723,North East Coast,QLD,
+3003,146.3972,-19.5191,North East Coast,QLD,
+3004,146.8702,-23.5859,North East Coast,QLD,
+3005,143.4233,-38.1939,South East Coast (Victoria),VIC,
+3006,147.132,-36.8963,Murray-Darling Basin,VIC,
+3007,145.9347,-17.2578,North East Coast,QLD,
+3008,153.4925,-28.397,South East Coast (NSW),NSW,BRUNSWICK
+3009,150.3991,-34.595,South East Coast (NSW),NSW,SHOALHAVEN
+3010,146.6246,-23.8113,North East Coast,QLD,
+3011,144.0717,-16.1105,Carpentaria Coast,QLD,
+3012,150.5686,-32.1116,South East Coast (NSW),NSW,HUNTER
+3013,144.5273,-17.0196,Carpentaria Coast,QLD,
+3014,143.882,-33.9264,Murray-Darling Basin,NSW,PEACOCK.CREEK(NOT_NOTIFIED)
+3015,140.5816,-38.0727,Unassigned,,
+3016,151.5705,-30.9531,South East Coast (NSW),NSW,MACLEAY.RIVER.C.A.
+3017,146.6307,-21.5529,North East Coast,QLD,
+3018,148.9088,-28.5388,Murray-Darling Basin,QLD,

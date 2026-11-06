@@ -1,0 +1,69 @@
+RECORD COUNTS
+  focal deposits, both surveys (published selection): 3433
+  2006 survey deposit only                          : 2623
+  2019-21 deposit (now dropped)                     : 810  (23.6 per cent of the old pool)
+  2006 deposit, sighting date >= 2003 (sensitivity) : 1657
+
+============================================================================================
+published (both surveys) | records 3433 | in 957-cell NSW frame 3356 | cells covered 373
+               selection                version       region  n_cells  covered  pct
+published (both surveys)            all_nsw_old coastal_east      232      206 88.8
+published (both surveys)            all_nsw_old  inland_west      725      167 23.0
+published (both surveys) in_range_incl_marginal coastal_east      232      206 88.8
+published (both surveys) in_range_incl_marginal  inland_west      685      167 24.4
+published (both surveys)     in_range_core_only coastal_east      232      206 88.8
+published (both surveys)     in_range_core_only  inland_west      598      167 27.9
+
+============================================================================================
+2006 survey only | records 2623 | in 957-cell NSW frame 2561 | cells covered 354
+       selection                version       region  n_cells  covered  pct
+2006 survey only            all_nsw_old coastal_east      232      195 84.1
+2006 survey only            all_nsw_old  inland_west      725      159 21.9
+2006 survey only in_range_incl_marginal coastal_east      232      195 84.1
+2006 survey only in_range_incl_marginal  inland_west      685      159 23.2
+2006 survey only     in_range_core_only coastal_east      232      195 84.1
+2006 survey only     in_range_core_only  inland_west      598      159 26.6
+
+============================================================================================
+2006 survey, sighting date >=2003 | records 1657 | in 957-cell NSW frame 1618 | cells covered 309
+                        selection                version       region  n_cells  covered  pct
+2006 survey, sighting date >=2003            all_nsw_old coastal_east      232      173 74.6
+2006 survey, sighting date >=2003            all_nsw_old  inland_west      725      136 18.8
+2006 survey, sighting date >=2003 in_range_incl_marginal coastal_east      232      173 74.6
+2006 survey, sighting date >=2003 in_range_incl_marginal  inland_west      685      136 19.9
+2006 survey, sighting date >=2003     in_range_core_only coastal_east      232      173 74.6
+2006 survey, sighting date >=2003     in_range_core_only  inland_west      598      136 22.7
+
+============================================================================================
+REPRODUCTION CHECK against rangemask_catchment_classes.csv (published selection)
+  catchments whose lunney_records differ: none
+  total effort identical: True
+
+NORTHERN MURRAY-DARLING (Khurana et al. 2024 zone) -- 2006 survey only
+                               mask_class  frame_cells  total_effort  lunney_records  lunney_covered_cells  pct_cells_covered  platypus_records
+catchment                                                                                                                                      
+NAMOI                                core           67         10512              91                    18               26.9                79
+GWYDIR.RIVER.C.A.                    core           40          7437              55                    12               30.0                28
+MACQUARIE                            core          114          7324             204                    27               23.7               195
+MACINTYRE                            core           40          2970              56                    16               40.0               161
+CASTLEREAGH                          core           30           780               3                     1                3.3                 0
+CONDAMINE/CULGOA(NOT_NOTIFIED)   marginal           28           541               0                     0                0.0                 0
+  TOTAL frame cells 319, survey records 409, covered cells 74 (23.2 per cent)
+  (published selection: covered cells 79 of 319 = 24.8 per cent)
+
+IN-RANGE CATCHMENTS WITH ZERO 2006 SURVEY RECORDS
+  any class : ['CONDAMINE/CULGOA(NOT_NOTIFIED)', 'DARLING(NOT_NOTIFIED)', 'MOONIE(NOT_NOTIFIED)', 'PEACOCK.CREEK(NOT_NOTIFIED)']
+  core only : []
+
+COASTAL vs MDB SUMMARY -- 2006 survey only
+  group  n_catchments  n_cells  total_effort  lunney_records  covered  platypus_records                version  pct_effort  pct_lunney  pct_catchments_covered
+Coastal            21      211        201841            1735       21              2155            all_nsw_old        69.6        66.4                   100.0
+    MDB            15      747         88353             879       10              2126            all_nsw_old        30.4        33.6                    66.7
+Coastal            21      211        201841            1735       21              2155 in_range_incl_marginal        70.5        66.4                   100.0
+    MDB            14      738         84501             879       10              2126 in_range_incl_marginal        29.5        33.6                    71.4
+Coastal            21      211        201841            1735       21              2155     in_range_core_only        71.7        66.4                   100.0
+    MDB            10      615         79695             879       10              2125     in_range_core_only        28.3        33.6                   100.0
+wrote /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/analysis/rangemask_catchment_classes_2006.csv
+wrote /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/analysis/rangemask_region_summary_2006.csv
+wrote /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/analysis/rangemask_northern_mdb_2006.csv
+wrote /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/analysis/rangemask_catchment_group_2006.csv

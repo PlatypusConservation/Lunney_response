@@ -1,0 +1,59 @@
+=== LUNNEY ET AL. (2026) REPORTED NUMBERS ===
+N cells=2144  C1987=302  C2006=494  observed rise=+192 (+63.6%)
+1987 sightings=723  2006 records=8077  2006 respondents=16526
+effort ratios swept: 5x, 11.17x, 22.9x
+R_math = 1.635762   R_feas = 1.725041
+Feasibility floor: phi_1987 >= C1987/N = 0.140858
+
+Sweep at R = 11.171508: 900 retained points of 900 (none dropped means psi <= 1 throughout).
+Wrote outputs/Fig1_window_identifiability_sweep.csv (900 rows)
+
+=== BREAK-EVEN: true occupancy unchanged (observed rise is purely effort) ===
+  R= 5.00x : 1987 detection rate = 0.6055 (2006 = 0.990) -> true occupancy flat at 499 cells
+  R=11.17x : 1987 detection rate = 0.6113 (2006 = 1.000) -> true occupancy flat at 494 cells
+  R=22.90x : 1987 detection rate = 0.6113 (2006 = 1.000) -> true occupancy flat at 494 cells
+  Bounded above by C1987/C2006 = 0.6113 for ANY effort ratio.
+
+=== FEASIBILITY ENVELOPE: both edges ===
+  R= 5.00x : lower edge  -56.7% (1987 detection 0.141)   upper edge  +63.6% (1987 detection 1.000)
+  R=11.17x : lower edge  -71.8% (1987 detection 0.141)   upper edge  +63.6% (1987 detection 1.000)
+  R=22.90x : lower edge  -76.2% (1987 detection 0.141)   upper edge  +63.6% (1987 detection 1.000)
+
+  Ceiling (complete 1987 detection, phi_1987 = 1): +63.6%
+
+=== UPWARD MIRROR CASE (1987 detection rate 0.90) ===
+  R= 5.00x : true change +47.2200%
+  R=11.17x : true change +47.2185%
+  R=22.90x : true change +47.2185%
+
+                         quantity          value
+    R_head_records_over_sightings  11.1715076072
+        breakeven_phi1987_R5.0000   0.6054942310
+       breakeven_phi1987_R11.1715   0.6113201321
+       breakeven_phi1987_R22.9000   0.6113360321
+  envelope_lower_edge_pct_R5.0000 -56.6743196359
+ envelope_lower_edge_pct_R11.1715 -71.7722983522
+ envelope_lower_edge_pct_R22.9000 -76.2092054958
+  envelope_upper_edge_pct_R5.0000  63.5761589404
+ envelope_upper_edge_pct_R11.1715  63.5761589404
+ envelope_upper_edge_pct_R22.9000  63.5761589404
+         ceiling_pct_phi1987_eq_1  63.5761589404
+       mirror_pct_phi0.90_R5.0000  47.2200152465
+      mirror_pct_phi0.90_R11.1715  47.2185430473
+      mirror_pct_phi0.90_R22.9000  47.2185430464
+
+=== ROW-BY-ROW COMPARISON WITH ref/window_identifiability_sweep_R1.csv ===
+  rows: R 900, Python 900
+        column max_abs_diff n_rows_differing
+       phi1987            0                0
+       phi2006            0                0
+       psi1987            0                0
+       psi2006            0                0
+      abs_dpsi            0                0
+      rel_dpsi            0                0
+ occ1987_cells            0                0
+ occ2006_cells            0                0
+
+  columns identical at the printed precision: 8 of 8
+
+R02 complete in 0.1 s

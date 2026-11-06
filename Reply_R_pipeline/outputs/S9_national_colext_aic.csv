@@ -1,0 +1,3 @@
+"model","description","npar","nll","AIC","converged","dAIC"
+"M0","p constant",4,7448.98146183524,14905.9629236705,TRUE,268.815763965991
+"M2","p ~ log recording effort",5,7313.57357985225,14637.1471597045,TRUE,0

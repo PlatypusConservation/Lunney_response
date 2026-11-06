@@ -1,0 +1,12 @@
+"quantity","value"
+"cells",242
+"cell_years",5082
+"catchments",28
+"year_first",2004
+"year_last",2024
+"mean_occupancy",0.278040141676505
+"annual_attenuation_pct",54.6555165014126
+"cellyear_attenuation_pct",7.53585524104072
+"r_year_logeffort_annual",0.914772481575489
+"vif_annual",6.12777738395569
+"r_index_logeffort_annual",0.879417693446856

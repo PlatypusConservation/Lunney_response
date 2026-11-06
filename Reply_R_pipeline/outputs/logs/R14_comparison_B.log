@@ -1,0 +1,158 @@
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+=== COMPARISON_B.csv ===
+Rows: 213
+
+DIFFERS-IMMATERIAL   DIFFERS-MATERIAL            MATCHES 
+                89                 69                 55 
+
+By cause:
+                    
+                     floating-point monte-carlo specification
+  DIFFERS-IMMATERIAL             85           2             2
+  DIFFERS-MATERIAL                0          44            25
+  MATCHES                        55           0             0
+
+-- 69 rows differ at the printed precision --
+                                                                quantity
+                                   NSW M2 change 95 per cent lower bound
+                                   NSW M2 change 95 per cent upper bound
+                                   NSW M0 change 95 per cent lower bound
+                                   NSW M0 change 95 per cent upper bound
+                   NSW M2 change 95 per cent lower bound (200,000 draws)
+                   NSW M2 change 95 per cent upper bound (200,000 draws)
+                          Bootstrap national: asymptotic interval, lower
+                          Bootstrap national: asymptotic interval, upper
+                           Bootstrap national: bootstrap interval, lower
+                           Bootstrap national: bootstrap interval, upper
+                             Bootstrap national: bootstrap median change
+                  Bootstrap national: bootstrap smoothed interval, lower
+                  Bootstrap national: bootstrap smoothed interval, upper
+                               Bootstrap nsw: asymptotic interval, lower
+                               Bootstrap nsw: asymptotic interval, upper
+                                Bootstrap nsw: bootstrap interval, lower
+                                Bootstrap nsw: bootstrap interval, upper
+                                  Bootstrap nsw: bootstrap median change
+                       Bootstrap nsw: bootstrap smoothed interval, lower
+                       Bootstrap nsw: bootstrap smoothed interval, upper
+                            Bootstrap secvic: asymptotic interval, lower
+                            Bootstrap secvic: asymptotic interval, upper
+                             Bootstrap secvic: bootstrap interval, lower
+                             Bootstrap secvic: bootstrap interval, upper
+                               Bootstrap secvic: bootstrap median change
+                    Bootstrap secvic: bootstrap smoothed interval, lower
+                    Bootstrap secvic: bootstrap smoothed interval, upper
+                         Bootstrap secvic112: asymptotic interval, lower
+                         Bootstrap secvic112: asymptotic interval, upper
+                          Bootstrap secvic112: bootstrap interval, lower
+                          Bootstrap secvic112: bootstrap interval, upper
+                            Bootstrap secvic112: bootstrap median change
+                 Bootstrap secvic112: bootstrap smoothed interval, lower
+                 Bootstrap secvic112: bootstrap smoothed interval, upper
+                                    Bootstrap secvic112: spans_zero_marg
+                               NSW identifiability panel: mean occupancy
+                      Cell-year year slope, no effort (logit per decade)
+                            Cell-year year slope, no effort: lower bound
+                            Cell-year year slope, no effort: upper bound
+                                Cell-year year slope, no effort: p-value
+      Cell-year year slope, no effort: p-value (small-sample correction)
+                    Cell-year year slope, with effort (logit per decade)
+                          Cell-year year slope, with effort: lower bound
+                          Cell-year year slope, with effort: upper bound
+                              Cell-year year slope, with effort: p-value
+    Cell-year year slope, with effort: p-value (small-sample correction)
+                               Cell-year effort slope (logit per decade)
+                                          Cell-year effort slope p-value
+                         Annual year slope, no effort (logit per decade)
+                               Annual year slope, no effort: lower bound
+                               Annual year slope, no effort: upper bound
+                                   Annual year slope, no effort: p-value
+                       Annual year slope, with effort (logit per decade)
+                             Annual year slope, with effort: lower bound
+                             Annual year slope, with effort: upper bound
+                                 Annual year slope, with effort: p-value
+                                           Annual attenuation (per cent)
+                                   Annual r(occupancy index, log effort)
+ Cell-year year slope with effort: upper bound (small-sample correction)
+                Cell-year effort slope p-value (small-sample correction)
+         Bootstrap national: bootstrap interval, lower (2000 replicates)
+         Bootstrap national: bootstrap interval, upper (2000 replicates)
+              Bootstrap nsw: bootstrap interval, lower (2000 replicates)
+              Bootstrap nsw: bootstrap interval, upper (2000 replicates)
+           Bootstrap secvic: bootstrap interval, lower (2000 replicates)
+           Bootstrap secvic: bootstrap interval, upper (2000 replicates)
+        Bootstrap secvic112: bootstrap interval, lower (2000 replicates)
+        Bootstrap secvic112: bootstrap interval, upper (2000 replicates)
+                  Bootstrap secvic112: spans_zero_marg (2000 replicates)
+ python_value      r_value     abs_diff         cause
+  7.14730e+01  7.08113e+01 -6.61710e-01   monte-carlo
+  2.19654e+02  2.22218e+02  2.56392e+00   monte-carlo
+  8.67964e+01  8.54484e+01 -1.34801e+00   monte-carlo
+  2.43696e+02  2.53222e+02  9.52638e+00   monte-carlo
+  7.14730e+01  7.14259e+01 -4.71500e-02   monte-carlo
+  2.19654e+02  2.18930e+02 -7.24009e-01   monte-carlo
+ -5.20000e+01 -5.21000e+01 -1.00000e-01   monte-carlo
+ -4.44000e+01 -4.42000e+01  2.00000e-01   monte-carlo
+ -5.28900e+01 -5.27800e+01  1.10000e-01   monte-carlo
+ -4.41900e+01 -4.40000e+01  1.90000e-01   monte-carlo
+ -4.86000e+01 -4.88000e+01 -2.00000e-01   monte-carlo
+ -3.03300e+01 -3.05100e+01 -1.80000e-01   monte-carlo
+ -1.86200e+01 -1.84100e+01  2.10000e-01   monte-carlo
+  7.15000e+01  7.08000e+01 -7.00000e-01   monte-carlo
+  2.19700e+02  2.22200e+02  2.50000e+00   monte-carlo
+  7.31900e+01  7.33500e+01  1.60000e-01   monte-carlo
+  2.29290e+02  2.22910e+02 -6.38000e+00   monte-carlo
+  1.25700e+02  1.31800e+02  6.10000e+00   monte-carlo
+  1.53540e+02  1.58180e+02  4.64000e+00   monte-carlo
+  3.83200e+02  3.66900e+02 -1.63000e+01   monte-carlo
+ -4.41000e+01 -4.42000e+01 -1.00000e-01   monte-carlo
+ -1.68000e+01 -1.63000e+01  5.00000e-01   monte-carlo
+ -4.36900e+01 -4.56700e+01 -1.98000e+00   monte-carlo
+ -1.91400e+01 -2.05700e+01 -1.43000e+00   monte-carlo
+ -3.38000e+01 -3.44000e+01 -6.00000e-01   monte-carlo
+ -3.09900e+01 -3.33100e+01 -2.32000e+00   monte-carlo
+ -1.36000e+00 -2.26000e+00 -9.00000e-01   monte-carlo
+ -3.52000e+01 -3.57000e+01 -5.00000e-01   monte-carlo
+  2.70000e+00  3.00000e+00  3.00000e-01   monte-carlo
+ -3.68800e+01 -3.66400e+01  2.40000e-01   monte-carlo
+  3.49000e+00 -5.20000e-01 -4.01000e+00   monte-carlo
+ -2.07000e+01 -2.16000e+01 -9.00000e-01   monte-carlo
+ -2.29900e+01 -2.34700e+01 -4.80000e-01   monte-carlo
+  2.03400e+01  1.94400e+01 -9.00000e-01   monte-carlo
+  1.00000e+00  0.00000e+00 -1.00000e+00   monte-carlo
+  2.76300e-01  2.78040e-01  1.74014e-03 specification
+  1.25300e+00  1.22739e+00 -2.56106e-02 specification
+  1.08100e+00  1.06239e+00 -1.86098e-02 specification
+  1.42400e+00  1.39239e+00 -3.16114e-02 specification
+  1.44000e-46  3.78156e-48 -1.40218e-46 specification
+  1.44000e-46  3.86188e-48 -1.40138e-46 specification
+  1.16200e+00  1.13490e+00 -2.71049e-02 specification
+  9.85000e-01  9.67284e-01 -1.77165e-02 specification
+  1.33900e+00  1.30251e+00 -3.64933e-02 specification
+  5.39000e-38  3.41538e-40 -5.35585e-38 specification
+  5.39000e-38  3.53652e-40 -5.35463e-38 specification
+  2.21400e+00  2.26611e+00  5.21144e-02 specification
+  1.06000e-06  3.03565e-07 -7.56435e-07 specification
+  1.13900e+00  1.11558e+00 -2.34168e-02 specification
+  8.61000e-01  8.35849e-01 -2.51510e-02 specification
+  1.41700e+00  1.39532e+00 -2.16826e-02 specification
+  5.90000e-08  8.86947e-08  2.96947e-08 specification
+  5.17000e-01  5.05855e-01 -1.11446e-02 specification
+ -1.08000e-01 -1.27415e-01 -1.94147e-02 specification
+  1.14200e+00  1.13913e+00 -2.87441e-03 specification
+  9.92000e-02  1.10582e-01  1.13822e-02 specification
+  5.46000e+01  5.46555e+01  5.55165e-02 specification
+  8.83000e-01  8.79418e-01 -3.58231e-03 specification
+  1.33900e+00  1.30254e+00 -3.64603e-02 specification
+  1.06000e-06  3.05193e-07 -7.54807e-07 specification
+ -5.28900e+01 -5.27846e+01  1.05437e-01   monte-carlo
+ -4.41900e+01 -4.40034e+01  1.86557e-01   monte-carlo
+  7.31900e+01  7.33548e+01  1.64834e-01   monte-carlo
+  2.29290e+02  2.22912e+02 -6.37780e+00   monte-carlo
+ -4.36900e+01 -4.56661e+01 -1.97609e+00   monte-carlo
+ -1.91400e+01 -2.05714e+01 -1.43140e+00   monte-carlo
+ -3.68800e+01 -3.66374e+01  2.42557e-01   monte-carlo
+  3.49000e+00 -5.16417e-01 -4.00642e+00   monte-carlo
+  1.00000e+00  0.00000e+00 -1.00000e+00   monte-carlo
+
+R14 complete.

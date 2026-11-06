@@ -1,0 +1,5 @@
+fit,n_boot,marg_psi04,marg_psi24,chg_marg_pct,asymp_chg_lo,asymp_chg_hi,boot_chg_lo,boot_chg_hi,boot_chg_median,spans_zero_marg,chg_sm_pct,boot_chg_sm_lo,boot_chg_sm_hi,spans_zero_sm
+"National (628-cell, all divs)",250,0.872,0.447,-48.7,-52.0,-44.4,-52.89,-44.19,-48.6,False,-24.4,-30.33,-18.62,False
+NSW (241-cell),250,0.241,0.554,130.5,71.5,219.7,73.19,229.29,125.7,False,239.1,153.54,383.2,False
+South East Coast (Victoria) (116-cell),250,0.784,0.516,-34.1,-44.1,-16.8,-43.69,-19.14,-33.8,False,-18.9,-30.99,-1.36,False
+South East Coast (Victoria) published 112-cell frame,250,0.691,0.541,-21.8,-35.2,2.7,-36.88,3.49,-20.7,True,-5.9,-22.99,20.34,True

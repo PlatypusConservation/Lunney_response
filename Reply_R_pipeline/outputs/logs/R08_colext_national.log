@@ -1,0 +1,70 @@
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+=== NATIONAL COLEXT (unmarked::colext) ===
+Frame: 628 cells x 21 primary periods (2004-2024)
+Naive occupancy: 2004 0.5971, 2024 0.5350
+Detections: 4071 cell-years of 13188 (30.9 per cent)
+log-effort: min 0.000, median 1.386, max 9.862; zero-effort cell-years 4064
+
+-- Convergence diagnostics (all multi-starts) --
+ model start      nll convergence se_ok is_best error
+    M0     1 7448.981           0  TRUE    TRUE      
+    M0     2 7448.981           0  TRUE   FALSE      
+    M0     3 7448.981           0  TRUE   FALSE      
+    M0     4 7448.981           0  TRUE   FALSE      
+    M0     5 7448.981           0  TRUE   FALSE      
+    M0    NA 7448.981           0  TRUE      NA      
+    M2     1 7313.574           0  TRUE    TRUE      
+    M2     2 7313.574           0  TRUE   FALSE      
+    M2     3 7313.574           0  TRUE   FALSE      
+    M2     4 7313.574           0  TRUE   FALSE      
+    M2     5 7313.574           0  TRUE   FALSE      
+    M2    NA 7313.574           0  TRUE      NA      
+M0: converged=TRUE  SEs finite=TRUE  best start=1  nll=7448.981462  spread over converged starts=0.00e+00
+M2: converged=TRUE  SEs finite=TRUE  best start=1  nll=7313.573580  spread over converged starts=0.00e+00
+
+-- Model set --
+ model              description npar      nll      AIC converged     dAIC
+    M0               p constant    4 7448.981 14905.96      TRUE 268.8158
+    M2 p ~ log recording effort    5 7313.574 14637.15      TRUE   0.0000
+
+M2 smoothed psi: 2004 0.87165 -> 2024 0.65904   change -24.3919 per cent
+M2 marginal psi: 2004 0.87165 -> 2024 0.44749   change -48.6624 per cent
+M0 smoothed psi: 2004 0.77660 -> 2024 0.63942   change -17.6646 per cent
+
+-- M2 coefficients (logit scale) --
+     psi(Int)      col(Int)      ext(Int)        p(Int) p(log_effort) 
+     1.915656     -1.254908     -0.974812     -0.138203      0.443009 
+
+-- Comparison with the Python engine --
+                               quantity   python_value        r_value
+                        National M0 AIC 14905.96292367 14905.96292367
+                        National M2 AIC 14637.14715970 14637.14715970
+                National dAIC (M0 - M2)   268.81576397   268.81576397
+    National M0 negative log-likelihood  7448.98146184  7448.98146184
+    National M2 negative log-likelihood  7313.57357985  7313.57357985
+          National M2 smoothed psi 2004     0.87165325     0.87165322
+          National M2 smoothed psi 2024     0.65904018     0.65904018
+ National M2 smoothed change (per cent)   -24.39193210   -24.39192922
+          National M2 marginal psi 2004     0.87165326     0.87165322
+          National M2 marginal psi 2024     0.44748599     0.44748600
+ National M2 marginal change (per cent)   -48.66238521   -48.66238230
+            National frame size (cells)   628.00000000   628.00000000
+       abs_diff            verdict
+  5.4569682e-12            MATCHES
+ -1.2732926e-11            MATCHES
+  1.8189894e-11            MATCHES
+  2.7284841e-12            MATCHES
+ -6.3664629e-12            MATCHES
+ -2.7693137e-08 DIFFERS-IMMATERIAL
+  4.1709709e-09 DIFFERS-IMMATERIAL
+  2.8806429e-06 DIFFERS-IMMATERIAL
+ -4.2951280e-08 DIFFERS-IMMATERIAL
+  3.2747033e-09 DIFFERS-IMMATERIAL
+  2.9053832e-06 DIFFERS-IMMATERIAL
+  0.0000000e+00            MATCHES
+
+Maximum absolute deviation over the whole trajectory: smoothed 2.769e-08, marginal 4.295e-08
+
+Run time 6.8 s
+R08 complete.

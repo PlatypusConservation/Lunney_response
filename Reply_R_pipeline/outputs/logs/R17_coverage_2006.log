@@ -1,0 +1,121 @@
+Warning message:
+package 'sf' was built under R version 4.5.3 
+Spherical geometry (s2) switched off
+
+=== R17  Coverage of the 2006 community wildlife survey (Section S8) ===
+
+RECORD COUNTS
+focal deposits, both surveys (published selection)         3433             superseded
+2006 survey deposit only                                   2623             the corrected selection
+2019-21 deposit (now dropped)                              810              23.6 per cent of the old pool
+2006 deposit, sighting date >= 2003 (sensitivity)          1657             not used for any reported number
+
+========================================================================================
+published (both surveys) | records 3433 | in 957-cell NSW frame 3356 | cells covered 373
+                selection                version       region n_cells covered
+ published (both surveys)            all_nsw_old coastal_east     232     206
+ published (both surveys)            all_nsw_old  inland_west     725     167
+ published (both surveys) in_range_incl_marginal coastal_east     232     206
+ published (both surveys) in_range_incl_marginal  inland_west     685     167
+ published (both surveys)     in_range_core_only coastal_east     232     206
+ published (both surveys)     in_range_core_only  inland_west     598     167
+  pct
+ 88.8
+ 23.0
+ 88.8
+ 24.4
+ 88.8
+ 27.9
+
+========================================================================================
+2006 survey only | records 2623 | in 957-cell NSW frame 2561 | cells covered 354
+        selection                version       region n_cells covered  pct
+ 2006 survey only            all_nsw_old coastal_east     232     195 84.1
+ 2006 survey only            all_nsw_old  inland_west     725     159 21.9
+ 2006 survey only in_range_incl_marginal coastal_east     232     195 84.1
+ 2006 survey only in_range_incl_marginal  inland_west     685     159 23.2
+ 2006 survey only     in_range_core_only coastal_east     232     195 84.1
+ 2006 survey only     in_range_core_only  inland_west     598     159 26.6
+
+========================================================================================
+2006 survey, sighting date >=2003 | records 1657 | in 957-cell NSW frame 1618 | cells covered 309
+                         selection                version       region n_cells
+ 2006 survey, sighting date >=2003            all_nsw_old coastal_east     232
+ 2006 survey, sighting date >=2003            all_nsw_old  inland_west     725
+ 2006 survey, sighting date >=2003 in_range_incl_marginal coastal_east     232
+ 2006 survey, sighting date >=2003 in_range_incl_marginal  inland_west     685
+ 2006 survey, sighting date >=2003     in_range_core_only coastal_east     232
+ 2006 survey, sighting date >=2003     in_range_core_only  inland_west     598
+ covered  pct
+     173 74.6
+     136 18.8
+     173 74.6
+     136 19.9
+     173 74.6
+     136 22.7
+
+========================================================================================
+REPRODUCTION CHECK on the published (pooled) selection
+pooled focal records inside a NSW catchment                3424             published selection, geometry-assigned
+2006 survey records inside a NSW catchment                 2614             corrected selection, geometry-assigned
+total recording effort, 2004-2024, NSW catchments          290194           recomputed in R from effort_cellyear.csv
+
+NORTHERN MURRAY-DARLING (Khurana et al. 2024 zone) -- 2006 survey only
+                      catchment mask_class frame_cells total_effort
+                          NAMOI       core          67        10512
+              GWYDIR.RIVER.C.A.       core          40         7437
+                      MACQUARIE       core         114         7324
+                      MACINTYRE       core          40         2970
+                    CASTLEREAGH       core          30          780
+ CONDAMINE/CULGOA(NOT_NOTIFIED)   marginal          28          541
+ lunney_records lunney_covered_cells pct_cells_covered platypus_records
+             91                   18              26.9               79
+             55                   12              30.0               28
+            204                   27              23.7              195
+             56                   16              40.0              161
+              3                    1               3.3                0
+              0                    0               0.0                0
+northern MDB frame cells                                   319              
+northern MDB 2006 survey records                           409              
+northern MDB cells covered, 2006 survey                    74 of 319        23.2 per cent
+northern MDB cells covered, pooled selection               79 of 319        24.8 per cent (superseded)
+Castlereagh cells covered, 2006 survey                     3.3 per cent     1 of 30 cells
+Condamine-Culgoa 2006 survey records                       0                marginal range; nil coverage
+
+IN-RANGE CATCHMENTS WITH ZERO 2006 SURVEY RECORDS
+  any class : CONDAMINE/CULGOA(NOT_NOTIFIED), DARLING(NOT_NOTIFIED), MOONIE(NOT_NOTIFIED), PEACOCK.CREEK(NOT_NOTIFIED) 
+  core only :  
+
+COASTAL vs MURRAY-DARLING SUMMARY -- 2006 survey only
+   group n_catchments n_cells total_effort lunney_records covered
+ Coastal           21     211       201841           1735      21
+     MDB           15     747        88353            879      10
+ Coastal           21     211       201841           1735      21
+     MDB           14     738        84501            879      10
+ Coastal           21     211       201841           1735      21
+     MDB           10     615        79695            879      10
+ platypus_records                version pct_effort pct_lunney
+             2155            all_nsw_old       69.6       66.4
+             2126            all_nsw_old       30.4       33.6
+             2155 in_range_incl_marginal       70.5       66.4
+             2126 in_range_incl_marginal       29.5       33.6
+             2155     in_range_core_only       71.7       66.4
+             2125     in_range_core_only       28.3       33.6
+ pct_catchments_covered
+                  100.0
+                   66.7
+                  100.0
+                   71.4
+                  100.0
+                  100.0
+
+HEADLINE NUMBERS FOR SECTION S8
+eastern cell coverage, 2006 survey                         84.1 per cent    195/232
+inland cell coverage, in range incl. marginal              23.2 per cent    159/685
+inland cell coverage, in-range core only                   26.6 per cent    159/598
+inland cell coverage, all-NSW frame                        21.9 per cent    159/725
+east:inland coverage ratio, in range incl. marginal        3.62             eastern cells are this many times more likely to be covered
+cells covered by the 2006 survey, 957-cell frame           354 of 957       37.0 per cent
+
+wrote outputs/T_S8_1_region_summary_2006.csv, outputs/T_S8_2_catchment_classes_2006.csv, outputs/S8_northern_mdb_2006.csv, outputs/S8_catchment_group_2006.csv, outputs/S8_coverage_2006_headline.csv
+R17 done.

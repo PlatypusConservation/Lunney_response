@@ -1,0 +1,11 @@
+dataset,window,duration_years,n_records,records_per_year,occupied_20km_cells,cells_per_year_of_window,records_per_cell
+ALA excl. Lunney surveys,1986-1988 (Lunney '1987'),3,117,39.0,72,24.0,1.62
+ALA excl. Lunney surveys,2005-2007 (Lunney '2006'),3,210,70.0,102,34.0,2.06
+ALA excl. Lunney surveys,2018-2024 (recent),7,2727,389.6,393,56.1,6.94
+ALA excl. Lunney surveys,"2018-2020 (recent, 3 yr)",3,720,240.0,204,68.0,3.53
+ALA excl. Lunney surveys,"2022-2024 (recent, 3 yr)",3,1666,555.3,331,110.3,5.03
+all ALA (incl focal),1986-1988 (Lunney '1987'),3,117,39.0,72,24.0,1.62
+all ALA (incl focal),2005-2007 (Lunney '2006'),3,215,71.7,105,35.0,2.05
+all ALA (incl focal),2018-2024 (recent),7,3073,439.0,417,59.6,7.37
+all ALA (incl focal),"2018-2020 (recent, 3 yr)",3,1066,355.3,284,94.7,3.75
+all ALA (incl focal),"2022-2024 (recent, 3 yr)",3,1666,555.3,331,110.3,5.03

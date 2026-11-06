@@ -1,0 +1,7 @@
+"quantity","value","note"
+"in-range catchments drawn","35","core 31, marginal 4; excluded 1"
+"in-range catchments with 0 2006 survey records","CONDAMINE/CULGOA(NOT_NOTIFIED); DARLING(NOT_NOTIFIED); MOONIE(NOT_NOTIFIED); PEACOCK.CREEK(NOT_NOTIFIED)","drawn grey"
+"in-range CORE catchments with 0 2006 survey records","none",""
+"panel (a) effort colour range","209 to 63679","YlOrRd, log10"
+"panel (b) survey-record colour range","1 to 361","PuBu, log10"
+"polygons drawn from the deposited GeoJSON","43","no reference to the original shapefile"

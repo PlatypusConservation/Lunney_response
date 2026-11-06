@@ -1,0 +1,7 @@
+"group","n_catchments","n_cells","total_effort","lunney_records","covered","platypus_records","version","pct_effort","pct_lunney","pct_catchments_covered"
+"Coastal",21,211,201841,1735,21,2155,"all_nsw_old",69.6,66.4,100
+"MDB",15,747,88353,879,10,2126,"all_nsw_old",30.4,33.6,66.7
+"Coastal",21,211,201841,1735,21,2155,"in_range_incl_marginal",70.5,66.4,100
+"MDB",14,738,84501,879,10,2126,"in_range_incl_marginal",29.5,33.6,71.4
+"Coastal",21,211,201841,1735,21,2155,"in_range_core_only",71.7,66.4,100
+"MDB",10,615,79695,879,10,2125,"in_range_core_only",28.3,33.6,100

@@ -1,0 +1,28 @@
+=== BINOMIAL SYMMETRY, BOTH DIRECTIONS (SFig2) ===
+  decline  : true    280 ->    168 ( -40.0%)   observed   28.0 ->  166.6 (  +495.0%)
+  increase : true    200 ->    280 ( +40.0%)   observed   20.0 ->  277.7 ( +1288.4%)
+
+Effort trajectories (identical in both panels): per-visit detection 0.10 -> 0.55; visits per cell 1 -> 6; N = 400 cells; 21 years 2004-2024
+Wrote outputs/SFig2_binomial_symmetry_series.csv (42 rows) and outputs/SFig2_headline_values.csv
+
+Note: observed_realisation_R is an illustrative binomial draw (R RNG,
+      seed 7), plotted by R23.  It differs from the NumPy PCG64 draw of the Python
+      original by construction; no reported quantity depends on it.
+
+=== COMPARISON WITH THE PYTHON CONSOLE (a5_symmetry_R1_console.txt) ===
+                      quantity python_value    r_value      abs_diff status
+      decline_true_start_cells        280.0  280.00000 0.0000000e+00   PASS
+     increase_true_start_cells        200.0  200.00000 0.0000000e+00   PASS
+        decline_true_end_cells        168.0  168.00000 0.0000000e+00   PASS
+       increase_true_end_cells        280.0  280.00000 0.0000000e+00   PASS
+       decline_true_change_pct        -40.0  -40.00000 0.0000000e+00   PASS
+      increase_true_change_pct         40.0   40.00000 0.0000000e+00   PASS
+  decline_observed_start_cells         28.0   28.00000 7.1054274e-15   PASS
+ increase_observed_start_cells         20.0   20.00000 3.5527137e-15   PASS
+    decline_observed_end_cells        166.6  166.60497 4.9673750e-03   PASS
+   increase_observed_end_cells        277.7  277.67495 2.5054375e-02   PASS
+   decline_observed_change_pct        495.0  495.01774 1.7740625e-02   PASS
+  increase_observed_change_pct       1288.4 1288.37473 2.5271875e-02   PASS
+  PASS 12 of 12 at the printed precision
+
+R05 complete in 0.0 s

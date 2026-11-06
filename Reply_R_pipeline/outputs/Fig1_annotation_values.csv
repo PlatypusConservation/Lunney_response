@@ -1,0 +1,17 @@
+"quantity","value"
+"observed_rise_pct",63.5761589403973
+"phi1987_floor_302_over_2144",0.140858208955224
+"breakeven_phi1987_R5.0000",0.605494231020235
+"breakeven_phi1987_R11.1715",0.611320132121607
+"breakeven_phi1987_R22.9000",0.611336032144585
+"breakeven_analytic_bound_302_over_494",0.611336032388664
+"lower_edge_pct_R5.0000",-56.6743196358747
+"lower_edge_pct_R11.1715",-71.7722983521689
+"lower_edge_pct_R22.9000",-76.2092054957823
+"lower_edge_at_phi1987_R5.0000",0.140958208955224
+"lower_edge_at_phi1987_R11.1715",0.140958208955224
+"lower_edge_at_phi1987_R22.9000",0.140958208955224
+"ceiling_pct_our_limiting_case_phi1987_eq_1",63.5761589403974
+"upward_mirror_pct_phi0.90_R5.0000",47.2200152465101
+"upward_mirror_pct_phi0.90_R11.1715",47.2185430473495
+"upward_mirror_pct_phi0.90_R22.9000",47.2185430463576

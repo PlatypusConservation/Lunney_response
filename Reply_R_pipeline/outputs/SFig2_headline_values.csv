@@ -1,0 +1,3 @@
+"panel","panel_label","true_start_cells","true_end_cells","true_change_pct","observed_start_cells","observed_end_cells","observed_change_pct"
+"decline","(a) True occupancy falls 40 per cent",280,168,-40,28,166.604967375,495.017740625
+"increase","(b) True occupancy rises 40 per cent",200,280,40,20,277.674945625,1288.374728125

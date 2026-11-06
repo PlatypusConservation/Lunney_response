@@ -1,0 +1,69 @@
+
+=== R19  Deep inland west (< 146 deg E), 2006 survey ===
+
+frame cells in nsw_cells.csv      : 957
+cells classified in range_mask    : 957 (core 830, marginal 87, excluded 40)
+
+DEEP INLAND WEST RECORD COUNTS
+                       selection lon_threshold_degE
+    2006 survey only (corrected)                146
+    2006 survey only (corrected)                146
+    2006 survey only (corrected)                146
+    2006 survey only (corrected)                146
+    2006 survey only (corrected)                145
+    2006 survey only (corrected)                145
+    2006 survey only (corrected)                145
+    2006 survey only (corrected)                145
+ published pooled (both surveys)                146
+ published pooled (both surveys)                146
+ published pooled (both surveys)                146
+ published pooled (both surveys)                146
+ published pooled (both surveys)                145
+ published pooled (both surveys)                145
+ published pooled (both surveys)                145
+ published pooled (both surveys)                145
+                           frame_stage n_records n_cells
+                       all NSW records        10      10
+                 in the 957-cell frame         8       8
+ in frame AND in range (S8 definition)         8       8
+                in frame AND core only         8       8
+                       all NSW records         6       6
+                 in the 957-cell frame         4       4
+ in frame AND in range (S8 definition)         4       4
+                in frame AND core only         4       4
+                       all NSW records        11      11
+                 in the 957-cell frame         9       9
+ in frame AND in range (S8 definition)         9       9
+                in frame AND core only         9       9
+                       all NSW records         7       7
+                 in the 957-cell frame         5       5
+ in frame AND in range (S8 definition)         5       5
+                in frame AND core only         5       5
+
+S8 HEADLINE: the deep inland west (< 146 deg E) holds 8 2006 survey records within the in-range frame.
+             all 8 are in CORE range: YES
+             (published pooled selection gave 9; the difference is the 1 records of the 2019-21 deposit.)
+             S8 says 'eight': MATCHES
+
+THE 8 RECORDS
+                            datasetName            eventDate year
+ Dan Lunney's Community Wildlife Survey 1980-01-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 2004-07-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 1980-01-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 1980-01-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 2004-07-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 2004-07-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 2004-07-01T00:00:00Z   NA
+ Dan Lunney's Community Wildlife Survey 2004-07-01T00:00:00Z   NA
+   stateProvince       lat      lon cell_id mask_class
+ New South Wales -35.27305 144.1651     562       core
+ New South Wales -35.94973 144.5275     231       core
+ New South Wales -35.53153 144.9683     467       core
+ New South Wales -36.06632 144.9802     764       core
+ New South Wales -33.47167 145.5319    1216       core
+ New South Wales -35.80517 145.5340    1023       core
+ New South Wales -33.38839 145.5854    1233       core
+ New South Wales -35.97519 145.9988     804       core
+
+wrote outputs/S8_deepwest_146E.csv, outputs/S8_deepwest_records.csv
+R19 done.

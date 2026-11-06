@@ -1,0 +1,251 @@
+"dataset","grid_km","window","grid","origin","occupied_cells","occ_origin0","pct_deviation_from_origin0"
+"ALA excl. Lunney surveys",40,"2018-2020 (recent, 3 yr)","40km","origin_half (shifted)",122,108,12.962962962963
+"ALA excl. Lunney surveys",40,"2018-2020 (recent, 3 yr)","40km","origin_half_x",121,108,12.037037037037
+"all ALA (incl focal)",40,"2005-2007 (Lunney '2006')","40km","origin_threequarter (diag)",69,78,-11.5384615384615
+"ALA excl. Lunney surveys",40,"2005-2007 (Lunney '2006')","40km","origin_threequarter (diag)",67,75,-10.6666666666667
+"ALA excl. Lunney surveys",40,"2018-2020 (recent, 3 yr)","40km","origin_quarter (diagonal)",119,108,10.1851851851852
+"all ALA (incl focal)",40,"2005-2007 (Lunney '2006')","40km","origin_quarter (diagonal)",71,78,-8.97435897435897
+"ALA excl. Lunney surveys",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half (shifted)",93,102,-8.82352941176471
+"all ALA (incl focal)",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half (shifted)",96,105,-8.57142857142857
+"ALA excl. Lunney surveys",40,"2005-2007 (Lunney '2006')","40km","origin_quarter (diagonal)",69,75,-8
+"ALA excl. Lunney surveys",20,"2005-2007 (Lunney '2006')","20km (current)","origin_threequarter (diag)",94,102,-7.84313725490196
+"all ALA (incl focal)",20,"2005-2007 (Lunney '2006')","20km (current)","origin_threequarter (diag)",97,105,-7.61904761904762
+"ALA excl. Lunney surveys",40,"1986-1988 (Lunney '1987')","40km","origin_quarter (diagonal)",49,53,-7.54716981132075
+"all ALA (incl focal)",40,"1986-1988 (Lunney '1987')","40km","origin_quarter (diagonal)",49,53,-7.54716981132075
+"all ALA (incl focal)",40,"2018-2020 (recent, 3 yr)","40km","origin_half (shifted)",145,135,7.40740740740741
+"all ALA (incl focal)",40,"2018-2020 (recent, 3 yr)","40km","origin_half_x",145,135,7.40740740740741
+"all ALA (incl focal)",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_quarter (diagonal)",263,284,-7.3943661971831
+"ALA excl. Lunney surveys",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_quarter (diagonal)",189,204,-7.35294117647059
+"ALA excl. Lunney surveys",10,"1986-1988 (Lunney '1987')","10km","origin_quarter (diagonal)",82,88,-6.81818181818182
+"all ALA (incl focal)",10,"1986-1988 (Lunney '1987')","10km","origin_quarter (diagonal)",82,88,-6.81818181818182
+"ALA excl. Lunney surveys",30,"1986-1988 (Lunney '1987')","30km","origin_threequarter (diag)",56,60,-6.66666666666667
+"all ALA (incl focal)",30,"1986-1988 (Lunney '1987')","30km","origin_threequarter (diag)",56,60,-6.66666666666667
+"ALA excl. Lunney surveys",40,"2018-2020 (recent, 3 yr)","40km","origin_threequarter (diag)",115,108,6.48148148148148
+"ALA excl. Lunney surveys",25,"2018-2020 (recent, 3 yr)","25km","origin_half_y",163,174,-6.32183908045977
+"ALA excl. Lunney surveys",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half_x",96,102,-5.88235294117647
+"ALA excl. Lunney surveys",25,"2018-2020 (recent, 3 yr)","25km","origin_quarter (diagonal)",164,174,-5.74712643678161
+"all ALA (incl focal)",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half_x",99,105,-5.71428571428571
+"ALA excl. Lunney surveys",40,"1986-1988 (Lunney '1987')","40km","origin_half (shifted)",50,53,-5.66037735849057
+"all ALA (incl focal)",40,"1986-1988 (Lunney '1987')","40km","origin_half (shifted)",50,53,-5.66037735849057
+"all ALA (incl focal)",40,"2018-2020 (recent, 3 yr)","40km","origin_quarter (diagonal)",142,135,5.18518518518519
+"all ALA (incl focal)",40,"2005-2007 (Lunney '2006')","40km","origin_half (shifted)",74,78,-5.12820512820513
+"ALA excl. Lunney surveys",25,"2018-2024 (recent)","25km","origin_threequarter (diag)",312,297,5.05050505050505
+"ALA excl. Lunney surveys",10,"2018-2020 (recent, 3 yr)","10km","origin_threequarter (diag)",264,278,-5.03597122302158
+"all ALA (incl focal)",10,"2018-2020 (recent, 3 yr)","10km","origin_threequarter (diag)",404,424,-4.71698113207547
+"ALA excl. Lunney surveys",25,"1986-1988 (Lunney '1987')","25km","origin_threequarter (diag)",68,65,4.61538461538461
+"all ALA (incl focal)",25,"1986-1988 (Lunney '1987')","25km","origin_threequarter (diag)",68,65,4.61538461538461
+"ALA excl. Lunney surveys",10,"1986-1988 (Lunney '1987')","10km","origin_threequarter (diag)",84,88,-4.54545454545455
+"all ALA (incl focal)",10,"1986-1988 (Lunney '1987')","10km","origin_threequarter (diag)",84,88,-4.54545454545455
+"all ALA (incl focal)",10,"2018-2020 (recent, 3 yr)","10km","origin_half (shifted)",405,424,-4.4811320754717
+"ALA excl. Lunney surveys",10,"2005-2007 (Lunney '2006')","10km","origin_quarter (diagonal)",108,113,-4.42477876106195
+"all ALA (incl focal)",25,"2018-2020 (recent, 3 yr)","25km","origin_half_y",217,227,-4.40528634361233
+"ALA excl. Lunney surveys",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half_y",69,72,-4.16666666666667
+"ALA excl. Lunney surveys",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half_x",75,72,4.16666666666667
+"ALA excl. Lunney surveys",40,"2018-2024 (recent)","40km","origin_half (shifted)",175,168,4.16666666666667
+"all ALA (incl focal)",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half_y",69,72,-4.16666666666667
+"all ALA (incl focal)",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half_x",75,72,4.16666666666667
+"all ALA (incl focal)",25,"2018-2024 (recent)","25km","origin_threequarter (diag)",328,315,4.12698412698413
+"ALA excl. Lunney surveys",30,"2022-2024 (recent, 3 yr)","30km","origin_threequarter (diag)",213,222,-4.05405405405405
+"all ALA (incl focal)",30,"2022-2024 (recent, 3 yr)","30km","origin_threequarter (diag)",213,222,-4.05405405405405
+"ALA excl. Lunney surveys",40,"2005-2007 (Lunney '2006')","40km","origin_half_y",72,75,-4
+"ALA excl. Lunney surveys",40,"2005-2007 (Lunney '2006')","40km","origin_half (shifted)",72,75,-4
+"ALA excl. Lunney surveys",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_threequarter (diag)",212,204,3.92156862745098
+"ALA excl. Lunney surveys",40,"2022-2024 (recent, 3 yr)","40km","origin_half_y",161,155,3.87096774193548
+"ALA excl. Lunney surveys",40,"2022-2024 (recent, 3 yr)","40km","origin_half (shifted)",161,155,3.87096774193548
+"all ALA (incl focal)",40,"2022-2024 (recent, 3 yr)","40km","origin_half_y",161,155,3.87096774193548
+"all ALA (incl focal)",40,"2022-2024 (recent, 3 yr)","40km","origin_half (shifted)",161,155,3.87096774193548
+"all ALA (incl focal)",40,"2005-2007 (Lunney '2006')","40km","origin_half_y",75,78,-3.84615384615385
+"ALA excl. Lunney surveys",40,"1986-1988 (Lunney '1987')","40km","origin_half_y",51,53,-3.77358490566038
+"all ALA (incl focal)",40,"1986-1988 (Lunney '1987')","40km","origin_half_y",51,53,-3.77358490566038
+"ALA excl. Lunney surveys",25,"2022-2024 (recent, 3 yr)","25km","origin_half_x",256,266,-3.7593984962406
+"all ALA (incl focal)",25,"2022-2024 (recent, 3 yr)","25km","origin_half_x",256,266,-3.7593984962406
+"all ALA (incl focal)",40,"2018-2020 (recent, 3 yr)","40km","origin_threequarter (diag)",140,135,3.7037037037037
+"ALA excl. Lunney surveys",30,"2005-2007 (Lunney '2006')","30km","origin_quarter (diagonal)",85,82,3.65853658536585
+"ALA excl. Lunney surveys",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half_y",319,331,-3.62537764350453
+"all ALA (incl focal)",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half_y",319,331,-3.62537764350453
+"ALA excl. Lunney surveys",20,"2018-2024 (recent)","20km (current)","origin_half_y",379,393,-3.56234096692112
+"ALA excl. Lunney surveys",25,"2005-2007 (Lunney '2006')","25km","origin_quarter (diagonal)",90,87,3.44827586206897
+"ALA excl. Lunney surveys",25,"2005-2007 (Lunney '2006')","25km","origin_half (shifted)",90,87,3.44827586206897
+"ALA excl. Lunney surveys",30,"1986-1988 (Lunney '1987')","30km","origin_half_y",58,60,-3.33333333333333
+"ALA excl. Lunney surveys",30,"1986-1988 (Lunney '1987')","30km","origin_half_x",62,60,3.33333333333333
+"all ALA (incl focal)",30,"1986-1988 (Lunney '1987')","30km","origin_half_y",58,60,-3.33333333333333
+"all ALA (incl focal)",30,"1986-1988 (Lunney '1987')","30km","origin_half_x",62,60,3.33333333333333
+"ALA excl. Lunney surveys",30,"2018-2020 (recent, 3 yr)","30km","origin_threequarter (diag)",146,151,-3.3112582781457
+"ALA excl. Lunney surveys",20,"2018-2024 (recent)","20km (current)","origin_half (shifted)",380,393,-3.30788804071247
+"ALA excl. Lunney surveys",40,"2022-2024 (recent, 3 yr)","40km","origin_threequarter (diag)",160,155,3.2258064516129
+"all ALA (incl focal)",40,"2022-2024 (recent, 3 yr)","40km","origin_threequarter (diag)",160,155,3.2258064516129
+"ALA excl. Lunney surveys",30,"2022-2024 (recent, 3 yr)","30km","origin_quarter (diagonal)",215,222,-3.15315315315315
+"all ALA (incl focal)",30,"2022-2024 (recent, 3 yr)","30km","origin_quarter (diagonal)",215,222,-3.15315315315315
+"all ALA (incl focal)",30,"2018-2024 (recent)","30km","origin_half (shifted)",246,254,-3.1496062992126
+"all ALA (incl focal)",20,"2018-2024 (recent)","20km (current)","origin_half_y",404,417,-3.11750599520384
+"all ALA (incl focal)",25,"2018-2020 (recent, 3 yr)","25km","origin_quarter (diagonal)",220,227,-3.08370044052863
+"ALA excl. Lunney surveys",25,"1986-1988 (Lunney '1987')","25km","origin_half (shifted)",63,65,-3.07692307692308
+"ALA excl. Lunney surveys",25,"1986-1988 (Lunney '1987')","25km","origin_quarter (diagonal)",63,65,-3.07692307692308
+"all ALA (incl focal)",25,"1986-1988 (Lunney '1987')","25km","origin_half (shifted)",63,65,-3.07692307692308
+"all ALA (incl focal)",25,"1986-1988 (Lunney '1987')","25km","origin_quarter (diagonal)",63,65,-3.07692307692308
+"ALA excl. Lunney surveys",40,"2018-2024 (recent)","40km","origin_half_x",173,168,2.97619047619048
+"all ALA (incl focal)",40,"2018-2020 (recent, 3 yr)","40km","origin_half_y",139,135,2.96296296296296
+"ALA excl. Lunney surveys",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half_y",99,102,-2.94117647058824
+"ALA excl. Lunney surveys",20,"2005-2007 (Lunney '2006')","20km (current)","origin_quarter (diagonal)",99,102,-2.94117647058824
+"ALA excl. Lunney surveys",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half_y",198,204,-2.94117647058824
+"all ALA (incl focal)",40,"2018-2024 (recent)","40km","origin_half (shifted)",179,174,2.8735632183908
+"all ALA (incl focal)",20,"2005-2007 (Lunney '2006')","20km (current)","origin_half_y",102,105,-2.85714285714286
+"all ALA (incl focal)",25,"2018-2024 (recent)","25km","origin_half_y",306,315,-2.85714285714286
+"ALA excl. Lunney surveys",20,"1986-1988 (Lunney '1987')","20km (current)","origin_threequarter (diag)",70,72,-2.77777777777778
+"ALA excl. Lunney surveys",40,"2018-2020 (recent, 3 yr)","40km","origin_half_y",111,108,2.77777777777778
+"all ALA (incl focal)",20,"1986-1988 (Lunney '1987')","20km (current)","origin_threequarter (diag)",70,72,-2.77777777777778
+"ALA excl. Lunney surveys",25,"2022-2024 (recent, 3 yr)","25km","origin_half_y",259,266,-2.63157894736842
+"all ALA (incl focal)",25,"2022-2024 (recent, 3 yr)","25km","origin_half_y",259,266,-2.63157894736842
+"all ALA (incl focal)",10,"2018-2020 (recent, 3 yr)","10km","origin_half_x",413,424,-2.59433962264151
+"all ALA (incl focal)",10,"2005-2007 (Lunney '2006')","10km","origin_quarter (diagonal)",113,116,-2.58620689655172
+"ALA excl. Lunney surveys",40,"2022-2024 (recent, 3 yr)","40km","origin_half_x",159,155,2.58064516129032
+"all ALA (incl focal)",40,"2022-2024 (recent, 3 yr)","40km","origin_half_x",159,155,2.58064516129032
+"ALA excl. Lunney surveys",10,"2018-2020 (recent, 3 yr)","10km","origin_half (shifted)",271,278,-2.51798561151079
+"all ALA (incl focal)",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half_x",277,284,-2.46478873239437
+"ALA excl. Lunney surveys",30,"2018-2024 (recent)","30km","origin_half (shifted)",239,245,-2.44897959183673
+"ALA excl. Lunney surveys",30,"2005-2007 (Lunney '2006')","30km","origin_half_y",84,82,2.4390243902439
+"ALA excl. Lunney surveys",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_threequarter (diag)",323,331,-2.41691842900302
+"all ALA (incl focal)",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_threequarter (diag)",323,331,-2.41691842900302
+"all ALA (incl focal)",10,"2018-2020 (recent, 3 yr)","10km","origin_quarter (diagonal)",414,424,-2.35849056603774
+"all ALA (incl focal)",30,"2005-2007 (Lunney '2006')","30km","origin_half_y",87,85,2.35294117647059
+"all ALA (incl focal)",30,"2005-2007 (Lunney '2006')","30km","origin_quarter (diagonal)",87,85,2.35294117647059
+"ALA excl. Lunney surveys",10,"2022-2024 (recent, 3 yr)","10km","origin_threequarter (diag)",506,518,-2.31660231660232
+"all ALA (incl focal)",10,"2022-2024 (recent, 3 yr)","10km","origin_threequarter (diag)",506,518,-2.31660231660232
+"ALA excl. Lunney surveys",25,"2005-2007 (Lunney '2006')","25km","origin_half_y",89,87,2.29885057471264
+"ALA excl. Lunney surveys",25,"2005-2007 (Lunney '2006')","25km","origin_half_x",89,87,2.29885057471264
+"all ALA (incl focal)",40,"2018-2024 (recent)","40km","origin_half_x",178,174,2.29885057471264
+"all ALA (incl focal)",10,"2018-2024 (recent)","10km","origin_half_x",728,745,-2.28187919463087
+"ALA excl. Lunney surveys",10,"1986-1988 (Lunney '1987')","10km","origin_half (shifted)",86,88,-2.27272727272727
+"ALA excl. Lunney surveys",10,"1986-1988 (Lunney '1987')","10km","origin_half_x",90,88,2.27272727272727
+"all ALA (incl focal)",10,"1986-1988 (Lunney '1987')","10km","origin_half (shifted)",86,88,-2.27272727272727
+"all ALA (incl focal)",10,"1986-1988 (Lunney '1987')","10km","origin_half_x",90,88,2.27272727272727
+"ALA excl. Lunney surveys",30,"2022-2024 (recent, 3 yr)","30km","origin_half (shifted)",217,222,-2.25225225225225
+"all ALA (incl focal)",30,"2022-2024 (recent, 3 yr)","30km","origin_half (shifted)",217,222,-2.25225225225225
+"all ALA (incl focal)",25,"2018-2020 (recent, 3 yr)","25km","origin_threequarter (diag)",232,227,2.20264317180617
+"all ALA (incl focal)",25,"2005-2007 (Lunney '2006')","25km","origin_half_y",93,91,2.1978021978022
+"all ALA (incl focal)",25,"2005-2007 (Lunney '2006')","25km","origin_half (shifted)",93,91,2.1978021978022
+"all ALA (incl focal)",20,"2018-2024 (recent)","20km (current)","origin_quarter (diagonal)",408,417,-2.15827338129496
+"all ALA (incl focal)",20,"2018-2024 (recent)","20km (current)","origin_half (shifted)",408,417,-2.15827338129496
+"all ALA (incl focal)",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half_y",278,284,-2.11267605633803
+"all ALA (incl focal)",30,"2018-2020 (recent, 3 yr)","30km","origin_half (shifted)",189,193,-2.07253886010363
+"ALA excl. Lunney surveys",20,"2018-2024 (recent)","20km (current)","origin_quarter (diagonal)",385,393,-2.03562340966921
+"ALA excl. Lunney surveys",20,"2018-2024 (recent)","20km (current)","origin_threequarter (diag)",385,393,-2.03562340966921
+"ALA excl. Lunney surveys",25,"2018-2024 (recent)","25km","origin_half_y",291,297,-2.02020202020202
+"ALA excl. Lunney surveys",25,"2018-2024 (recent)","25km","origin_quarter (diagonal)",303,297,2.02020202020202
+"ALA excl. Lunney surveys",30,"2018-2020 (recent, 3 yr)","30km","origin_half_y",148,151,-1.98675496688742
+"all ALA (incl focal)",20,"2005-2007 (Lunney '2006')","20km (current)","origin_quarter (diagonal)",103,105,-1.9047619047619
+"ALA excl. Lunney surveys",40,"1986-1988 (Lunney '1987')","40km","origin_threequarter (diag)",52,53,-1.88679245283019
+"all ALA (incl focal)",10,"2018-2020 (recent, 3 yr)","10km","origin_half_y",416,424,-1.88679245283019
+"all ALA (incl focal)",40,"1986-1988 (Lunney '1987')","40km","origin_threequarter (diag)",52,53,-1.88679245283019
+"ALA excl. Lunney surveys",30,"2022-2024 (recent, 3 yr)","30km","origin_half_x",218,222,-1.8018018018018
+"all ALA (incl focal)",30,"2022-2024 (recent, 3 yr)","30km","origin_half_x",218,222,-1.8018018018018
+"ALA excl. Lunney surveys",10,"2018-2020 (recent, 3 yr)","10km","origin_quarter (diagonal)",273,278,-1.79856115107914
+"ALA excl. Lunney surveys",10,"2005-2007 (Lunney '2006')","10km","origin_half (shifted)",111,113,-1.76991150442478
+"all ALA (incl focal)",25,"2018-2020 (recent, 3 yr)","25km","origin_half_x",231,227,1.76211453744493
+"ALA excl. Lunney surveys",10,"2022-2024 (recent, 3 yr)","10km","origin_quarter (diagonal)",509,518,-1.73745173745174
+"all ALA (incl focal)",10,"2022-2024 (recent, 3 yr)","10km","origin_quarter (diagonal)",509,518,-1.73745173745174
+"all ALA (incl focal)",40,"2018-2024 (recent)","40km","origin_threequarter (diag)",171,174,-1.72413793103448
+"all ALA (incl focal)",20,"2018-2024 (recent)","20km (current)","origin_threequarter (diag)",410,417,-1.67865707434053
+"ALA excl. Lunney surveys",30,"2018-2024 (recent)","30km","origin_quarter (diagonal)",241,245,-1.63265306122449
+"ALA excl. Lunney surveys",30,"2018-2024 (recent)","30km","origin_threequarter (diag)",241,245,-1.63265306122449
+"all ALA (incl focal)",10,"2018-2024 (recent)","10km","origin_half_y",733,745,-1.61073825503356
+"all ALA (incl focal)",10,"2018-2024 (recent)","10km","origin_quarter (diagonal)",733,745,-1.61073825503356
+"all ALA (incl focal)",10,"2018-2024 (recent)","10km","origin_half (shifted)",733,745,-1.61073825503356
+"all ALA (incl focal)",25,"2018-2024 (recent)","25km","origin_half_x",320,315,1.58730158730159
+"all ALA (incl focal)",30,"2018-2020 (recent, 3 yr)","30km","origin_half_y",190,193,-1.55440414507772
+"all ALA (incl focal)",30,"2018-2020 (recent, 3 yr)","30km","origin_quarter (diagonal)",196,193,1.55440414507772
+"ALA excl. Lunney surveys",10,"2022-2024 (recent, 3 yr)","10km","origin_half_y",510,518,-1.54440154440154
+"all ALA (incl focal)",10,"2022-2024 (recent, 3 yr)","10km","origin_half_y",510,518,-1.54440154440154
+"ALA excl. Lunney surveys",25,"1986-1988 (Lunney '1987')","25km","origin_half_y",64,65,-1.53846153846154
+"ALA excl. Lunney surveys",25,"1986-1988 (Lunney '1987')","25km","origin_half_x",64,65,-1.53846153846154
+"all ALA (incl focal)",25,"1986-1988 (Lunney '1987')","25km","origin_half_y",64,65,-1.53846153846154
+"all ALA (incl focal)",25,"1986-1988 (Lunney '1987')","25km","origin_half_x",64,65,-1.53846153846154
+"ALA excl. Lunney surveys",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half (shifted)",326,331,-1.51057401812689
+"ALA excl. Lunney surveys",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half_x",326,331,-1.51057401812689
+"all ALA (incl focal)",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half (shifted)",326,331,-1.51057401812689
+"all ALA (incl focal)",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_half_x",326,331,-1.51057401812689
+"all ALA (incl focal)",10,"2018-2024 (recent)","10km","origin_threequarter (diag)",734,745,-1.47651006711409
+"ALA excl. Lunney surveys",10,"2018-2020 (recent, 3 yr)","10km","origin_half_y",274,278,-1.43884892086331
+"all ALA (incl focal)",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half (shifted)",280,284,-1.40845070422535
+"all ALA (incl focal)",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_threequarter (diag)",280,284,-1.40845070422535
+"ALA excl. Lunney surveys",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half (shifted)",73,72,1.38888888888889
+"ALA excl. Lunney surveys",20,"1986-1988 (Lunney '1987')","20km (current)","origin_quarter (diagonal)",71,72,-1.38888888888889
+"all ALA (incl focal)",20,"1986-1988 (Lunney '1987')","20km (current)","origin_half (shifted)",73,72,1.38888888888889
+"all ALA (incl focal)",20,"1986-1988 (Lunney '1987')","20km (current)","origin_quarter (diagonal)",71,72,-1.38888888888889
+"ALA excl. Lunney surveys",25,"2018-2024 (recent)","25km","origin_half (shifted)",301,297,1.34680134680135
+"ALA excl. Lunney surveys",10,"2018-2024 (recent)","10km","origin_half_y",661,670,-1.34328358208955
+"ALA excl. Lunney surveys",30,"2018-2020 (recent, 3 yr)","30km","origin_half (shifted)",149,151,-1.32450331125828
+"ALA excl. Lunney surveys",40,"2022-2024 (recent, 3 yr)","40km","origin_quarter (diagonal)",153,155,-1.29032258064516
+"all ALA (incl focal)",40,"2022-2024 (recent, 3 yr)","40km","origin_quarter (diagonal)",153,155,-1.29032258064516
+"all ALA (incl focal)",40,"2005-2007 (Lunney '2006')","40km","origin_half_x",77,78,-1.28205128205128
+"ALA excl. Lunney surveys",30,"2005-2007 (Lunney '2006')","30km","origin_threequarter (diag)",81,82,-1.21951219512195
+"ALA excl. Lunney surveys",30,"2005-2007 (Lunney '2006')","30km","origin_half_x",83,82,1.21951219512195
+"ALA excl. Lunney surveys",40,"2018-2024 (recent)","40km","origin_half_y",170,168,1.19047619047619
+"ALA excl. Lunney surveys",40,"2018-2024 (recent)","40km","origin_quarter (diagonal)",166,168,-1.19047619047619
+"all ALA (incl focal)",30,"2005-2007 (Lunney '2006')","30km","origin_threequarter (diag)",84,85,-1.17647058823529
+"all ALA (incl focal)",30,"2005-2007 (Lunney '2006')","30km","origin_half_x",86,85,1.17647058823529
+"all ALA (incl focal)",40,"2018-2024 (recent)","40km","origin_quarter (diagonal)",176,174,1.14942528735632
+"ALA excl. Lunney surveys",10,"1986-1988 (Lunney '1987')","10km","origin_half_y",89,88,1.13636363636364
+"all ALA (incl focal)",10,"1986-1988 (Lunney '1987')","10km","origin_half_y",89,88,1.13636363636364
+"all ALA (incl focal)",25,"2005-2007 (Lunney '2006')","25km","origin_quarter (diagonal)",92,91,1.0989010989011
+"all ALA (incl focal)",25,"2005-2007 (Lunney '2006')","25km","origin_half_x",92,91,1.0989010989011
+"ALA excl. Lunney surveys",10,"2018-2020 (recent, 3 yr)","10km","origin_half_x",275,278,-1.07913669064748
+"ALA excl. Lunney surveys",10,"2018-2024 (recent)","10km","origin_threequarter (diag)",663,670,-1.04477611940298
+"ALA excl. Lunney surveys",25,"2018-2024 (recent)","25km","origin_half_x",300,297,1.01010101010101
+"ALA excl. Lunney surveys",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half (shifted)",202,204,-0.980392156862745
+"ALA excl. Lunney surveys",10,"2022-2024 (recent, 3 yr)","10km","origin_half (shifted)",513,518,-0.965250965250965
+"ALA excl. Lunney surveys",10,"2022-2024 (recent, 3 yr)","10km","origin_half_x",513,518,-0.965250965250965
+"all ALA (incl focal)",10,"2022-2024 (recent, 3 yr)","10km","origin_half (shifted)",513,518,-0.965250965250965
+"all ALA (incl focal)",10,"2022-2024 (recent, 3 yr)","10km","origin_half_x",513,518,-0.965250965250965
+"ALA excl. Lunney surveys",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_quarter (diagonal)",328,331,-0.906344410876133
+"all ALA (incl focal)",20,"2022-2024 (recent, 3 yr)","20km (current)","origin_quarter (diagonal)",328,331,-0.906344410876133
+"ALA excl. Lunney surveys",10,"2005-2007 (Lunney '2006')","10km","origin_threequarter (diag)",112,113,-0.884955752212389
+"ALA excl. Lunney surveys",10,"2005-2007 (Lunney '2006')","10km","origin_half_x",112,113,-0.884955752212389
+"all ALA (incl focal)",10,"2005-2007 (Lunney '2006')","10km","origin_half (shifted)",115,116,-0.862068965517241
+"ALA excl. Lunney surveys",25,"2022-2024 (recent, 3 yr)","25km","origin_half (shifted)",264,266,-0.75187969924812
+"ALA excl. Lunney surveys",25,"2022-2024 (recent, 3 yr)","25km","origin_quarter (diagonal)",264,266,-0.75187969924812
+"ALA excl. Lunney surveys",25,"2022-2024 (recent, 3 yr)","25km","origin_threequarter (diag)",268,266,0.75187969924812
+"all ALA (incl focal)",25,"2022-2024 (recent, 3 yr)","25km","origin_half (shifted)",264,266,-0.75187969924812
+"all ALA (incl focal)",25,"2022-2024 (recent, 3 yr)","25km","origin_quarter (diagonal)",264,266,-0.75187969924812
+"all ALA (incl focal)",25,"2022-2024 (recent, 3 yr)","25km","origin_threequarter (diag)",268,266,0.75187969924812
+"ALA excl. Lunney surveys",10,"2018-2024 (recent)","10km","origin_half (shifted)",665,670,-0.746268656716418
+"ALA excl. Lunney surveys",10,"2018-2024 (recent)","10km","origin_half_x",665,670,-0.746268656716418
+"ALA excl. Lunney surveys",30,"2018-2020 (recent, 3 yr)","30km","origin_half_x",152,151,0.662251655629139
+"ALA excl. Lunney surveys",25,"2018-2020 (recent, 3 yr)","25km","origin_half (shifted)",173,174,-0.574712643678161
+"ALA excl. Lunney surveys",25,"2018-2020 (recent, 3 yr)","25km","origin_half_x",173,174,-0.574712643678161
+"ALA excl. Lunney surveys",25,"2018-2020 (recent, 3 yr)","25km","origin_threequarter (diag)",173,174,-0.574712643678161
+"all ALA (incl focal)",40,"2018-2024 (recent)","40km","origin_half_y",175,174,0.574712643678161
+"all ALA (incl focal)",30,"2018-2020 (recent, 3 yr)","30km","origin_half_x",194,193,0.518134715025907
+"all ALA (incl focal)",30,"2018-2020 (recent, 3 yr)","30km","origin_threequarter (diag)",194,193,0.518134715025907
+"ALA excl. Lunney surveys",20,"2018-2024 (recent)","20km (current)","origin_half_x",391,393,-0.508905852417303
+"ALA excl. Lunney surveys",20,"2018-2020 (recent, 3 yr)","20km (current)","origin_half_x",203,204,-0.490196078431373
+"all ALA (incl focal)",20,"2018-2024 (recent)","20km (current)","origin_half_x",415,417,-0.479616306954436
+"all ALA (incl focal)",25,"2018-2020 (recent, 3 yr)","25km","origin_half (shifted)",226,227,-0.440528634361233
+"ALA excl. Lunney surveys",30,"2018-2024 (recent)","30km","origin_half_y",244,245,-0.408163265306122
+"all ALA (incl focal)",30,"2018-2024 (recent)","30km","origin_half_x",253,254,-0.393700787401575
+"all ALA (incl focal)",25,"2018-2024 (recent)","25km","origin_half (shifted)",314,315,-0.317460317460317
+"ALA excl. Lunney surveys",10,"2018-2024 (recent)","10km","origin_quarter (diagonal)",668,670,-0.298507462686567
+"ALA excl. Lunney surveys",10,"2005-2007 (Lunney '2006')","10km","origin_half_y",113,113,0
+"ALA excl. Lunney surveys",25,"2005-2007 (Lunney '2006')","25km","origin_threequarter (diag)",87,87,0
+"ALA excl. Lunney surveys",30,"1986-1988 (Lunney '1987')","30km","origin_half (shifted)",60,60,0
+"ALA excl. Lunney surveys",30,"1986-1988 (Lunney '1987')","30km","origin_quarter (diagonal)",60,60,0
+"ALA excl. Lunney surveys",30,"2005-2007 (Lunney '2006')","30km","origin_half (shifted)",82,82,0
+"ALA excl. Lunney surveys",30,"2018-2020 (recent, 3 yr)","30km","origin_quarter (diagonal)",151,151,0
+"ALA excl. Lunney surveys",30,"2018-2024 (recent)","30km","origin_half_x",245,245,0
+"ALA excl. Lunney surveys",30,"2022-2024 (recent, 3 yr)","30km","origin_half_y",222,222,0
+"ALA excl. Lunney surveys",40,"1986-1988 (Lunney '1987')","40km","origin_half_x",53,53,0
+"ALA excl. Lunney surveys",40,"2005-2007 (Lunney '2006')","40km","origin_half_x",75,75,0
+"ALA excl. Lunney surveys",40,"2018-2024 (recent)","40km","origin_threequarter (diag)",168,168,0
+"all ALA (incl focal)",10,"2005-2007 (Lunney '2006')","10km","origin_half_y",116,116,0
+"all ALA (incl focal)",10,"2005-2007 (Lunney '2006')","10km","origin_threequarter (diag)",116,116,0
+"all ALA (incl focal)",10,"2005-2007 (Lunney '2006')","10km","origin_half_x",116,116,0
+"all ALA (incl focal)",25,"2005-2007 (Lunney '2006')","25km","origin_threequarter (diag)",91,91,0
+"all ALA (incl focal)",25,"2018-2024 (recent)","25km","origin_quarter (diagonal)",315,315,0
+"all ALA (incl focal)",30,"1986-1988 (Lunney '1987')","30km","origin_half (shifted)",60,60,0
+"all ALA (incl focal)",30,"1986-1988 (Lunney '1987')","30km","origin_quarter (diagonal)",60,60,0
+"all ALA (incl focal)",30,"2005-2007 (Lunney '2006')","30km","origin_half (shifted)",85,85,0
+"all ALA (incl focal)",30,"2018-2024 (recent)","30km","origin_half_y",254,254,0
+"all ALA (incl focal)",30,"2018-2024 (recent)","30km","origin_quarter (diagonal)",254,254,0
+"all ALA (incl focal)",30,"2018-2024 (recent)","30km","origin_threequarter (diag)",254,254,0
+"all ALA (incl focal)",30,"2022-2024 (recent, 3 yr)","30km","origin_half_y",222,222,0
+"all ALA (incl focal)",40,"1986-1988 (Lunney '1987')","40km","origin_half_x",53,53,0

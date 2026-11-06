@@ -1,0 +1,12 @@
+"check","value"
+"records reassigned by the deposited geometry",0
+"catchments whose 2006-survey record count moved",0
+"catchments whose pooled record count moved",0
+"catchments whose all-record count moved",0
+"2006-survey records inside a NSW catchment, source geometry",2614
+"2006-survey records inside a NSW catchment, deposited geometry",2614
+"geometries valid",1
+"CRS preserved",1
+"source GeoJSON bytes (unsimplified)",2602891
+"deposited GeoJSON bytes",1450736
+"source shapefile bytes (.shp + .dbf + .shx + .prj)",915392

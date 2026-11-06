@@ -1,0 +1,24 @@
+"quantity","value"
+"frame cells",555
+"frame cell-years",11655
+"frame mean occupancy",0.306477906477906
+"division-clustered rows",11655
+"division clusters",7
+"state-clustered rows",11403
+"state clusters",5
+"annual index years",21
+"full panel cells",3018
+"full panel cell-years",63378
+"full panel mean occupancy",0.0597525955378838
+"cell-year Pearson r(year, log effort)",0.180966839689779
+"cell-year Spearman",0.183345852674895
+"VIF from that r",1.0338578062654
+"annual-mean Pearson",0.826218897184419
+"annual VIF from that r",3.15097254169951
+"annual index Pearson r(occupancy, log effort)",0.799725820540079
+"annual index Spearman r(occupancy, log effort)",0.68961038961039
+"within-unit Pearson",0.457925506962079
+"within-unit Spearman",0.444589096586108
+"permutation observed r",0.768165861741125
+"permutation p",0.0271945610877824
+"permutation draws",5000

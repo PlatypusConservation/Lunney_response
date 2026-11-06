@@ -1,0 +1,21 @@
+Warning messages:
+1: package 'ggplot2' was built under R version 4.5.3 
+2: package 'patchwork' was built under R version 4.5.3 
+-- sourcing R12_identifiability.R for the fitted values --
+Warning messages:
+1: package 'sandwich' was built under R version 4.5.3 
+2: package 'lmtest' was built under R version 4.5.3 
+3: package 'zoo' was built under R version 4.5.3 
+4: package 'unmarked' was built under R version 4.5.3 
+New South Wales: 242 cells, 5,082 cell-years, 28 catchments, 2004-2024
+`height` was translated to `width`.
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+`height` was translated to `width`.
+`height` was translated to `width`.
+saved figures/Figure2_identifiability_nsw.png 
+saved figures/Figure2_identifiability_nsw.pdf 
+saved figures/Figure2_identifiability_nsw_grey.png 
+Run time 1.8 s
+R13 complete.

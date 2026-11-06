@@ -1,0 +1,25 @@
+
+1. CELL COVERAGE BY REGION
+cells covered, 2006 / all NSW frame                        354 of 957     37.0 per cent
+contingency east covered/not, 2006                         195/37         84.1 per cent covered
+contingency inland covered/not, 2006                       159/566        21.9 per cent covered
+cell-coverage chi-square (df 1), 2006                      288.3          p = 1.14e-64
+east:inland coverage ratio, all-NSW, 2006                  3.83           
+east:inland coverage ratio, in-range core only, 2006       3.16           inland core-only coverage 26.6 per cent
+cells covered, pooled / all NSW frame                      373 of 957     39.0 per cent
+contingency east covered/not, pooled                       206/26         88.8 per cent covered
+contingency inland covered/not, pooled                     167/558        23.0 per cent covered
+cell-coverage chi-square (df 1), pooled                    316.8          p = 7.29e-71
+east:inland coverage ratio, all-NSW, pooled                3.85           
+east:inland coverage ratio, in-range core only, pooled     3.18           inland core-only coverage 27.9 per cent
+
+2. RECORD SHARE, 2006 SURVEY AGAINST THE BROADER ATLAS POOL
+2006 survey NSW records                                    2618           eastern share 73.0 per cent
+non-focal Atlas pool, 957-cell frame                       6423           eastern share 72.5 per cent
+record-share chi-square (df 1)                             0.28           p = 0.60
+
+3. THE RANGE MASK
+inland cells removed by the core-only mask                 127            725 -> 598
+inland share of in-range (core-only) NSW cells             72.0 per cent  598 of 830
+
+wrote /sessions/rcw-01t9o82wufxrhtsodgqrcbpb/mnt/EPC_2026/Lunney rebuttal/analysis/coverage_2006_S8_stats.csv

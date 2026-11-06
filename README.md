@@ -1,49 +1,33 @@
-# Data and code archive for the Reply to Lunney et al. (2026)
+# Lunney_response
 
-This package accompanies the manuscript *"Effort, coverage and the limits of detection: why two questionnaire snapshots cannot establish stability in the distribution of the platypus (Ornithorhynchus anatinus) in New South Wales — A Reply to Lunney et al. (2026)"* (Bino and Hawke), submitted to *Australian Zoologist*. It contains the data and code to reproduce every quantitative result and Figures 1–2 of the Reply and its Supplementary Material. The analyses are effort- and coverage-diagnostics; no decline or stability is asserted from these data.
+Code and data for:
 
-## Software
+> Bino G, Hawke T. Effort, coverage, and the limits of detection: bounding the
+> distributional change consistent with two questionnaire surveys of the Platypus
+> *Ornithorhynchus anatinus* in New South Wales – a Reply to Lunney et al. (2026).
+> *Australian Zoologist*. https://doi.org/10.1071/AZ26036
 
-All analyses run in **R** (>= 4.5). Dynamic (multi-season) occupancy models are fitted with the standard package **`unmarked::colext`** (Fiske and Chandler 2011), implementing the MacKenzie et al. (2003) colonisation–extinction model by maximum likelihood. Cluster-robust inference for the identifiability GLMs uses **`sandwich`** and **`lmtest`**. No bespoke likelihood code is used.
+## What is here
 
-Required packages: `unmarked`, `sandwich`, `lmtest` (optional: `lme4` for the supplementary random-intercept check; `sf` only to rebuild the spatial layer from raw downloads). Versions in `code/sessionInfo.txt`.
+| Folder | What it holds |
+|---|---|
+| `Reply_R_pipeline/` | The R reproduction package. Every table, every reported number and every figure in the Reply and its Supplementary Material is produced by one command, `Rscript reproduce.R`, run from this folder. An renv lockfile pins R and every package version. **Start with `Reply_R_pipeline/README.md`.** |
+| `python_crosscheck/` | The code of the independent Python implementation the analyses were first run in, deposited as the record of the R-versus-Python cross-check. Its outputs are in `Reply_R_pipeline/ref/`, and the tables comparing the two implementations are in `Reply_R_pipeline/outputs/`. It does not run from this repository; see `python_crosscheck/README.md`. |
 
-## Reproducing the analyses
+R is the canonical implementation. Where the two implementations differ, the R
+value is the one the paper reports, and `Reply_R_pipeline/outputs/VERIFICATION.md`
+lists each difference and its cause.
 
-From the package root:
+## Versions
 
-    Rscript code/run_all.R
+This version (6 November 2026) accompanies the published article. It replaces
+`Dryad_package_Reply_R.zip` (29 June 2026), which accompanied the manuscript as
+first submitted. That file remains in this repository's history.
 
-This sources the modules in order, writing results to `outputs/` and figures to `figures/`. Each module also runs on its own.
+## Data sources and licences
 
-## Package contents
-
-    code/
-      helpers.R                    matrix construction + colext fit/trajectory helpers
-      01_colext_national_nsw.R     national + NSW colext (M0/M2), trajectories, MC change CIs
-      02_frame_sensitivity.R       frame-rule sensitivity (>=1/>=2/>=3 yr; early-window-fixed)
-      03_bootstrap_subnational.R   block-bootstrap CIs + SEC-Victoria contrast (slow)
-      04_identifiability.R         cell-year & annual GLMs, cluster-robust SEs, collinearity
-      05_binomial_symmetry.R       binomial detection-occupancy symmetry + Figure 1
-      06_coverage.R                coverage statistics + range-mask + chi-square
-      07_figure2_identifiability.R Figure 2
-      run_all.R                    runs the full pipeline
-      sessionInfo.txt              R and package versions
-    data/    cleaned, cell-joined inputs (raw ALA is free; see Provenance)
-    outputs/ derived results referenced in the Reply and Supplementary
-    figures/ Figure1.png, Figure2.png, and supporting figures
-
-## How it works
-
-`helpers.R` builds the detection (y) and log-effort matrices on the chosen frame (national: all records; NSW: focal-excluded, NSW cells; frame = cells detected in >=2 distinct years, 2004–2024) and fits `colext(~1,~1,~1,~1)` (M0) and `colext(~1,~1,~1,~logeff)` (M2). Smoothed trajectories use `unmarked::smoothed()`; marginal trajectories use `projected()`. The binomial symmetry (Figure 1) extends Lunney et al.'s Appendix 2 analytically. The coverage map (Reply Figure 3) needs the NSW catchment polygons and is drawn separately with `sf`; the statistics it depicts come from `06_coverage.R`. The upstream spatial build (assigning raw ALA records to the 25 km grid) was run once; the cleaned, cell-joined records distributed here are the pipeline's starting point.
-
-## Provenance and licensing
-
-- ALA occurrence and target-group data: © Atlas of Living Australia contributors, CC-BY 4.0 (Atlas of Living Australia 2026, https://doi.org/10.26197/ala.5f22dada-42a1-4e3d-8174-a5d991f9214f, accessed 3 March 2026); freely re-downloadable, so the raw download is not re-deposited.
-- NSW catchment boundaries: NSW DCCEEW, Catchment Boundaries of New South Wales (SEED).
-- State/territory outlines: Australian Bureau of Statistics, ASGS.
-- Code: © authors, MIT licence.
-
-## Contact
-
-Gilad Bino — g.bino@unsw.edu.au, Centre for Ecosystem Science, UNSW Sydney.
+The occurrence and recording-effort data are derived from Atlas of Living
+Australia downloads. The New South Wales catchment boundaries are redistributed
+under Creative Commons Attribution. Sources, attribution and licence details are
+in `Reply_R_pipeline/README.md`, section 5, and in Section S1 of the
+Supplementary Material.

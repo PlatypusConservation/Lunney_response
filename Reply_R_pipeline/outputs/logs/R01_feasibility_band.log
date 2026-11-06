@@ -1,0 +1,123 @@
+==============================================================================
+R01 FEASIBILITY BAND -- Supplementary S3 (R port of verify_band_R1.py)
+==============================================================================
+C_1987 = 302   C_2006 = 494   N = 2144
+C_2006 / C_1987 = 1.6358   (observed rise in occupied cells)
+C_1987 / C_2006 = 0.611336   (asymptotic break-even detection rate)
+phi_1987 floor from psi_1987 <= 1: 302/2144 = 0.140858
+R_math = C_2006/C_1987            = 1.6357615894
+R_feas = log(1-494/2144)/log(1-302/2144) = 1.7250408607
+
+------------------------------------------------------------------------------
+1. BREAK-EVEN phi_1987 AT THE QUOTED EFFORT RATIOS
+------------------------------------------------------------------------------
+   R =   5.0  ->  break-even phi_1987 = 0.605494 (printed 0.605); dense-sweep check 0.605494 (diff 1.77e-14)
+   R =  11.2  ->  break-even phi_1987 = 0.611321 (printed 0.611); dense-sweep check 0.611321 (diff 2.22e-16)
+   R =  22.9  ->  break-even phi_1987 = 0.611336 (printed 0.611); dense-sweep check 0.611336 (diff 1.11e-16)
+   Analytic upper bound 302/494 = 0.611336; every break-even below it: TRUE
+
+------------------------------------------------------------------------------
+2. FEASIBILITY BAND AT THE QUOTED EFFORT RATIOS
+------------------------------------------------------------------------------
+   R =   5.0  ->  lower edge -56.6829% at phi_1987 = 0.140858; upper edge +63.5762% at phi_1987 = 1.000000; monotone TRUE
+   R =  11.2  ->  lower edge -71.8114% at phi_1987 = 0.140858; upper edge +63.5762% at phi_1987 = 1.000000; monotone TRUE
+   R =  22.9  ->  lower edge -76.2241% at phi_1987 = 0.140858; upper edge +63.5762% at phi_1987 = 1.000000; monotone TRUE
+   Upper edge, every R: +63.5762%  = (494-302)/302
+
+------------------------------------------------------------------------------
+3. MASKED-DECLINE THRESHOLD
+------------------------------------------------------------------------------
+   R_feas (closed form)  = 1.7250408607
+   R at which D(floor,R) = 0 (root-found) = 1.7250408607 (diff 2.22e-16)
+   R_math (unconstrained) = 1.6357615894
+
+------------------------------------------------------------------------------
+4. UPWARD MIRROR: 1987 detection rate 0.90
+------------------------------------------------------------------------------
+   phi_1987 = 0.90, R =  5.0  ->  implied true change +47.2200%
+   phi_1987 = 0.90, R = 11.2  ->  implied true change +47.2185%
+
+------------------------------------------------------------------------------
+SUPPLEMENTARY TABLE S3.1 (effort ratio R = 11.2)
+------------------------------------------------------------------------------
+                              row_label phi_1987 phi_2006 true_psi_1987
+ 1.00 (saturation -- our limiting case)    1.000    1.000         0.141
+                                   0.80    0.800    1.000         0.176
+           0.611 (zero-change boundary)    0.611    1.000         0.230
+                                   0.40    0.400    0.997         0.352
+              0.35 (illustrative point)    0.350    0.992         0.402
+                                   0.30    0.300    0.982         0.470
+                                   0.20    0.200    0.918         0.704
+                                   0.15    0.150    0.838         0.939
+ true_psi_2006 true_change_pct
+         0.230            63.6
+         0.230            30.9
+         0.230             0.0
+         0.231           -34.4
+         0.232           -42.3
+         0.235           -50.0
+         0.251           -64.4
+         0.275           -70.7
+
+------------------------------------------------------------------------------
+SUPPLEMENTARY TABLE S3.2
+------------------------------------------------------------------------------
+                    row_label breakeven_phi_1987 breakeven_in_band
+    1.7 (below the threshold)              0.107             FALSE
+          1.725 (= threshold)              0.141             FALSE
+                          2.0              0.364              TRUE
+        2.3 (ALA cross-check)              0.468              TRUE
+                          3.0              0.559              TRUE
+           5.0 (conservative)              0.605              TRUE
+                          7.0              0.611              TRUE
+     11.2 (records:sightings)              0.611              TRUE
+ 22.9 (respondents:sightings)              0.611              TRUE
+ max_maskable_decline_pct upper_edge_pct
+                      1.3           63.6
+                      0.0           63.6
+                    -12.0           63.6
+                    -21.8           63.6
+                    -37.0           63.6
+                    -56.7           63.6
+                    -64.8           63.6
+                    -71.8           63.6
+                    -76.2           63.6
+
+------------------------------------------------------------------------------
+HEADLINE VALUES
+------------------------------------------------------------------------------
+                              quantity          value
+                  breakeven_phi1987_R5   0.6054942310
+               breakeven_phi1987_R11.2   0.6113205547
+               breakeven_phi1987_R22.9   0.6113360321
+ breakeven_analytic_bound_302_over_494   0.6113360324
+                band_lower_edge_pct_R5 -56.6828883690
+             band_lower_edge_pct_R11.2 -71.8114180580
+             band_lower_edge_pct_R22.9 -76.2240648576
+             band_upper_edge_pct_any_R  63.5761589404
+           phi1987_floor_302_over_2144   0.1408582090
+       R_feas_masked_decline_threshold   1.7250408607
+        R_math_unconstrained_threshold   1.6357615894
+          upward_mirror_pct_phi0.90_R5  47.2200152465
+       upward_mirror_pct_phi0.90_R11.2  47.2185430473
+
+------------------------------------------------------------------------------
+COMPARISON WITH THE PYTHON REFERENCE (ref/verify_band_R1_output.csv)
+------------------------------------------------------------------------------
+   rows compared            : 41
+   max |diff| phi_2006      : 4.611e-07
+   max |diff| change (pct pt): 4.935e-05
+   PASS rows                : 41 of 41
+
+------------------------------------------------------------------------------
+SANITY CHECKS
+------------------------------------------------------------------------------
+   [PASS] psi_1987 = 1 exactly at phi_1987 = 302/2144
+   [PASS] break-even gives zero implied change at R = 5, 11.2, 22.9
+   [PASS] break-even <= 302/494 for every finite R
+   [PASS] no break-even below R = 1.636
+   [PASS] upper edge equals (494-302)/302
+   [PASS] band lower edge sits at the floor for every quoted R
+   [PASS] psi_2006 <= 1 at every band lower edge
+
+R01 complete in 0.8 s

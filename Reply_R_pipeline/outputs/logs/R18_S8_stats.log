@@ -1,0 +1,46 @@
+
+=== R18  Section S8 test statistics (2006 survey) ===
+
+1. CELL COVERAGE BY REGION
+cells covered, 2006 / all NSW frame                        354 of 957       37.0 per cent
+contingency east covered/not, 2006                         195/37           84.1 per cent covered
+contingency inland covered/not, 2006                       159/566          21.9 per cent covered
+cell-coverage chi-square (df 1), 2006                      288.3            p = 1.14e-64; Yates' correction applied
+cell-coverage chi-square, uncorrected, 2006                291.0            p = 3.01e-65; reported for transparency, not quoted
+east:inland coverage ratio, all-NSW, 2006                  3.83             
+east:inland coverage ratio, in-range core only, 2006       3.16             inland core-only coverage 26.6 per cent
+cells covered, pooled / all NSW frame                      373 of 957       39.0 per cent
+contingency east covered/not, pooled                       206/26           88.8 per cent covered
+contingency inland covered/not, pooled                     167/558          23.0 per cent covered
+cell-coverage chi-square (df 1), pooled                    316.8            p = 7.29e-71; Yates' correction applied
+cell-coverage chi-square, uncorrected, pooled              319.5            p = 1.83e-71; reported for transparency, not quoted
+east:inland coverage ratio, all-NSW, pooled                3.85             
+east:inland coverage ratio, in-range core only, pooled     3.18             inland core-only coverage 27.9 per cent
+
+2. RECORD SHARE, 2006 SURVEY AGAINST THE BROADER ATLAS POOL
+2006 survey NSW records                                    2618             eastern share 73.0 per cent
+non-focal Atlas pool, 957-cell frame                       6423             eastern share 72.5 per cent
+record-share chi-square (df 1)                             0.28             p = 0.60; Yates' correction applied
+record-share chi-square, uncorrected                       0.31             p = 0.58; reported for transparency, not quoted
+
+3. THE RANGE MASK
+inland cells removed by the core-only mask                 127              725 -> 598
+inland share of in-range (core-only) NSW cells             72.0 per cent    598 of 830
+range-mask classes over the 957-cell frame                 core 830, excluded 40, marginal 87 core / excluded / marginal
+
+CONTINUITY-CORRECTION AUDIT (both conventions, every 2x2 test)
+                                    test chisq_yates   p_yates
+                     cell coverage, 2006    288.3388 1.144e-64
+                   cell coverage, pooled    316.7786 7.288e-71
+ record share, 2006 survey vs Atlas pool      0.2805 5.963e-01
+ chisq_uncorrected p_uncorrected convention_adopted printed_dp
+          290.9979     3.014e-65              Yates          1
+          319.5374     1.827e-71              Yates          1
+            0.3088     5.784e-01              Yates          2
+ printed_value_moves_if_convention_flipped
+                                      TRUE
+                                      TRUE
+                                      TRUE
+
+wrote outputs/S8_stats.csv, outputs/S8_stats_chisq_conventions.csv
+R18 done.

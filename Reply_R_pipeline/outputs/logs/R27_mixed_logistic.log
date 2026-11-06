@@ -1,0 +1,24 @@
+=== FRAME ===
+  cells      555
+  cell-years 11655
+
+=== R, lme4::glmer, maximum likelihood with the Laplace approximation ===
+  M1: occupied ~ year + (1|cell)                 year_c      b=+0.1115  SE 0.0040  [+0.1038, +0.1193]  p=3.51e-175
+  M2: occupied ~ year + log-effort + (1|cell)    year_c      b=+0.1003  SE 0.0040  [+0.0924, +0.1082]  p=3.35e-137
+  M2: occupied ~ year + log-effort + (1|cell)    log_effort  b=+0.2258  SE 0.0183  [+0.1899, +0.2618]  p=8.31e-35
+  cell random-intercept sd: M1 0.9587   M2 0.8885
+  converged: M1 TRUE   M2 TRUE
+  year attenuation once effort enters: 10.1 per cent
+
+=== AGAINST THE SUPPLEMENTARY, AND THE EARLIER PYTHON VALUES ===
+  (Python: variational Bayes; its 'sd' is a posterior sd, not a standard error)
+  M1 year coefficient                              R +0.1115   printed +0.1115   PRINTED  Python 0.1129
+  M1 year standard error                           R 0.0040    printed 0.0040    PRINTED  Python 0.0038
+  M2 year coefficient                              R +0.1003   printed +0.1003   PRINTED  Python 0.1017
+  M2 year standard error                           R 0.0040    printed 0.0040    PRINTED  Python 0.0038
+  M2 log-effort coefficient                        R +0.2258   printed +0.2258   PRINTED  Python 0.2228
+  M2 log-effort standard error                     R 0.0183    printed 0.0183    PRINTED  Python 0.0088
+  year attenuation once effort enters (per cent)   R 10.1      printed 10.1      PRINTED  Python -
+
+R is canonical: the R values are the ones Section S5 prints.
+Wrote outputs/S5_mixed_logistic.csv and outputs/CMP_S5_mixed.csv

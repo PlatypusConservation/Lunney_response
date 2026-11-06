@@ -1,0 +1,42 @@
+table,R,phi_1987,phi_2006,implied_true_change_pct,note
+breakeven,1.7,0.106782,0.174670,0.000000,zero-change boundary
+band_lower,1.7,0.140858,0.227479,1.2886,maximum true decline consistent with 302 -> 494
+band_upper,1.7,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,2.0,0.364238,0.595807,0.000000,zero-change boundary
+band_lower,2.0,0.140858,0.261875,-12.0152,maximum true decline consistent with 302 -> 494
+band_upper,2.0,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,2.3,0.468414,0.766214,0.000000,zero-change boundary
+band_lower,2.3,0.140858,0.294740,-21.8259,maximum true decline consistent with 302 -> 494
+band_upper,2.3,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,3.0,0.558851,0.914147,0.000000,zero-change boundary
+band_lower,3.0,0.140858,0.365846,-37.0199,maximum true decline consistent with 302 -> 494
+band_upper,3.0,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,5.0,0.605494,0.990444,0.000000,zero-change boundary
+band_lower,5.0,0.140858,0.531916,-56.6829,maximum true decline consistent with 302 -> 494
+band_upper,5.0,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,7.0,0.610505,0.998640,0.000000,zero-change boundary
+band_lower,7.0,0.140858,0.654495,-64.7957,maximum true decline consistent with 302 -> 494
+band_upper,7.0,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,11.2,0.611321,0.999975,0.000000,zero-change boundary
+band_lower,11.2,0.140858,0.817389,-71.8114,maximum true decline consistent with 302 -> 494
+band_upper,11.2,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,22.9,0.611336,1.000000,0.000000,zero-change boundary
+band_lower,22.9,0.140858,0.969091,-76.2241,maximum true decline consistent with 302 -> 494
+band_upper,22.9,1.000000,1.000000,63.5762,maximum true increase; independent of R
+breakeven,100.0,0.611336,1.000000,0.000000,zero-change boundary
+band_lower,100.0,0.140858,1.000000,-76.9589,maximum true decline consistent with 302 -> 494
+band_upper,100.0,1.000000,1.000000,63.5762,maximum true increase; independent of R
+mirror,5.0,0.30,0.831930,-41.0132,
+mirror,11.2,0.30,0.981588,-50.0067,
+mirror,5.0,0.50,0.968750,-15.5736,
+mirror,11.2,0.50,0.999575,-18.1771,
+mirror,5.0,0.61,0.990978,0.6899,
+mirror,11.2,0.61,0.999974,-0.2159,
+mirror,5.0,0.70,0.997570,14.7822,
+mirror,11.2,0.70,0.999999,14.5035,
+mirror,5.0,0.80,0.999680,30.9028,
+mirror,11.2,0.80,1.000000,30.8609,
+mirror,5.0,0.90,0.999990,47.2200,
+mirror,11.2,0.90,1.000000,47.2185,
+mirror,5.0,1.00,1.000000,63.5762,
+mirror,11.2,1.00,1.000000,63.5762,

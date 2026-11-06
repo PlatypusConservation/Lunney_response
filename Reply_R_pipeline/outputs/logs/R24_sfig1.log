@@ -1,0 +1,36 @@
+Warning message:
+package 'sf' was built under R version 4.5.3 
+Cells on the 25 km modelling grid: 3018
+State column taken from: deposited lookup (data/cell_state.csv)
+State assignment of the 25 km cells:
+
+ NSW  QLD   SA  TAS  VIC <NA> 
+ 958  998  169   99  362  432 
+CHECK on the 555 frame cells with a deposited state label: 543 agree, 0 differ, 0 lost, 0 gained
+CHECK the deposited lookup against the centroid-in-polygon rebuild over all 3018 cells: 2990 agree, 28 differ
+Records: 19525 retained of 22958 after excluding the Community Wildlife Survey deposits
+
+=== SFig1: RECORDING EFFORT AND APPARENT OCCUPANCY, INDEXED TO 2004-10 ===
+-- state --
+  NSW                          effort    80991    91068   118135  index 1.000 1.124 1.459 | occupied cells  153  173  297  index 1.000 1.131 1.941
+  VIC                          effort    35049    41554    94274  index 1.000 1.186 2.690 | occupied cells  173  115  198  index 1.000 0.665 1.145
+  QLD                          effort     7893    30502    28416  index 1.000 3.864 3.600 | occupied cells   42   63  102  index 1.000 1.500 2.429
+  TAS                          effort      278      622      875  index 1.000 2.237 3.147 | occupied cells   38   33   65  index 1.000 0.868 1.711
+-- division --
+  Murray-Darling Basin         effort    54973    83813    89243  index 1.000 1.525 1.623 | occupied cells  148  126  250  index 1.000 0.851 1.689
+  North East Coast             effort     6508    29928    27296  index 1.000 4.599 4.194 | occupied cells   38   58   88  index 1.000 1.526 2.316
+  South East Coast (NSW)       effort    69800    63809    66388  index 1.000 0.914 0.951 | occupied cells   78   91  136  index 1.000 1.167 1.744
+  South East Coast (Victoria)  effort    24741    32045    68164  index 1.000 1.295 2.755 | occupied cells  104   76  121  index 1.000 0.731 1.163
+  Tasmania                     effort      285      623      885  index 1.000 2.186 3.105 | occupied cells   40   33   66  index 1.000 0.825 1.650
+
+Wrote outputs/SFig1_effort_occupancy_timecourse.csv
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+Wrote figures/SFig1_R.png
+Wrote figures/SFig1_R.pdf   (the deposit has no PDF for SFig1)
+Wrote figures/SFig1_R_grey.png  (greyscale proof)
+R24 complete in 1.0 s

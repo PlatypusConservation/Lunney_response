@@ -1,0 +1,145 @@
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+=== BLOCK BOOTSTRAP OF THE COLEXT PERCENTAGE CHANGE ===
+Replicates per scope: 2000 (headline interval uses the first 2000)
+Seed: replicate r uses set.seed(10000 + r).  Cores: 1
+  national    628 cells
+  nsw         241 cells
+  secvic      116 cells
+  secvic112   112 cells
+
+-- Point fits (M2) --
+  national   n=628 AIC 14637.147  marg 0.872->0.447 (-48.7%)  sm chg -24.4%  asymptotic 95% [-52.1, -44.2]  converged=TRUE
+  nsw        n=241 AIC 5324.347  marg 0.241->0.554 (+130.5%)  sm chg +239.1%  asymptotic 95% [+70.8, +222.2]  converged=TRUE
+  secvic     n=116 AIC 2786.676  marg 0.784->0.516 (-34.1%)  sm chg -18.9%  asymptotic 95% [-44.2, -16.3]  converged=TRUE
+  secvic112  n=112 AIC 2704.064  marg 0.691->0.541 (-21.8%)  sm chg -5.9%  asymptotic 95% [-35.7, +3.0]  converged=TRUE
+
+-- Bootstrap --
+  national   2000 replicates, 2000 converged (100.0 per cent), 2957 s (1.48 s per replicate)
+  nsw        2000 replicates, 2000 converged (100.0 per cent), 775 s (0.39 s per replicate)
+  secvic     2000 replicates, 2000 converged (100.0 per cent), 387 s (0.19 s per replicate)
+  secvic112  2000 replicates, 2000 converged (100.0 per cent), 382 s (0.19 s per replicate)
+
+-- Tables S9.3 and S9.4 (R) --
+                                                  fit n_boot marg_psi04
+                        National (628-cell, all divs)   2000      0.872
+                                       NSW (241-cell)   2000      0.241
+               South East Coast (Victoria) (116-cell)   2000      0.784
+ South East Coast (Victoria) published 112-cell frame   2000      0.691
+ marg_psi24 chg_marg_pct asymp_chg_lo asymp_chg_hi boot_chg_lo boot_chg_hi
+      0.447        -48.7        -52.1        -44.2      -52.78      -44.00
+      0.554        130.5         70.8        222.2       73.35      222.91
+      0.516        -34.1        -44.2        -16.3      -45.67      -20.57
+      0.541        -21.8        -35.7          3.0      -36.64       -0.52
+ boot_chg_median spans_zero_marg chg_sm_pct boot_chg_sm_lo boot_chg_sm_hi
+           -48.8           FALSE      -24.4         -30.51         -18.41
+           131.8           FALSE      239.1         158.18         366.90
+           -34.4           FALSE      -18.9         -33.31          -2.26
+           -21.6           FALSE       -5.9         -23.47          19.44
+ spans_zero_sm
+         FALSE
+         FALSE
+         FALSE
+          TRUE
+
+-- Split-half Monte Carlo error of the 250-replicate bootstrap interval --
+     scope n_half   half chg_lo    chg_hi all_reps all_chg_lo all_chg_hi
+  national   1000  first -52.80 -44.01482     2000     -52.78   -44.0034
+  national   1000 second -52.74 -44.00344     2000     -52.78   -44.0034
+       nsw   1000  first  75.59 218.13903     2000      73.35   222.9122
+       nsw   1000 second  73.34 228.12252     2000      73.35   222.9122
+    secvic   1000  first -46.05 -20.27957     2000     -45.67   -20.5714
+    secvic   1000 second -45.35 -20.83584     2000     -45.67   -20.5714
+ secvic112   1000  first -36.93  -1.14589     2000     -36.64    -0.5164
+ secvic112   1000 second -35.83   0.07994     2000     -36.64    -0.5164
+
+-- Deep run: national, nsw, secvic, secvic112 to 2000 replicates --
+  national   2000 replicates in 0 s: [-52.78, -44.00] spans zero = FALSE; over five disjoint 400-replicate blocks the upper bound ranges -44.42 to -43.69
+  nsw        2000 replicates in 0 s: [+73.35, +222.91] spans zero = FALSE; over five disjoint 400-replicate blocks the upper bound ranges +211.45 to +234.00
+  secvic     2000 replicates in 0 s: [-45.67, -20.57] spans zero = FALSE; over five disjoint 400-replicate blocks the upper bound ranges -21.56 to -18.70
+  secvic112  2000 replicates in 0 s: [-36.64, -0.52] spans zero = FALSE; over five disjoint 400-replicate blocks the upper bound ranges -2.54 to +0.34
+
+Tables S9.3 and S9.4 rebuilt from the deep replicate sets.
+
+-- Deep-run table --
+     scope n_boot boot_chg_lo boot_chg_hi boot_chg_median spans_zero_marg
+  national   2000      -52.78    -44.0034          -48.77           FALSE
+       nsw   2000       73.35    222.9122          131.77           FALSE
+    secvic   2000      -45.67    -20.5714          -34.42           FALSE
+ secvic112   2000      -36.64     -0.5164          -21.63           FALSE
+ boot_chg_sm_lo boot_chg_sm_hi spans_zero_sm block_lo_sd block_hi_sd
+         -30.51        -18.407         FALSE      0.2530      0.2631
+         158.18        366.901         FALSE      2.0711     10.5866
+         -33.31         -2.262         FALSE      0.5837      1.1289
+         -23.47         19.444          TRUE      0.7660      1.2151
+ block_hi_min block_hi_max
+      -44.416     -43.6860
+      211.446     233.9979
+      -21.557     -18.7038
+       -2.542       0.3379
+
+-- Comparison against colext_bootstrap_cis_R2.csv --
+Cells compared: 52.  MATCHES 23, DIFFERS-IMMATERIAL 0, DIFFERS-MATERIAL 29
+                                                quantity python_value r_value
+          Bootstrap national: asymptotic interval, lower       -52.00  -52.10
+          Bootstrap national: asymptotic interval, upper       -44.40  -44.20
+           Bootstrap national: bootstrap interval, lower       -52.89  -52.78
+           Bootstrap national: bootstrap interval, upper       -44.19  -44.00
+             Bootstrap national: bootstrap median change       -48.60  -48.80
+  Bootstrap national: bootstrap smoothed interval, lower       -30.33  -30.51
+  Bootstrap national: bootstrap smoothed interval, upper       -18.62  -18.41
+               Bootstrap nsw: asymptotic interval, lower        71.50   70.80
+               Bootstrap nsw: asymptotic interval, upper       219.70  222.20
+                Bootstrap nsw: bootstrap interval, lower        73.19   73.35
+                Bootstrap nsw: bootstrap interval, upper       229.29  222.91
+                  Bootstrap nsw: bootstrap median change       125.70  131.80
+       Bootstrap nsw: bootstrap smoothed interval, lower       153.54  158.18
+       Bootstrap nsw: bootstrap smoothed interval, upper       383.20  366.90
+            Bootstrap secvic: asymptotic interval, lower       -44.10  -44.20
+            Bootstrap secvic: asymptotic interval, upper       -16.80  -16.30
+             Bootstrap secvic: bootstrap interval, lower       -43.69  -45.67
+             Bootstrap secvic: bootstrap interval, upper       -19.14  -20.57
+               Bootstrap secvic: bootstrap median change       -33.80  -34.40
+    Bootstrap secvic: bootstrap smoothed interval, lower       -30.99  -33.31
+    Bootstrap secvic: bootstrap smoothed interval, upper        -1.36   -2.26
+         Bootstrap secvic112: asymptotic interval, lower       -35.20  -35.70
+         Bootstrap secvic112: asymptotic interval, upper         2.70    3.00
+          Bootstrap secvic112: bootstrap interval, lower       -36.88  -36.64
+          Bootstrap secvic112: bootstrap interval, upper         3.49   -0.52
+            Bootstrap secvic112: bootstrap median change       -20.70  -21.60
+ Bootstrap secvic112: bootstrap smoothed interval, lower       -22.99  -23.47
+ Bootstrap secvic112: bootstrap smoothed interval, upper        20.34   19.44
+                    Bootstrap secvic112: spans_zero_marg         1.00    0.00
+ abs_diff
+    -0.10
+     0.20
+     0.11
+     0.19
+    -0.20
+    -0.18
+     0.21
+    -0.70
+     2.50
+     0.16
+    -6.38
+     6.10
+     4.64
+   -16.30
+    -0.10
+     0.50
+    -1.98
+    -1.43
+    -0.60
+    -2.32
+    -0.90
+    -0.50
+     0.30
+     0.24
+    -4.01
+    -0.90
+    -0.48
+    -0.90
+    -1.00
+
+Run time 4515.6 s (75.3 min)
+R11 complete.

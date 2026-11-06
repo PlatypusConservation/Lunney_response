@@ -1,0 +1,18 @@
+=== BINOMIAL SYMMETRY, BOTH DIRECTIONS (SFig2) ===
+  decline  : true    280 ->    168 ( -40.0%)   observed   28.0 ->  166.6 (  +495.0%)
+  increase : true    200 ->    280 ( +40.0%)   observed   20.0 ->  277.7 ( +1288.4%)
+  identical in both panels: per-visit detection 0.10 -> 0.55, visits 1 -> 6, N = 400
+Read  outputs/SFig2_binomial_symmetry_series.csv (written by R05)
+Wrote outputs/SFig2_summary.csv
+CHECK vs outputs/SFig2_headline_values.csv: max |difference| across the six headline quantities in both panels = 2.274e-13
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+Wrote figures/SFig2_R.png
+Wrote figures/SFig2_R.pdf
+Wrote figures/SFig2_R_grey.png  (greyscale proof)
+R23 complete in 0.3 s

@@ -1,0 +1,67 @@
+=== YEAR COLUMNS IN records_with_cells_allyears.csv ===
+  records                       22958
+  `year` blank                  3812
+  `yr` blank                    0
+  both present, and disagreeing 0
+
+=== CHECK: the build on `year` against data/identifiability_panel.csv ===
+  rows 11655 against 11655   identical in every column: TRUE
+
+=== THE PANEL, BUILT ON `yr` ===
+  frame cells   555   (on `year`: 555)
+  cell-years    11655   (on `year`: 11655)
+  mean occupancy 0.3065   (on `year`: 0.3056)
+  cell-years whose occupancy differs from the Python build: 10
+ cell_id year               division state occupied_year occupied_yr
+     447 2009 South East Coast (NSW)   NSW             0           1
+     447 2010 South East Coast (NSW)   NSW             0           1
+     698 2007 South East Coast (NSW)   NSW             0           1
+     752 2009 South East Coast (NSW)   NSW             0           1
+     752 2010 South East Coast (NSW)   NSW             0           1
+    1173 2005 South East Coast (NSW)   NSW             0           1
+    1320 2008 South East Coast (NSW)   NSW             0           1
+    1872 2011   Murray-Darling Basin   QLD             0           1
+    2368 2007 South East Coast (NSW)   NSW             0           1
+    2979 2005 South East Coast (NSW)   NSW             0           1
+
+=== DIVISION: cells whose centre falls outside every division polygon ===
+  gazetted divisions                  7
+  cells in the lookup                 3018
+  of them outside every polygon       416
+  distance to the nearest assigned cell centre: median 25.0 km, max 70.7 km
+  margin to the next division under 1 km: 6 cells
+  assigned to:
+
+          Carpentaria Coast        Murray-Darling Basin 
+                          1                           7 
+           North East Coast       South Australian Gulf 
+                        136                          39 
+     South East Coast (NSW) South East Coast (Victoria) 
+                         67                          71 
+                   Tasmania 
+                         95 
+  frame cells moved: 9 (189 cell-years)
+ cell_id      lon      lat                    division nearest_km
+     664 147.4508 -42.9772                    Tasmania   24.94284
+     843 153.1380 -26.6138            North East Coast   24.85038
+    1121 144.2085 -40.0170                    Tasmania   24.93249
+    1756 146.5602 -38.6982 South East Coast (Victoria)   24.95060
+    1878 145.9516 -40.9468                    Tasmania   24.93890
+    2153 143.3897 -38.8685 South East Coast (Victoria)   25.02730
+    2237 143.6774 -38.8770 South East Coast (Victoria)   25.02402
+    2938 143.9747 -38.6599 South East Coast (Victoria)   24.92758
+    2986 136.6085 -35.9920       South Australian Gulf   24.69735
+                   runner_up runner_up_km
+ South East Coast (Victoria)     461.6598
+        Murray-Darling Basin     145.2630
+ South East Coast (Victoria)     158.2384
+        Murray-Darling Basin     127.7253
+ South East Coast (Victoria)     226.7721
+                    Tasmania     111.8334
+                    Tasmania     103.1716
+                    Tasmania     125.1426
+        Murray-Darling Basin     199.5438
+  frame division clusters now 7
+
+Wrote outputs/S5_identifiability_panel.csv, outputs/S5_identifiability_panel_changes.csv
+  and outputs/S5_cell_divisions.csv

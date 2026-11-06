@@ -1,0 +1,14 @@
+"quantity","value"
+"breakeven_phi1987_R5",0.605494231020289
+"breakeven_phi1987_R11.2",0.611320554717142
+"breakeven_phi1987_R22.9",0.611336032144585
+"breakeven_analytic_bound_302_over_494",0.611336032388664
+"band_lower_edge_pct_R5",-56.6828883689516
+"band_lower_edge_pct_R11.2",-71.8114180580097
+"band_lower_edge_pct_R22.9",-76.2240648576061
+"band_upper_edge_pct_any_R",63.5761589403973
+"phi1987_floor_302_over_2144",0.140858208955224
+"R_feas_masked_decline_threshold",1.7250408606909
+"R_math_unconstrained_threshold",1.63576158940397
+"upward_mirror_pct_phi0.90_R5",47.2200152465101
+"upward_mirror_pct_phi0.90_R11.2",47.2185430472865

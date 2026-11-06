@@ -1,0 +1,54 @@
+Warning messages:
+1: package 'sandwich' was built under R version 4.5.3 
+2: package 'lmtest' was built under R version 4.5.3 
+3: package 'zoo' was built under R version 4.5.3 
+=== PANEL ===
+  frame cells            555
+  cell-years             11655
+  mean occupancy         0.3065
+  division-assigned rows 11655  clusters 7
+  state-assigned rows    11403  clusters 5
+
+=== TABLE S5.1  cell-year, division-clustered ===
+  M1: occupied ~ year                year_c      b=+0.0940 [+0.0637, +0.1243]  p=1.19e-09  OR/dec=2.561
+  M2: occupied ~ year + log-effort   year_c      b=+0.0843 [+0.0522, +0.1164]  p=2.55e-07  OR/dec=2.323
+  M2: occupied ~ year + log-effort   log_effort  b=+0.2343 [+0.1565, +0.3120]  p=3.52e-09
+  year attenuation  10.3 per cent
+
+=== TABLE S5.2  cell-year, state-clustered ===
+  M1: occupied ~ year                year_c      b=+0.0945 [+0.0505, +0.1385]  p=2.54e-05  OR/dec=2.573
+  M2: occupied ~ year + log-effort   year_c      b=+0.0848 [+0.0415, +0.1281]  p=0.000124  OR/dec=2.335
+  M2: occupied ~ year + log-effort   log_effort  b=+0.2341 [+0.1610, +0.3072]  p=3.48e-10
+  year attenuation  10.3 per cent
+
+=== TABLE S5.3  annual index, n = 21 years ===
+  M1: logit(occ) ~ year                year        b=+0.0853 [+0.0515, +0.1192]  p=4.35e-05
+  M2: logit(occ) ~ year + log-effort   year        b=+0.0347 [-0.0194, +0.0888]  p=0.195
+  M2: logit(occ) ~ year + log-effort   log_effort  b=+1.0260 [+0.1211, +1.9308]  p=0.0285
+  year slope falls 59.4 per cent once effort enters
+
+=== FULL NATIONAL PANEL ===
+  cells      3018
+  cell-years 63378
+  mean occ   0.0598
+
+=== FULL NATIONAL PANEL  cell-year, division-clustered ===
+  M1: occupied ~ year                year_c      b=+0.0716 [+0.0488, +0.0944]  p=7.45e-10  OR/dec=2.047
+  M2: occupied ~ year + log-effort   year_c      b=+0.0584 [+0.0341, +0.0827]  p=2.42e-06  OR/dec=1.793
+  M2: occupied ~ year + log-effort   log_effort  b=+0.5935 [+0.4359, +0.7511]  p=1.57e-13
+  year attenuation  18.4 per cent
+
+=== COLLINEARITY ===
+  cell-year Pearson  0.181   Spearman 0.183   VIF 1.03
+  annual-mean Pearson 0.826
+  annual occupancy index against annual log effort: Pearson 0.800   Spearman 0.690
+  within-unit Pearson 0.458   Spearman 0.445   n 21
+  permutation: observed 0.768, p 0.027 over 7 units, 5000 draws
+
+--------------------------------------------------------------------------
+=== EVERY NUMBER SECTION S5 PRINTS FROM THIS SCRIPT ===
+  84 numbers; 84 printed as R gives them; 0 MISMATCH
+--------------------------------------------------------------------------
+
+Wrote outputs/S5_national_coefficients.csv, S5_national_panel_dimensions.csv,
+      S5_national_full_panel.csv, CMP_S5_national.csv

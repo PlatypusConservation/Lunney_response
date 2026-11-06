@@ -1,0 +1,65 @@
+Warning message:
+package 'sf' was built under R version 4.5.3 
+NSW records all years (incl focal): 9892
+NSW records all years (excl focal): 6467
+
+Wrote S4_2_grid_origin_sweep.csv (300 rows: 2 datasets x 5 cell sizes x 6 origins x 5 windows)
+Wrote S4_2_grid_origin_direction_summary.csv (180 rows)
+
+=== original (3/3/7 yr) ===
+  occupied-cell counts rise monotonically in 60 of 60 grid x origin x dataset combinations
+  record counts rise monotonically in 60 of 60
+  fold w1->w3 range: 3.17 to 8.94
+  fold w2->w3 range: 2.23 to 6.49
+=== recent 2018-2020 (3/3/3 yr) ===
+  occupied-cell counts rise monotonically in 60 of 60 grid x origin x dataset combinations
+  record counts rise monotonically in 60 of 60
+  fold w1->w3 range: 2.04 to 5.05
+  fold w2->w3 range: 1.44 to 3.66
+=== recent 2022-2024 (3/3/3 yr) ===
+  occupied-cell counts rise monotonically in 60 of 60 grid x origin x dataset combinations
+  record counts rise monotonically in 60 of 60
+  fold w1->w3 range: 2.92 to 6.21
+  fold w2->w3 range: 1.99 to 4.71
+
+MONOTONIC IN 180 OF 180 COMBINATIONS ACROSS THE THREE WINDOW SETS
+
+--- Attenuation of the fold change as the grid coarsens (excl. focal, origin0) ---
+ grid_km occ_w1 occ_w2 occ_w3 occ_fold_w1_w3 occ_fold_w2_w3
+      10     88    113    670           7.61           5.93
+      20     72    102    393           5.46           3.85
+      25     65     87    297           4.57           3.41
+      30     60     82    245           4.08           2.99
+      40     53     75    168           3.17           2.24
+
+--- Largest single deviation from the default origin: 13.0 per cent ---
+                  dataset grid                     origin
+ ALA excl. Lunney surveys 40km      origin_half (shifted)
+ ALA excl. Lunney surveys 40km              origin_half_x
+     all ALA (incl focal) 40km origin_threequarter (diag)
+ ALA excl. Lunney surveys 40km origin_threequarter (diag)
+ ALA excl. Lunney surveys 40km  origin_quarter (diagonal)
+                    window occ_origin0 occupied_cells
+  2018-2020 (recent, 3 yr)         108            122
+  2018-2020 (recent, 3 yr)         108            121
+ 2005-2007 (Lunney '2006')          78             69
+ 2005-2007 (Lunney '2006')          75             67
+  2018-2020 (recent, 3 yr)         108            119
+ pct_deviation_from_origin0
+                   12.96296
+                   12.03704
+                  -11.53846
+                  -10.66667
+                   10.18519
+
+=== CELL-BY-CELL COMPARISON WITH ref/a3_grid_window_sensitivity_R1.csv ===
+  rows compared                    : 300
+  occupied-cell counts identical   : 300 / 300
+  record counts identical          : 300 / 300
+  EXACT REPRODUCTION on every shared cell.
+
+=== COMPARISON WITH ref/a3_grid_window_direction_summary_R1.csv ===
+  rows: 180;  all numeric fields identical in 180;  monotonicity flag identical in 180
+  Python monotonic rows: 180 of 180;  R monotonic rows: 180 of 180
+
+R04 complete in 1.2 s

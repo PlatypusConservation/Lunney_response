@@ -1,0 +1,4 @@
+"test","chisq_yates","p_yates","chisq_uncorrected","p_uncorrected","convention_adopted","printed_dp","printed_value_moves_if_convention_flipped"
+"cell coverage, 2006",288.3388,1.144e-64,290.9979,3.014e-65,"Yates",1,TRUE
+"cell coverage, pooled",316.7786,7.288e-71,319.5374,1.827e-71,"Yates",1,TRUE
+"record share, 2006 survey vs Atlas pool",0.2805,0.5963,0.3088,0.5784,"Yates",2,TRUE

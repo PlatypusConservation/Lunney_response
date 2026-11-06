@@ -1,0 +1,8 @@
+R25 verification table
+  rows: 549  (A 134, B 213, C 101, D 10, E 91)
+  verdicts: PASS 233, PRINTED 91, DIFFERS-IMMATERIAL 89, DIFFERS-MATERIAL 69, MATCHES 55, GENERATED 10, NOTE 2
+  flagged (R differs from the reported Python at printed precision): 71
+  block E (S5 national and mixed, R against the printed text): PRINTED 91
+Wrote outputs/VERIFICATION.csv
+Wrote outputs/VERIFICATION.md
+R25 complete.

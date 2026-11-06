@@ -1,0 +1,66 @@
+Warning message:
+package 'sf' was built under R version 4.5.3 
+Records read (all states, all years): 22958
+  NSW/ACT by stateProvince            : 9878
+  added by point-in-NSW/ACT polygon   : 14
+NSW records all years (incl focal): 9892
+NSW records all years (excl focal): 6467
+
+--- Supplementary Table S4.1 source: occupied cells and records ---
+                    window occupied_20km_cells n_records
+ 1986-1988 (Lunney '1987')                  72       117
+ 2005-2007 (Lunney '2006')                 105       215
+        2018-2024 (recent)                 417      3073
+  2018-2020 (recent, 3 yr)                 284      1066
+  2022-2024 (recent, 3 yr)                 331      1666
+ 1986-1988 (Lunney '1987')                  72       117
+ 2005-2007 (Lunney '2006')                 102       210
+        2018-2024 (recent)                 393      2727
+  2018-2020 (recent, 3 yr)                 204       720
+  2022-2024 (recent, 3 yr)                 331      1666
+                  dataset
+     all ALA (incl focal)
+     all ALA (incl focal)
+     all ALA (incl focal)
+     all ALA (incl focal)
+     all ALA (incl focal)
+ ALA excl. Lunney surveys
+ ALA excl. Lunney surveys
+ ALA excl. Lunney surveys
+ ALA excl. Lunney surveys
+ ALA excl. Lunney surveys
+
+all ALA: occupied cells 72, 105, 417; '87->'06 +46%; '06->recent +297%; overall '87->recent +479%
+excl Lunney: occupied cells 72, 102, 393; '87->'06 +42%; '06->recent +285%; overall '87->recent +446%
+
+--- Supplementary Table S4.3: three-year recent windows of equal duration ---
+                  dataset                    window duration_years n_records
+ ALA excl. Lunney surveys 1986-1988 (Lunney '1987')              3       117
+ ALA excl. Lunney surveys 2005-2007 (Lunney '2006')              3       210
+ ALA excl. Lunney surveys        2018-2024 (recent)              7      2727
+ ALA excl. Lunney surveys  2018-2020 (recent, 3 yr)              3       720
+ ALA excl. Lunney surveys  2022-2024 (recent, 3 yr)              3      1666
+     all ALA (incl focal) 1986-1988 (Lunney '1987')              3       117
+     all ALA (incl focal) 2005-2007 (Lunney '2006')              3       215
+     all ALA (incl focal)        2018-2024 (recent)              7      3073
+     all ALA (incl focal)  2018-2020 (recent, 3 yr)              3      1066
+     all ALA (incl focal)  2022-2024 (recent, 3 yr)              3      1666
+ records_per_year occupied_20km_cells cells_per_year_of_window records_per_cell
+             39.0                  72                     24.0             1.62
+             70.0                 102                     34.0             2.06
+            389.6                 393                     56.1             6.94
+            240.0                 204                     68.0             3.53
+            555.3                 331                    110.3             5.03
+             39.0                  72                     24.0             1.62
+             71.7                 105                     35.0             2.05
+            439.0                 417                     59.6             7.37
+            355.3                 284                     94.7             3.75
+            555.3                 331                    110.3             5.03
+
+Cross-check: records_cleaned_allyears.csv has 22958 rows against 22958 in records_with_cells_allyears.csv (same record base)
+Cross-check: data/nsw_cells.csv lists 957 NSW cell ids of the national modelling grid; it is not used by this replication, which rebuilds its own 20 km tiling from the coordinates.
+
+=== COMPARISON WITH THE PYTHON OUTPUTS ===
+  quantities compared: 80;  PASS: 80;  DIFFERS: 0;  UNMATCHED: 0
+
+R03 complete in 0.7 s

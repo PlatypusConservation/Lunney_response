@@ -1,0 +1,7 @@
+"selection","version","region","n_cells","covered","pct"
+"2006 survey only","all_nsw_old","coastal_east",232,195,84.1
+"2006 survey only","all_nsw_old","inland_west",725,159,21.9
+"2006 survey only","in_range_incl_marginal","coastal_east",232,195,84.1
+"2006 survey only","in_range_incl_marginal","inland_west",685,159,23.2
+"2006 survey only","in_range_core_only","coastal_east",232,195,84.1
+"2006 survey only","in_range_core_only","inland_west",598,159,26.6

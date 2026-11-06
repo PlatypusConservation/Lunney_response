@@ -1,0 +1,17 @@
+selection,lon_threshold_degE,frame_stage,n_records,n_cells
+2006 survey only (corrected),146.0,all NSW records,10,10
+2006 survey only (corrected),146.0,in the 957-cell frame,8,8
+2006 survey only (corrected),146.0,in frame AND in range (S8 definition),8,8
+2006 survey only (corrected),146.0,in frame AND core only,8,8
+2006 survey only (corrected),145.0,all NSW records,6,6
+2006 survey only (corrected),145.0,in the 957-cell frame,4,4
+2006 survey only (corrected),145.0,in frame AND in range (S8 definition),4,4
+2006 survey only (corrected),145.0,in frame AND core only,4,4
+published pooled (both surveys),146.0,all NSW records,11,11
+published pooled (both surveys),146.0,in the 957-cell frame,9,9
+published pooled (both surveys),146.0,in frame AND in range (S8 definition),9,9
+published pooled (both surveys),146.0,in frame AND core only,9,9
+published pooled (both surveys),145.0,all NSW records,7,7
+published pooled (both surveys),145.0,in the 957-cell frame,5,5
+published pooled (both surveys),145.0,in frame AND in range (S8 definition),5,5
+published pooled (both surveys),145.0,in frame AND core only,5,5

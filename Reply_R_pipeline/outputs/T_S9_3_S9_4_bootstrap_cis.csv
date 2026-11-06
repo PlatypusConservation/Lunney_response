@@ -1,0 +1,5 @@
+"fit","scope","n_cells","n_boot","marg_psi04","marg_psi24","chg_marg_pct","asymp_chg_lo","asymp_chg_hi","boot_chg_lo","boot_chg_hi","boot_chg_median","spans_zero_marg","chg_sm_pct","boot_chg_sm_lo","boot_chg_sm_hi","spans_zero_sm","converged_point","boot_convergence_pct"
+"National (628-cell, all divs)","national",628,2000,0.872,0.447,-48.7,-52.1,-44.2,-52.78,-44,-48.8,FALSE,-24.4,-30.51,-18.41,FALSE,TRUE,100
+"NSW (241-cell)","nsw",241,2000,0.241,0.554,130.5,70.8,222.2,73.35,222.91,131.8,FALSE,239.1,158.18,366.9,FALSE,TRUE,100
+"South East Coast (Victoria) (116-cell)","secvic",116,2000,0.784,0.516,-34.1,-44.2,-16.3,-45.67,-20.57,-34.4,FALSE,-18.9,-33.31,-2.26,FALSE,TRUE,100
+"South East Coast (Victoria) published 112-cell frame","secvic112",112,2000,0.691,0.541,-21.8,-35.7,3,-36.64,-0.52,-21.6,FALSE,-5.9,-23.47,19.44,TRUE,TRUE,100

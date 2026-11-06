@@ -1,0 +1,7 @@
+catchment,mask_class,frame_cells,total_effort,lunney_records,lunney_covered_cells,pct_cells_covered,platypus_records
+NAMOI,core,67,10512,91,18,26.9,79
+GWYDIR.RIVER.C.A.,core,40,7437,55,12,30.0,28
+MACQUARIE,core,114,7324,204,27,23.7,195
+MACINTYRE,core,40,2970,56,16,40.0,161
+CASTLEREAGH,core,30,780,3,1,3.3,0
+CONDAMINE/CULGOA(NOT_NOTIFIED),marginal,28,541,0,0,0.0,0

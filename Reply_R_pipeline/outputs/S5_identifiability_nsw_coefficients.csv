@@ -1,0 +1,7 @@
+"scale","model","term","est_logit_per_decade","ci_lo","ci_hi","p_value","se_type","ci_lo_smallsample","ci_hi_smallsample","p_value_smallsample"
+"cell-year","year only","year",1.22738938009371,1.06239020815758,1.39238855202984,3.78156324912005e-48,"cluster-robust on catchment (sandwich HC0, g/(g-1))",1.06237396888074,1.39240479130668,3.86187531171262e-48
+"cell-year","year and effort","year",1.13489509316594,0.967283511038582,1.3025066752933,3.41537533505857e-40,"cluster-robust on catchment (sandwich HC0, g/(g-1))",0.967250513384531,1.30253967294735,3.5365221871176e-40
+"cell-year","year and effort","log effort",2.26611438505898,1.39884004504805,3.1333887250699,3.03565446976466e-07,"cluster-robust on catchment (sandwich HC0, g/(g-1))",1.39866930494599,3.13355946517196,3.05192609650902e-07
+"annual-index","year only","year",1.11558320421886,0.835848959262427,1.39531744917529,8.8694731124687e-08,"ordinary least squares",NA,NA,NA
+"annual-index","year and effort","year",0.505855441950034,-0.127414709792923,1.13912559369299,0.110582197657394,"ordinary least squares",NA,NA,NA
+"annual-index","year and effort","log effort",11.4953748207042,0.573699117261262,22.4170505241472,0.0401939936199654,"ordinary least squares",NA,NA,NA

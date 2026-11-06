@@ -1,0 +1,32 @@
+CHECK vs outputs/Fig1_window_identifiability_sweep.csv: max |dphi1987| = 4.71e-05, max |drel_dpsi| = 5.00e-05 (tolerance 5e-4, the file's printed precision)
+Panel (a) sweep source: outputs/Fig1_window_identifiability_sweep.csv
+CHECK vs outputs/Fig1_headline_values.csv: max |difference| in the annotated scalars = 4.26e-14
+Annotated-scalar source: outputs/Fig1_headline_values.csv
+
+=== VALUES PRINTED ON FIGURE 1 ===
+  observed counts                : 302 -> 494 (+63.6%)
+  feasibility floor phi_1987     : 0.1409  (= 302/2144)
+  break-even phi_1987 at R= 5.00x: 0.6055
+  break-even phi_1987 at R=11.17x: 0.6113
+  break-even phi_1987 at R=22.90x: 0.6113
+  break-even bounded above by     : 302/494 = 0.6113
+  lower edge at R= 5.00x          : -56.67% (at phi_1987 = 0.1410)
+  lower edge at R=11.17x          : -71.77% (at phi_1987 = 0.1410)
+  lower edge at R=22.90x          : -76.21% (at phi_1987 = 0.1410)
+  ceiling (OUR limiting case, complete 1987 detection, phi_1987 = 1): +63.58%
+  upward mirror at phi = 0.90, R= 5.00x: +47.22%
+  upward mirror at phi = 0.90, R=11.17x: +47.22%
+  upward mirror at phi = 0.90, R=22.90x: +47.22%
+
+Wrote outputs/Fig1_annotation_values.csv
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+Wrote figures/Figure1_R.png
+Wrote figures/Figure1_R.pdf
+Wrote figures/Figure1_R_grey.png  (greyscale proof)
+R22 complete in 0.5 s

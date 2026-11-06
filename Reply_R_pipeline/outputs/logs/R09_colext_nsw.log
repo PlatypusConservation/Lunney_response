@@ -1,0 +1,102 @@
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+=== NEW SOUTH WALES COLEXT (unmarked::colext) ===
+Candidate New South Wales cells: 957
+Modelling frame (detected in >=2 distinct years): 241 cells x 21 primary periods
+Naive occupancy: 2004 0.1411, 2024 0.6473
+Detections: 1409 cell-years of 5061 (27.8 per cent)
+
+-- Convergence diagnostics (all multi-starts) --
+ model start      nll convergence se_ok is_best error
+    M0     1 2722.262           0  TRUE    TRUE      
+    M0     2 2722.262           0  TRUE   FALSE      
+    M0     3 2722.262           0  TRUE   FALSE      
+    M0     4 2722.262           0  TRUE   FALSE      
+    M0     5 2722.262           0  TRUE   FALSE      
+    M0    NA 2722.262           0  TRUE      NA      
+    M2     1 2657.173           0  TRUE    TRUE      
+    M2     2 2657.173           0  TRUE   FALSE      
+    M2     3 2657.173           0  TRUE   FALSE      
+    M2     4 2657.173           0  TRUE   FALSE      
+    M2     5 2657.173           0  TRUE   FALSE      
+    M2    NA 2657.173           0  TRUE      NA      
+M0: converged=TRUE  SEs finite=TRUE  best start=1  nll=2722.261701  spread over converged starts=0.00e+00
+M2: converged=TRUE  SEs finite=TRUE  best start=1  nll=2657.173351  spread over converged starts=0.00e+00
+
+-- Monte Carlo interval precision (M2, 4,000 draws) --
+  lower bound over 20 seeds: mean +71.34, sd 0.74, range [+69.82, +72.54]
+  upper bound over 20 seeds: mean +217.20, sd 2.82, range [+213.52, +225.26]
+  200,000-draw interval: [+71.43, +218.93]  (Monte Carlo limit)
+
+-- New South Wales model set --
+ model npar     nll     AIC    dAIC psi_2004 psi_2024 psi_2004_smoothed
+    M0    4 2722.26 5452.52 128.177 0.204760 0.515964          0.204760
+    M2    5 2657.17 5324.35   0.000 0.240526 0.554378          0.240526
+ psi_2024_smoothed change_pct_point change_pct_mc_mean change_lo change_hi
+          0.803073          151.985            156.524   85.4484   253.222
+          0.815637          130.485            134.667   70.8113   222.218
+ converged
+      TRUE
+      TRUE
+
+-- M2 coefficients (logit scale) --
+     psi(Int)      col(Int)      ext(Int)        p(Int) p(log_effort) 
+    -1.149796     -1.325428     -1.594725     -0.544447      0.425866 
+
+M2 marginal psi: 2004 0.24053 -> 2024 0.55438   point change +130.49 per cent  95% MC interval [+70.8, +222.2]
+M2 smoothed psi: 2004 0.24053 -> 2024 0.81564   change +239.11 per cent
+
+-- Comparison with the Python engine --
+                                              quantity  python_value
+                                NSW frame size (cells)  241.00000000
+                                            NSW M0 AIC 5452.52340264
+                                            NSW M2 AIC 5324.34670140
+                                    NSW dAIC (M0 - M2)  128.17670124
+                        NSW M0 negative log-likelihood 2722.26170132
+                        NSW M2 negative log-likelihood 2657.17335070
+                              NSW M2 marginal psi 2004    0.24052628
+                              NSW M2 marginal psi 2024    0.55437814
+                              NSW M2 smoothed psi 2004    0.24052631
+                              NSW M2 smoothed psi 2024    0.81563714
+              NSW M2 marginal change, point (per cent)  130.48547992
+                     NSW M2 smoothed change (per cent)  239.10516830
+   NSW M2 marginal change, Monte Carlo mean (per cent)  134.65573839
+                 NSW M2 change 95 per cent lower bound   71.47301920
+                 NSW M2 change 95 per cent upper bound  219.65384422
+                              NSW M0 marginal psi 2004    0.20476003
+                              NSW M0 marginal psi 2024    0.51596419
+                              NSW M0 smoothed psi 2024    0.80307303
+            NSW M0 change, Monte Carlo mean (per cent)  156.54928527
+                 NSW M0 change 95 per cent lower bound   86.79640283
+                 NSW M0 change 95 per cent upper bound  243.69551476
+ NSW M2 change 95 per cent lower bound (200,000 draws)   71.47301920
+ NSW M2 change 95 per cent upper bound (200,000 draws)  219.65384422
+       r_value       abs_diff            verdict
+  241.00000000  0.0000000e+00            MATCHES
+ 5452.52340264 -1.0913936e-11            MATCHES
+ 5324.34670140 -2.5465852e-11            MATCHES
+  128.17670124  1.4551915e-11            MATCHES
+ 2722.26170132 -5.4569682e-12            MATCHES
+ 2657.17335070 -1.2732926e-11            MATCHES
+    0.24052633  5.2464590e-08 DIFFERS-IMMATERIAL
+    0.55437807 -7.0265858e-08 DIFFERS-IMMATERIAL
+    0.24052633  1.8462809e-08 DIFFERS-IMMATERIAL
+    0.81563711 -3.3955838e-08 DIFFERS-IMMATERIAL
+  130.48540044 -7.9487814e-05 DIFFERS-IMMATERIAL
+  239.10512816 -4.0147030e-05 DIFFERS-IMMATERIAL
+  134.66682342  1.1085025e-02 DIFFERS-IMMATERIAL
+   70.81130930 -6.6170990e-01   DIFFERS-MATERIAL
+  222.21776285  2.5639186e+00   DIFFERS-MATERIAL
+    0.20475997 -6.4478892e-08 DIFFERS-IMMATERIAL
+    0.51596422  2.2318718e-08 DIFFERS-IMMATERIAL
+    0.80307303  1.5481513e-09 DIFFERS-IMMATERIAL
+  156.52405284 -2.5232436e-02 DIFFERS-IMMATERIAL
+   85.44839498 -1.3480079e+00   DIFFERS-MATERIAL
+  253.22189512  9.5263804e+00   DIFFERS-MATERIAL
+   71.42586924 -4.7149968e-02   DIFFERS-MATERIAL
+  218.92983548 -7.2400874e-01   DIFFERS-MATERIAL
+
+Maximum absolute deviation over the whole M2 trajectory: smoothed 4.818e-08, marginal 7.027e-08
+
+Run time 3.2 s
+R09 complete.

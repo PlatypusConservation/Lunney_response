@@ -1,0 +1,101 @@
+Warning messages:
+1: package 'sandwich' was built under R version 4.5.3 
+2: package 'lmtest' was built under R version 4.5.3 
+3: package 'zoo' was built under R version 4.5.3 
+=== NEW SOUTH WALES IDENTIFIABILITY REGRESSIONS ===
+[NSW frame] cells 242, cell-years 5,082, catchments 28, years 2004-2024, mean occupancy 0.2780
+Cell-year GLMs converged: M1 TRUE (4 IRLS iterations), M2 TRUE (4)
+cell-year, year only        +1.227 [+1.062, +1.392] p 3.78e-48
+cell-year, + effort         +1.135 [+0.967, +1.303] p 3.42e-40
+cell-year, effort coef/dec  +2.266 [+1.399, +3.133] p 3.04e-07
+  (with the additional (n-1)/(n-k) correction: year only +1.2274, + effort +1.1349)
+  cell-year attenuation 7.5 per cent
+annual, year only           +1.116 [+0.836, +1.395] p 8.87e-08
+annual, + effort            +0.506 [-0.127, +1.139] p 0.111
+annual attenuation          54.7 per cent
+annual r(year, log-effort) 0.915 (VIF 6.13); r(occupancy index, log-effort) 0.879
+
+-- Coefficient table (logit per decade) --
+        scale           model       term est_logit_per_decade    ci_lo   ci_hi
+    cell-year       year only       year              1.22739  1.06239  1.3924
+    cell-year year and effort       year              1.13490  0.96728  1.3025
+    cell-year year and effort log effort              2.26611  1.39884  3.1334
+ annual-index       year only       year              1.11558  0.83585  1.3953
+ annual-index year and effort       year              0.50586 -0.12741  1.1391
+ annual-index year and effort log effort             11.49537  0.57370 22.4171
+    p_value
+ 3.7816e-48
+ 3.4154e-40
+ 3.0357e-07
+ 8.8695e-08
+ 1.1058e-01
+ 4.0194e-02
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+
+-- Comparison with the Python implementation --
+                                                                quantity
+                                        NSW identifiability panel: cells
+                                   NSW identifiability panel: cell-years
+                                   NSW identifiability panel: catchments
+                               NSW identifiability panel: mean occupancy
+                      Cell-year year slope, no effort (logit per decade)
+                            Cell-year year slope, no effort: lower bound
+                            Cell-year year slope, no effort: upper bound
+                                Cell-year year slope, no effort: p-value
+      Cell-year year slope, no effort: p-value (small-sample correction)
+                    Cell-year year slope, with effort (logit per decade)
+                          Cell-year year slope, with effort: lower bound
+                          Cell-year year slope, with effort: upper bound
+                              Cell-year year slope, with effort: p-value
+    Cell-year year slope, with effort: p-value (small-sample correction)
+                               Cell-year effort slope (logit per decade)
+                                          Cell-year effort slope p-value
+                         Annual year slope, no effort (logit per decade)
+                               Annual year slope, no effort: lower bound
+                               Annual year slope, no effort: upper bound
+                                   Annual year slope, no effort: p-value
+                       Annual year slope, with effort (logit per decade)
+                             Annual year slope, with effort: lower bound
+                             Annual year slope, with effort: upper bound
+                                 Annual year slope, with effort: p-value
+                                           Annual attenuation (per cent)
+                                              Annual r(year, log effort)
+                                        Annual variance inflation factor
+                                   Annual r(occupancy index, log effort)
+ Cell-year year slope with effort: upper bound (small-sample correction)
+                Cell-year effort slope p-value (small-sample correction)
+ python_value      r_value     abs_diff            verdict
+    2.420e+02  2.42000e+02  0.00000e+00            MATCHES
+    5.082e+03  5.08200e+03  0.00000e+00            MATCHES
+    2.800e+01  2.80000e+01  0.00000e+00            MATCHES
+    2.763e-01  2.78040e-01  1.74014e-03   DIFFERS-MATERIAL
+    1.253e+00  1.22739e+00 -2.56106e-02   DIFFERS-MATERIAL
+    1.081e+00  1.06239e+00 -1.86098e-02   DIFFERS-MATERIAL
+    1.424e+00  1.39239e+00 -3.16114e-02   DIFFERS-MATERIAL
+    1.440e-46  3.78156e-48 -1.40218e-46   DIFFERS-MATERIAL
+    1.440e-46  3.86188e-48 -1.40138e-46   DIFFERS-MATERIAL
+    1.162e+00  1.13490e+00 -2.71049e-02   DIFFERS-MATERIAL
+    9.850e-01  9.67284e-01 -1.77165e-02   DIFFERS-MATERIAL
+    1.339e+00  1.30251e+00 -3.64933e-02   DIFFERS-MATERIAL
+    5.390e-38  3.41538e-40 -5.35585e-38   DIFFERS-MATERIAL
+    5.390e-38  3.53652e-40 -5.35463e-38   DIFFERS-MATERIAL
+    2.214e+00  2.26611e+00  5.21144e-02   DIFFERS-MATERIAL
+    1.060e-06  3.03565e-07 -7.56435e-07   DIFFERS-MATERIAL
+    1.139e+00  1.11558e+00 -2.34168e-02   DIFFERS-MATERIAL
+    8.610e-01  8.35849e-01 -2.51510e-02   DIFFERS-MATERIAL
+    1.417e+00  1.39532e+00 -2.16826e-02   DIFFERS-MATERIAL
+    5.900e-08  8.86947e-08  2.96947e-08   DIFFERS-MATERIAL
+    5.170e-01  5.05855e-01 -1.11446e-02   DIFFERS-MATERIAL
+   -1.080e-01 -1.27415e-01 -1.94147e-02   DIFFERS-MATERIAL
+    1.142e+00  1.13913e+00 -2.87441e-03   DIFFERS-MATERIAL
+    9.920e-02  1.10582e-01  1.13822e-02   DIFFERS-MATERIAL
+    5.460e+01  5.46555e+01  5.55165e-02   DIFFERS-MATERIAL
+    9.150e-01  9.14772e-01 -2.27518e-04 DIFFERS-IMMATERIAL
+    6.130e+00  6.12778e+00 -2.22262e-03 DIFFERS-IMMATERIAL
+    8.830e-01  8.79418e-01 -3.58231e-03   DIFFERS-MATERIAL
+    1.339e+00  1.30254e+00 -3.64603e-02   DIFFERS-MATERIAL
+    1.060e-06  3.05193e-07 -7.54807e-07   DIFFERS-MATERIAL
+
+Run time 0.4 s
+R12 complete.
