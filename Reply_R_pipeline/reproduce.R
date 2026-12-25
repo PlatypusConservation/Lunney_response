@@ -24,7 +24,9 @@
 ##   About 4 minutes for everything except the bootstrap, and about 100
 ##   minutes more for the bootstrap at the deposited 2,000 replicates per
 ##   scope on two cores.  On Windows the bootstrap runs serially (R has no
-##   fork), so allow roughly twice as long for that step.  For a quick check
+##   fork), so allow roughly twice as long for that step.  R29, the correction
+##   of 25 December 2026, adds a second bootstrap: about 8 minutes
+##   on 12 cores.  It uses worker processes on every platform.  For a quick check
 ##   that the package works, run with a small replicate count:
 ##
 ##     REPLY_QUICK=1 Rscript reproduce.R          (or, in R, before sourcing:
@@ -127,6 +129,7 @@ steps <- data.frame(
     "R09_colext_nsw.R",
     "R10_frame_sensitivity.R",
     "R11_bootstrap.R",
+    "R29_national_focal_excluded.R",
     "R28_identifiability_panel.R",
     "R12_identifiability.R",
     "R26_identifiability_national.R",
@@ -154,6 +157,7 @@ steps <- data.frame(
     "S9; New South Wales colext fit",
     "S9; Tables S9.1 and S9.2 (frame sensitivity)",
     "S9; Tables S9.3 and S9.4 (block bootstrap)  ** SLOW **",
+    "correction of 25 December 2026: national fit without the two survey datasets  ** SLOW **",
     "S5; the identifiability panel on yr, and each cell's division (read by R12, R26, R27)",
     "S5; Figure 2 regressions",
     "S5; Tables S5.1, S5.2 and S5.3 (national identifiability)",

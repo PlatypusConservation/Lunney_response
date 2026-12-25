@@ -14,6 +14,14 @@ the mixed model are in section 3: their earlier Python values rest on a differen
 panel and, for the mixed model, a different estimator, so they are shown for
 reference, and each printed number is checked against the R value instead.
 
+**Correction, 25 December 2026.** The national colonisation–extinction fits (R08,
+R10, R11) and the 116-cell South East Coast (Victoria) fit (R11) include two
+survey datasets that Supplementary Section S1 says were excluded. The top-level
+`README.md` of this repository gives the correction, and `R29` shows the effect.
+R29 was run on its own on 25 December 2026, under R 4.5.1 and `unmarked` 1.5.2.
+`outputs/VERIFICATION.md`, `outputs/RUN_TIMINGS.csv` and `outputs/sessionInfo.txt`
+still describe the run behind the published article.
+
 ---
 
 ## 1. Quick start on Windows
@@ -104,10 +112,12 @@ per-script timing of whatever run produced the outputs you are looking at.
 | Everything except the bootstrap (25 scripts) | **about 4 minutes** |
 | The bootstrap (`R11_bootstrap.R`), 2,000 replicates × 4 scopes | **about 1 hour 20 minutes** |
 | **Total** | **about 1 hour 25 minutes** |
+| The correction (`R29_national_focal_excluded.R`), added 25 December 2026 | about 8 minutes on 12 cores |
 
 **On Windows, allow roughly twice as long for the bootstrap.** The bootstrap
 uses `parallel::mclapply`, which forks; Windows has no `fork()`, so R falls back
-to running the replicates serially. Nothing else in the pipeline is parallel, so
+to running the replicates serially. Apart from `R29`, which starts
+its own worker processes on every platform, nothing else is parallel, so
 the fast part takes the same time on Windows as on Linux. If the wait is
 inconvenient, `Sys.setenv(REPLY_CORES = "1")` changes nothing on Windows (it is
 already serial) but you can leave the machine to it: the bootstrap writes
@@ -117,9 +127,9 @@ nothing until it finishes, so it is safe to walk away.
 
 ## 3. What each script produces
 
-Run order is the file-name order, with one exception: `R26`, `R27` and `R28`
-were added later and run where `reproduce.R` places them — `R28` before `R12`,
-and `R26` and `R27` straight after `R12`. `R07` and `R15` are libraries: they
+Run order is the file-name order, with one exception: `R26` to `R29` were added
+later and run where `reproduce.R` places them — `R29` straight after `R11`, `R28`
+before `R12`, and `R26` and `R27` straight after `R12`. `R07` and `R15` are libraries: they
 define shared functions and are `source()`d by the scripts that need them, never
 run on their own.
 
@@ -153,6 +163,7 @@ run on their own.
 | 26 | `R26_identifiability_national.R` | Supplementary S5; Tables S5.1–S5.3, the full national panel, the collinearity statistics and the cross-scale coupling. `CMP_S5_national.csv` checks every number Section S5 prints from it against the R value | `S5_national_coefficients.csv`, `S5_national_panel_dimensions.csv`, `S5_national_full_panel.csv`, `CMP_S5_national.csv` |
 | 27 | `R27_mixed_logistic.R` | Supplementary S5; the cell random-intercept models — **optional, needs `lme4`**. `CMP_S5_mixed.csv` checks the numbers the mixed-model sentence prints | `S5_mixed_logistic.csv`, `CMP_S5_mixed.csv` |
 | 28 | `R28_identifiability_panel.R` | Supplementary S5 and Figure 2: the cell-year panel that R12, R26 and R27 fit on, and the drainage division of each cell as Section S5 uses it | `S5_identifiability_panel.csv`, `S5_identifiability_panel_changes.csv`, `S5_cell_divisions.csv` |
+| 29 | `R29_national_focal_excluded.R` **(slow)** | the correction of 25 December 2026 to Supplementary S1, S2 and S9: the national fit and the South East Coast (Victoria) fit, with the two community wildlife survey datasets included and excluded | `S9_national_focal_excluded.csv`, `S9_national_2004_detections_by_state.csv`, `S9_secvic_focal_decomposition.csv`, `S1_focal_record_dates.csv` |
 
 Every script prints the numbers it produces to the console in a labelled form
 **and** writes them to a CSV. No reported number lives only in a console log.
@@ -167,16 +178,17 @@ last digit on any machine.** Scripts R01–R06, R08–R10, R12, R14, R16–R22, 
 R25, R27, R28. None of them draws a random number. Re-running them overwrites their
 outputs with byte-identical files.
 
-**Monte Carlo.** Three steps use random numbers. All three set their seed
-explicitly, so all three are exactly reproducible **in R**; none can be
+**Monte Carlo.** Four steps use random numbers. All four set their seed
+explicitly, so all four are exactly reproducible **in R**; none can be
 bit-identical to the earlier Python, because R's Mersenne–Twister and NumPy's
 PCG64 are unrelated generators and no seed makes them agree.
 
 | Where | What | Seed | Reproducible? |
 |---|---|---|---|
 | `R07_colext_helpers.R` | jitters for the multi-start optimiser | `set.seed(2024)` | yes; and every fit reached the same optimum from all five starts, so the result does not depend on the jitter at all |
-| `R07_colext_helpers.R`, used by R09 and R11 | parametric Monte Carlo interval on the percentage change: 4,000 draws from the asymptotic multivariate normal of the maximum likelihood estimate | `set.seed(42)` | yes |
+| `R07_colext_helpers.R`, used by R09, R11 and R29 | parametric Monte Carlo interval on the percentage change: 4,000 draws from the asymptotic multivariate normal of the maximum likelihood estimate | `set.seed(42)` | yes |
 | `R11_bootstrap.R` | block bootstrap over whole cells, 2,000 replicates per scope | replicate *r* uses `set.seed(10000 + r)` | yes — and because the seed is per replicate, the draw does not depend on the order in which replicates are evaluated or on whether they run in parallel, and a longer run is a strict superset of a shorter one |
+| `R29_national_focal_excluded.R` | block bootstrap of the national fit without the two survey datasets, 2,000 replicates | replicate *r* uses `set.seed(10000 + r)` | yes, on any number of cores |
 
 `figures/*.pdf` are the one class of file that is not byte-identical between
 runs: `cairo_pdf` embeds a creation timestamp. Their content is identical; the
@@ -330,7 +342,7 @@ The packages the pipeline itself loads, at the pinned versions:
 | `sf` | 1.0-15 | R03, R04, R15–R21, R24 |
 | `ggplot2` | 3.4.4 | R13, R20 |
 | `patchwork` | 1.2.0 | R13, R20 |
-| `unmarked` | 1.5.2 | R07–R11 |
+| `unmarked` | 1.5.2 | R07–R11, R29 |
 | `sandwich` | 3.1-0 | R12 |
 | `lmtest` | 0.9-40 | R12 |
 | `ragg` | 1.2.7 | R13, R20 (text shaping in the PNG device; guarded, with a fallback) |
@@ -384,7 +396,7 @@ the exact environment the outputs beside it were produced in.
    the previously reported Python value, with the cause; none is a specification
    difference or an implementation error.
 
-2. **One command reproduces the paper.** `reproduce.R` runs all 26 analysis
+2. **One command reproduces the paper.** `reproduce.R` runs all 27 analysis
    steps in dependency order in fresh R processes, reports progress, keeps a
    console log per script, and writes `outputs/RUN_TIMINGS.csv`.
 
@@ -475,7 +487,7 @@ Reply_R_pipeline/
 ├─ README.md            this file
 ├─ renv.lock            pinned package versions
 ├─ .Rprofile, renv/     renv activation (renv/library/ is not deposited)
-├─ code/                28 scripts, numbered in run order: 26 steps, 2 shared helpers
+├─ code/                29 scripts, numbered in run order: 27 steps, 2 shared helpers
 ├─ data/                every input the pipeline reads
 ├─ ref/                 the Python outputs the comparison scripts check against,
 │                       and the source catchment shapefile

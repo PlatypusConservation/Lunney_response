@@ -1,0 +1,58 @@
+Warning message:
+package 'unmarked' was built under R version 4.5.3 
+=== 1. RECORDS IN THE TWO COMMUNITY WILDLIFE SURVEY DATASETS ===
+                            datasetName records year_field_blank
+ Dan Lunney's Community Wildlife Survey    2623             2614
+      2019-21 Community Wildlife Survey     810              810
+ eventDate_blank in_2004_2024_by_eventDate dated_2004
+               0                      1654       1649
+               0                       810          0
+
+=== 2. NATIONAL M2 FIT, DATASETS INCLUDED (PUBLISHED) AND EXCLUDED ===
+  rule focal_datasets n_cells detected_2004 chg_marg_pct asymp_marg_lo
+   ge1       included     851           449      -53.490       -56.887
+   ge1       excluded     770           146       34.401        16.363
+   ge2       included     628           375      -48.662       -52.050
+   ge2       excluded     555           132       33.360        15.295
+   ge3       included     510           318      -42.913       -46.679
+   ge3       excluded     454           123       32.927        14.812
+ early       included     618           449      -58.778       -60.768
+ early       excluded     420           146      -13.845       -23.506
+ asymp_marg_hi chg_sm_pct M2_AIC
+     -49.30850    -29.218  17156
+      57.10376     96.057  15342
+     -44.16109    -24.392  14637
+      56.74447     91.091  12882
+     -37.62860    -17.317  12706
+      56.45913     89.338  11207
+           Inf    -39.507  13530
+      -0.15188     16.907  10178
+CHECK: 'included' rows equal the published rows (largest gaps: cells 0, marginal 2.8e-14, smoothed 3.6e-14, AIC 4.9e-11)
+
+=== 3. CELLS DETECTED IN 2004, BY STATE (>=2-YEAR FRAME) ===
+                           state included excluded
+                             NSW      265       34
+                             VIC       83       80
+ cell centre outside every state       11        4
+                             QLD       10        8
+                             TAS        6        6
+                           total      375      132
+
+=== 4. BLOCK BOOTSTRAP, NATIONAL, DATASETS EXCLUDED (2000 replicates, 12 cores) ===
+converged 2000 of 2000; marginal 95% [+15.86, +54.10]; smoothed 95% [+65.15, +123.17]
+
+=== 5. SOUTH EAST COAST (VICTORIA): FOUR EXTRA CELLS OR THE SURVEY RECORDS? ===
+     frame focal_datasets n_cells detected_2004 chg_marg_pct asymp_marg_lo
+ 112 cells       excluded     112            44       -21.79        -35.73
+ 116 cells       excluded     116            44       -20.90        -35.39
+ 112 cells       included     112            54       -31.31        -42.06
+ 116 cells       included     116            57       -34.12        -44.18
+ asymp_marg_hi chg_sm_pct M2_AIC
+         2.988     -5.877   2704
+         4.191     -3.355   2753
+       -12.212    -16.843   2726
+       -16.267    -18.894   2787
+States of the four extra cells: NSW (4)
+
+Run time 7.9 min
+R29 complete.
